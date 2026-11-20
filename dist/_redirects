@@ -1,0 +1,11 @@
+# Ensure permanent 301 redirects from legacy .html to clean canonical URLs
+/windows-mic-test.html /windows-mic-test 301
+/mac-mic-test.html /mac-mic-test 301
+/teams-mic-test.html /teams-mic-test 301
+/airpods-mic-test.html /airpods-mic-test 301
+/privacy.html /privacy 301
+/terms.html /terms 301
+/:lang/windows-mic-test.html /:lang/windows-mic-test 301
+/:lang/mac-mic-test.html /:lang/mac-mic-test 301
+/:lang/teams-mic-test.html /:lang/teams-mic-test 301
+/:lang/airpods-mic-test.html /:lang/airpods-mic-test 301

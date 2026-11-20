@@ -244,12 +244,12 @@ export async function run() {
   const sitemapUrls = extractUrlsFromLocalSitemap();
   const urlsToInspect = sitemapUrls.length > 0 ? sitemapUrls : [
     `${options.siteUrl}/`,
-    `${options.siteUrl}/windows-mic-test.html`,
-    `${options.siteUrl}/mac-mic-test.html`,
-    `${options.siteUrl}/teams-mic-test.html`,
-    `${options.siteUrl}/airpods-mic-test.html`,
-    `${options.siteUrl}/privacy.html`,
-    `${options.siteUrl}/terms.html`
+    `${options.siteUrl}/windows-mic-test`,
+    `${options.siteUrl}/mac-mic-test`,
+    `${options.siteUrl}/teams-mic-test`,
+    `${options.siteUrl}/airpods-mic-test`,
+    `${options.siteUrl}/privacy`,
+    `${options.siteUrl}/terms`
   ];
 
   console.log(`\nInspecting ${urlsToInspect.length} URLs via GSC URL Inspection API...`);

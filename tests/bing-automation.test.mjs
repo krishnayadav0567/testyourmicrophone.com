@@ -34,7 +34,7 @@ describe('Bing Webmaster Tools & IndexNow Automation Suite', () => {
     const urls = await discoverSitemapUrls('https://testyourmicrophone.com');
     assert.ok(Array.isArray(urls));
     assert.ok(urls.length >= 5);
-    assert.ok(urls.some((u) => u.includes('windows-mic-test.html')));
-    assert.ok(urls.some((u) => u.includes('teams-mic-test.html')));
+    assert.ok(urls.some((u) => u.includes('windows-mic-test')));
+    assert.ok(urls.some((u) => u.includes('teams-mic-test')));
   });
 });

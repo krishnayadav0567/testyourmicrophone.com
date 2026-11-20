@@ -13,12 +13,12 @@ const HISTORY_FILE_PATH = resolve(process.cwd(), 'reports/gsc-history.json');
 // Default target canonical routes for testyourmicrophone.com
 const DEFAULT_SAMPLE_ROUTES = [
   '/',
-  '/windows-mic-test.html',
-  '/mac-mic-test.html',
-  '/teams-mic-test.html',
-  '/airpods-mic-test.html',
-  '/privacy.html',
-  '/terms.html'
+  '/windows-mic-test',
+  '/mac-mic-test',
+  '/teams-mic-test',
+  '/airpods-mic-test',
+  '/privacy',
+  '/terms'
 ];
 
 function extractUrlsFromLocalSitemap() {

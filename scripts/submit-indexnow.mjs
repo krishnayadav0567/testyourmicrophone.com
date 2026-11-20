@@ -78,12 +78,12 @@ export async function discoverSitemapUrls(siteUrl) {
   } catch {
     return [
       `${normalizedBase}/`,
-      `${normalizedBase}/windows-mic-test.html`,
-      `${normalizedBase}/mac-mic-test.html`,
-      `${normalizedBase}/teams-mic-test.html`,
-      `${normalizedBase}/airpods-mic-test.html`,
-      `${normalizedBase}/privacy.html`,
-      `${normalizedBase}/terms.html`
+      `${normalizedBase}/windows-mic-test`,
+      `${normalizedBase}/mac-mic-test`,
+      `${normalizedBase}/teams-mic-test`,
+      `${normalizedBase}/airpods-mic-test`,
+      `${normalizedBase}/privacy`,
+      `${normalizedBase}/terms`
     ];
   }
 }

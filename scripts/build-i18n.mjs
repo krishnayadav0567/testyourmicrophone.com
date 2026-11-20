@@ -7,14 +7,15 @@ const projectRoot = resolve(fileURLToPath(import.meta.url), '../../');
 const distDir = resolve(projectRoot, 'dist');
 const SITE_URL = 'https://testyourmicrophone.com';
 
-export function buildHreflangTags(pageFile = '') {
-  const xDefaultUrl = pageFile ? `${SITE_URL}/${pageFile}` : `${SITE_URL}/`;
+export function buildHreflangTags(pageSlug = '') {
+  const cleanSlug = pageSlug ? pageSlug.replace(/\.html$/, '') : '';
+  const xDefaultUrl = cleanSlug ? `${SITE_URL}/${cleanSlug}` : `${SITE_URL}/`;
   const tags = [
     `  <link rel="alternate" hreflang="x-default" href="${xDefaultUrl}" />`,
     ...languageList.map((lang) => {
       const url = lang.path
-        ? (pageFile ? `${SITE_URL}/${lang.path}/${pageFile}` : `${SITE_URL}/${lang.path}/`)
-        : (pageFile ? `${SITE_URL}/${pageFile}` : `${SITE_URL}/`);
+        ? (cleanSlug ? `${SITE_URL}/${lang.path}/${cleanSlug}` : `${SITE_URL}/${lang.path}/`)
+        : (cleanSlug ? `${SITE_URL}/${cleanSlug}` : `${SITE_URL}/`);
       return `  <link rel="alternate" hreflang="${lang.code}" href="${url}" />`;
     })
   ];
@@ -23,14 +24,14 @@ export function buildHreflangTags(pageFile = '') {
 
 export function buildSitemapXml() {
   const specializedPages = [
-    'windows-mic-test.html',
-    'mac-mic-test.html',
-    'teams-mic-test.html',
-    'airpods-mic-test.html'
+    'windows-mic-test',
+    'mac-mic-test',
+    'teams-mic-test',
+    'airpods-mic-test'
   ];
   const legalUrls = [
-    { path: 'privacy.html', changefreq: 'monthly', priority: '0.3' },
-    { path: 'terms.html', changefreq: 'monthly', priority: '0.3' }
+    { path: 'privacy', changefreq: 'monthly', priority: '0.3' },
+    { path: 'terms', changefreq: 'monthly', priority: '0.3' }
   ];
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
@@ -54,14 +55,14 @@ export function buildSitemapXml() {
   }
 
   // 2. Specialized Pages (Windows, Mac, Teams, AirPods across all 32 languages)
-  for (const pageFile of specializedPages) {
+  for (const pageSlug of specializedPages) {
     for (const lang of languageList) {
-      const pageUrl = lang.path ? `${SITE_URL}/${lang.path}/${pageFile}` : `${SITE_URL}/${pageFile}`;
+      const pageUrl = lang.path ? `${SITE_URL}/${lang.path}/${pageSlug}` : `${SITE_URL}/${pageSlug}`;
       xml += `  <url>\n`;
       xml += `    <loc>${pageUrl}</loc>\n`;
-      xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${pageFile}" />\n`;
+      xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${pageSlug}" />\n`;
       for (const alt of languageList) {
-        const altUrl = alt.path ? `${SITE_URL}/${alt.path}/${pageFile}` : `${SITE_URL}/${pageFile}`;
+        const altUrl = alt.path ? `${SITE_URL}/${alt.path}/${pageSlug}` : `${SITE_URL}/${pageSlug}`;
         xml += `    <xhtml:link rel="alternate" hreflang="${alt.code}" href="${altUrl}" />\n`;
       }
       xml += `    <changefreq>weekly</changefreq>\n`;
@@ -87,19 +88,19 @@ export function generatePageHtml(locale, pageType = 'home') {
   const { code, path, name, dir, meta, ui, content, faqs, schemas } = locale;
   const isRtl = dir === 'rtl';
 
-  const pageFiles = {
+  const pageSlugs = {
     home: '',
-    windows: 'windows-mic-test.html',
-    mac: 'mac-mic-test.html',
-    teams: 'teams-mic-test.html',
-    airpods: 'airpods-mic-test.html'
+    windows: 'windows-mic-test',
+    mac: 'mac-mic-test',
+    teams: 'teams-mic-test',
+    airpods: 'airpods-mic-test'
   };
-  const pageFile = pageFiles[pageType] || '';
+  const pageSlug = pageSlugs[pageType] || '';
   const pageUrl = path
-    ? (pageFile ? `${SITE_URL}/${path}/${pageFile}` : `${SITE_URL}/${path}/`)
-    : (pageFile ? `${SITE_URL}/${pageFile}` : `${SITE_URL}/`);
+    ? (pageSlug ? `${SITE_URL}/${path}/${pageSlug}` : `${SITE_URL}/${path}/`)
+    : (pageSlug ? `${SITE_URL}/${pageSlug}` : `${SITE_URL}/`);
 
-  const hreflangs = buildHreflangTags(pageFile);
+  const hreflangs = buildHreflangTags(pageSlug);
 
   let pageTitle = meta.title;
   let pageDescription = meta.description;
@@ -277,8 +278,8 @@ export function generatePageHtml(locale, pageType = 'home') {
   // Language Dropdown HTML (pure crawlable links for SEO)
   const languageOptionsHtml = languageList.map((lang) => {
     const targetUrl = lang.path
-      ? (pageFile ? `/${lang.path}/${pageFile}` : `/${lang.path}/`)
-      : (pageFile ? `/${pageFile}` : `/`);
+      ? (pageSlug ? `/${lang.path}/${pageSlug}` : `/${lang.path}/`)
+      : (pageSlug ? `/${pageSlug}` : `/`);
     const isActive = lang.code === code ? ' is-active' : '';
     const ariaCurrent = lang.code === code ? ' aria-current="page"' : '';
     const enLabel = lang.englishName && lang.englishName !== lang.name
@@ -290,8 +291,8 @@ export function generatePageHtml(locale, pageType = 'home') {
   // Footer languages grid
   const footerLanguagesHtml = languageList.map((lang) => {
     const targetUrl = lang.path
-      ? (pageFile ? `/${lang.path}/${pageFile}` : `/${lang.path}/`)
-      : (pageFile ? `/${pageFile}` : `/`);
+      ? (pageSlug ? `/${lang.path}/${pageSlug}` : `/${lang.path}/`)
+      : (pageSlug ? `/${pageSlug}` : `/`);
     const isCurrent = lang.code === code ? ' class="current-lang"' : '';
     return `<a href="${targetUrl}" hreflang="${lang.code}" lang="${lang.code}"${isCurrent}>${lang.name}</a>`;
   }).join('\n            ');
@@ -328,10 +329,10 @@ export function generatePageHtml(locale, pageType = 'home') {
   }).join('\n');
 
   const homeTarget = path ? `/${path}/` : `/`;
-  const windowsTarget = path ? `/${path}/windows-mic-test.html` : `/windows-mic-test.html`;
-  const macTarget = path ? `/${path}/mac-mic-test.html` : `/mac-mic-test.html`;
-  const teamsTarget = path ? `/${path}/teams-mic-test.html` : `/teams-mic-test.html`;
-  const airpodsTarget = path ? `/${path}/airpods-mic-test.html` : `/airpods-mic-test.html`;
+  const windowsTarget = path ? `/${path}/windows-mic-test` : `/windows-mic-test`;
+  const macTarget = path ? `/${path}/mac-mic-test` : `/mac-mic-test`;
+  const teamsTarget = path ? `/${path}/teams-mic-test` : `/teams-mic-test`;
+  const airpodsTarget = path ? `/${path}/airpods-mic-test` : `/airpods-mic-test`;
 
   const selectedMicLabel = content.selectedMicLabel || ui.yourMicrophone || 'Your microphone';
   const backToHome = content.backToHome || ui.back || (code === 'hi' ? 'वापस' : code === 'de' ? 'Zurück' : code === 'fr' ? 'Retour' : code === 'es' ? 'Volver' : code === 'ar' ? 'رجوع' : 'Back');
@@ -664,8 +665,8 @@ ${faqsHtml}
         <div>
           <h3>${content.footerAboutTitle}</h3>
           <a href="mailto:hello@testyourmicrophone.com?subject=Feedback">Contact</a>
-          <a href="/privacy.html">Privacy</a>
-          <a href="/terms.html">Terms</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
         </div>
       </div>
     </div>

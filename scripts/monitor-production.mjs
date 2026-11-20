@@ -89,7 +89,13 @@ export function validateLocalFiles() {
     // Check in dist/ first (production artifacts deployed by Cloudflare/Wrangler) or root
     let filePath = resolve(process.cwd(), 'dist', relativePath);
     if (!existsSync(filePath)) {
-      filePath = resolve(process.cwd(), relativePath);
+      if (existsSync(resolve(process.cwd(), 'dist', `${relativePath}.html`))) {
+        filePath = resolve(process.cwd(), 'dist', `${relativePath}.html`);
+      } else if (existsSync(resolve(process.cwd(), relativePath))) {
+        filePath = resolve(process.cwd(), relativePath);
+      } else if (existsSync(resolve(process.cwd(), `${relativePath}.html`))) {
+        filePath = resolve(process.cwd(), `${relativePath}.html`);
+      }
     }
 
     if (!existsSync(filePath)) {
@@ -252,8 +258,8 @@ export async function runMonitor() {
   // 4. Verify Each Page in Sitemap
   const pagesToTest = sitemapUrls.length > 0 ? sitemapUrls : [
     `${options.siteUrl}/`,
-    `${options.siteUrl}/privacy.html`,
-    `${options.siteUrl}/terms.html`
+    `${options.siteUrl}/privacy`,
+    `${options.siteUrl}/terms`
   ];
 
   for (const pageUrl of pagesToTest) {

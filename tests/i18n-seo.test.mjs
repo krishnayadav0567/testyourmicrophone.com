@@ -40,9 +40,20 @@ describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
     assert.equal(urls.length, 162, `Expected 162 URLs in sitemap, got ${urls.length}`);
     assert.ok(urls.includes('https://testyourmicrophone.com/'));
     assert.ok(urls.includes('https://testyourmicrophone.com/de/'));
-    assert.ok(urls.includes('https://testyourmicrophone.com/de/windows-mic-test.html'));
-    assert.ok(urls.includes('https://testyourmicrophone.com/ja/mac-mic-test.html'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/de/windows-mic-test'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/ja/mac-mic-test'));
     assert.ok(urls.includes('https://testyourmicrophone.com/ar/'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/privacy'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/terms'));
+  });
+
+  test('specialized subpages have clean self-canonical tags', () => {
+    const winHtml = readFileSync(resolve(distDir, 'windows-mic-test.html'), 'utf8');
+    assert.equal(extractCanonicalUrl(winHtml), 'https://testyourmicrophone.com/windows-mic-test');
+    const deWinHtml = readFileSync(resolve(distDir, 'de/windows-mic-test.html'), 'utf8');
+    assert.equal(extractCanonicalUrl(deWinHtml), 'https://testyourmicrophone.com/de/windows-mic-test');
+    const privacyHtml = readFileSync(resolve(distDir, 'privacy.html'), 'utf8');
+    assert.equal(extractCanonicalUrl(privacyHtml), 'https://testyourmicrophone.com/privacy');
   });
 
   test('every language page on disk has self-canonical, 33 hreflang tags, and 4 valid JSON-LD schemas', () => {
