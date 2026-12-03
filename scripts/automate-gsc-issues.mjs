@@ -27,7 +27,7 @@ function parseArgs(args) {
   const options = {
     credentialsPath: null,
     siteUrl: DEFAULT_SITE_URL,
-    maxUrls: 20,
+    maxUrls: 25,
     requestIndexing: true,
     submitSitemap: true,
     webhookUrl: process.env.GSC_WEBHOOK_URL || null,
@@ -177,6 +177,39 @@ export function computeTrendDiff(currentResults, previousHistory = {}) {
   };
 }
 
+function prioritizeStratifiedSample(sitemapUrls, baseUrl) {
+  const base = baseUrl.replace(/\/$/, '');
+  const priorityRoutes = [
+    '/',
+    '/windows-mic-test',
+    '/mac-mic-test',
+    '/teams-mic-test',
+    '/airpods-mic-test',
+    '/privacy',
+    '/terms',
+    '/de/',
+    '/de/windows-mic-test',
+    '/fr/',
+    '/fr/teams-mic-test',
+    '/es/',
+    '/es/mac-mic-test',
+    '/ja/',
+    '/ja/airpods-mic-test',
+    '/hi/',
+    '/hi/windows-mic-test',
+    '/vi/',
+    '/vi/teams-mic-test',
+    '/pt/',
+    '/pt/windows-mic-test',
+    '/it/',
+    '/nl/',
+    '/ko/',
+    '/zh-cn/'
+  ].map((p) => `${base}${p}`);
+  const valid = new Set(sitemapUrls);
+  return [...new Set([...priorityRoutes.filter((u) => valid.has(u)), ...sitemapUrls])];
+}
+
 export async function run() {
   const options = parseArgs(process.argv.slice(2));
   console.log(`\x1b[1m\x1b[34m[TestYourMicrophone - GSC Full Automation Pipeline]\x1b[0m`);
@@ -240,23 +273,27 @@ export async function run() {
     } catch {}
   }
 
-  // 3. URLs to inspect
+  // 3. URLs to inspect (stratified across homepages, English subpages, legal, and non-English subpages)
   const sitemapUrls = extractUrlsFromLocalSitemap();
-  const urlsToInspect = sitemapUrls.length > 0 ? sitemapUrls : [
-    `${options.siteUrl}/`,
-    `${options.siteUrl}/windows-mic-test`,
-    `${options.siteUrl}/mac-mic-test`,
-    `${options.siteUrl}/teams-mic-test`,
-    `${options.siteUrl}/airpods-mic-test`,
-    `${options.siteUrl}/privacy`,
-    `${options.siteUrl}/terms`
-  ];
+  const baseUrl = options.siteUrl.replace(/\/$/, '');
+  const urlsToInspect = sitemapUrls.length > 0
+    ? prioritizeStratifiedSample(sitemapUrls, baseUrl)
+    : [
+      `${baseUrl}/`,
+      `${baseUrl}/windows-mic-test`,
+      `${baseUrl}/mac-mic-test`,
+      `${baseUrl}/teams-mic-test`,
+      `${baseUrl}/airpods-mic-test`,
+      `${baseUrl}/privacy`,
+      `${baseUrl}/terms`
+    ];
 
-  console.log(`\nInspecting ${urlsToInspect.length} URLs via GSC URL Inspection API...`);
+  const batch = urlsToInspect.slice(0, options.maxUrls);
+  console.log(`\nInspecting ${batch.length} stratified URLs via GSC URL Inspection API...`);
   const inspectionResults = [];
   const candidateIndexingUrls = [];
 
-  for (const url of urlsToInspect.slice(0, options.maxUrls)) {
+  for (const url of batch) {
     process.stdout.write(`Inspecting ${url} ... `);
     try {
       const inspectRes = await searchconsole.urlInspection.index.inspect({

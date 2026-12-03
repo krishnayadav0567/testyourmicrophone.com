@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mikrofonisi - Teams & Zoom | TestYourMicrophone</title>
-  <meta name="description" content="Mikrofonisi for Teams & Zoom. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen." />
+  <title>Teams & Zoom Mikrofonitesti — Tarkista Ennen Puhelua</title>
+  <meta name="description" content="Testaa mikrofoni ennen Microsoft Teams-, Zoom- ja Google Meet -kokouksia. Kuuntele äänesi suorana tai tallenteena ennen liittymistä." />
   <meta name="theme-color" content="#111111" data-theme-color />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://testyourmicrophone.com/fi/teams-mic-test" />
@@ -50,15 +50,15 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TestYourMicrophone.com" />
-  <meta property="og:title" content="Mikrofonisi - Teams & Zoom | TestYourMicrophone" />
-  <meta property="og:description" content="Mikrofonisi for Teams & Zoom. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen." />
+  <meta property="og:title" content="Teams & Zoom Mikrofonitesti — Tarkista Ennen Puhelua" />
+  <meta property="og:description" content="Testaa mikrofoni ennen Microsoft Teams-, Zoom- ja Google Meet -kokouksia. Kuuntele äänesi suorana tai tallenteena ennen liittymistä." />
   <meta property="og:url" content="https://testyourmicrophone.com/fi/teams-mic-test" />
   <meta property="og:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mikrofonisi - Teams & Zoom | TestYourMicrophone" />
-  <meta name="twitter:description" content="Mikrofonisi for Teams & Zoom. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen." />
+  <meta name="twitter:title" content="Teams & Zoom Mikrofonitesti — Tarkista Ennen Puhelua" />
+  <meta name="twitter:description" content="Testaa mikrofoni ennen Microsoft Teams-, Zoom- ja Google Meet -kokouksia. Kuuntele äänesi suorana tai tallenteena ennen liittymistä." />
   <meta name="twitter:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
@@ -96,9 +96,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "TestYourMicrophone.com - Suomi - Teams",
+  "name": "TestYourMicrophone.com - Suomi — Teams & Zoom Testi",
   "url": "https://testyourmicrophone.com/fi/teams-mic-test",
-  "description": "Mikrofonisi for Teams & Zoom. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen.",
+  "description": "Testaa mikrofoni ennen Microsoft Teams-, Zoom- ja Google Meet -kokouksia. Kuuntele äänesi suorana tai tallenteena ennen liittymistä.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "browserRequirements": "Requires a modern browser with microphone access",
@@ -111,6 +111,38 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Mikrofonini toimii täällä, mutta Teamsissa kukaan ei kuule – miksi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avaa Teamsin Asetukset > Laitteet ja valitse täsmälleen sama mikrofoni, joka reagoi tällä sivulla."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miksi ääneni kuuluu kaukaa Zoomissa tai Meetissä?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tietokone käyttää usein sisäistä mikkiä kuulokkeiden sijaan. Tarkista aktiivinen laite tästä testistä."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Voiko käynnissä oleva puhelu estää selaintestin?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä, jos toinen sovellus varaa laitteen yksinoikeudella Windowsissa. Sulje puhelu ja yritä uudelleen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tarvitsenko kuulokkeet suoraan kuunteluun?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä. Kytke aina kuulokkeet ennen live-loopbackin käyttöä kierron välttämiseksi."
+      }
+    },
     {
       "@type": "Question",
       "name": "Miten testaan mikrofonin netissä?",
@@ -142,70 +174,6 @@
         "@type": "Answer",
         "text": "Avaa Asetukset > Ääni, valitse mikrofoni ja käynnistä syöttötesti. Voit testata sen myös suoraan tällä sivulla ilman asetusikkunoiden avaamista."
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata mikrofoni Mac-tietokoneella?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Avaa Järjestelmäasetukset > Ääni > Syöttö ja puhu nähdäksesi syöttötason liikkuvan. Voit testata myös tällä sivustolla Safarissa tai Chromessa."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata kannettavan tietokoneen oma mikrofoni?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Varmista, ettei näppäimistön mykistyspainike ole päällä, paina tällä sivulla testipainiketta ja puhu normaalisti ruudulle päin."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata mikrofoni ennen Zoom- tai Teams-kokousta?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ennen kokousta avaa tämä sivu ja laita päälle 'Kuuntele omaa ääntä'. Kuulet äänesi juuri siten kuin muut kokoukseen osallistujat sen kuulevat."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata AirPods- tai Bluetooth-kuulokkeiden mikrofoni?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yhdistä AirPods tietokoneeseen, valitse ne laitelistasta ja aloita testi. Äänitä 5 sekuntia tarkistaaksesi äänenlaadun."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten kuulla oma ääni siten kuin muut sen kuulevat?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Laita kuulokkeet päähän, aloita testi ja kytke 'Kuuntele omaa ääntä' päälle. Kuulet puheesi reaaliajassa ilman viivettä."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miksi mikrofoni ei toimi lainkaan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tarkista selaimen mikrofoniluvat, johdon fyysinen mykistyskytkin ja sulje muut sovellukset (Discord, Skype), jotka saattavat varata mikrofonin."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Lähetetäänkö äänitteeni internetiin?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ei koskaan. Testi käyttää Web Audio API -rajapintaa ja käsittelee kaiken paikallisesti tietokoneellasi."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Voiko tietokoneen mikrofonin testata avaamatta Windowsin asetuksia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Kyllä, avaa vain TestYourMicrophone.com selaimessasi. Se näyttää dBFS-desibelit, taajuuden ja toistaa äänitteen yhdellä napsautuksella."
-      }
     }
   ]
 }
@@ -224,7 +192,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Teams",
+      "name": "Teams & Zoom Testi",
       "item": "https://testyourmicrophone.com/fi/teams-mic-test"
     }
   ]
@@ -234,39 +202,30 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "Testaa mikrofoni netissä – Ilmainen mikrofonitesti (PC, Mac)",
-  "description": "Testaa toimiiko mikrofonisi Windows 10, 11, PC- tai Mac-tietokoneella. Reaaliaikainen desibelimittari, taajuustunnistus ja paikallinen toisto ilman palvelinlatausta.",
+  "name": "5 sekunnin tarkistus ennen kokousta.",
+  "description": "Vältä mykistykset ja kaiku ennen kuin klikkaat Liity.",
   "totalTime": "PT1M",
   "inLanguage": "fi",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Napsauta aloituspainiketta",
-      "text": "Aloita testi, kun olet valmis antamaan selaimelle mikrofonin käyttöoikeuden.",
+      "position": 1,
+      "name": "Valitse kokouskuulokkeet",
+      "text": "Klikkaa Näytä mikrofonit ja valitse sama laite kuin Teamsissa tai Zoomissa.",
       "url": "https://testyourmicrophone.com/fi/teams-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "Salli mikrofonin käyttö",
-      "text": "Valitse 'Salli' (Allow) selaimen esittämässä ikkunassa.",
+      "position": 2,
+      "name": "Puhu normaalilla puheäänellä",
+      "text": "Aloita testi ja tähtää -18…-6 dBFS huippuihin ilman säröä.",
       "url": "https://testyourmicrophone.com/fi/teams-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "Puhu ja seuraa mittaria",
-      "text": "Puhu normaalilla äänellä ja varmista, että tasopalkit ja aaltomuoto reagoivat.",
-      "url": "https://testyourmicrophone.com/fi/teams-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "Vaihda mikrofonia tarvittaessa",
-      "text": "Valitse kuulokemikrofoni tai erillinen USB-mikrofoni laitelistasta.",
-      "url": "https://testyourmicrophone.com/fi/teams-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "Kuuntele testiäänite",
-      "text": "Toista äänittämäsi näyte varmistaaksesi, että äänesi kuuluu kirkkaasti ja ilman kohinaa.",
+      "position": 3,
+      "name": "Kuuntele testitallenne",
+      "text": "Tarkista ettei äänessä kuulu hurinaa, kaikua tai tukkoisuutta.",
       "url": "https://testyourmicrophone.com/fi/teams-mic-test#tester"
     }
   ]
@@ -402,11 +361,11 @@
     <section class="hero-section" id="tester" data-home-view>
       <div class="container hero-layout">
         <div class="hero-copy">
-          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> Teams & Zoom • 100% Selaimessa & Paikallinen • Ei palvelinlähetyksiä</div>
-          <h1>Mikrofonisi <span>Teams & Zoom</span></h1>
-          <p class="hero-description">Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen.</p>
+          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> Teams, Zoom & Meet • 100% Paikallinen</div>
+          <h1>Testaa mikrofoni <span>Teams & Zoom</span> -puheluihin</h1>
+          <p class="hero-description">Varmista kirkas ääni 5 sekunnissa ennen Teams-, Zoom- tai Google Meet -kokousta. Tarkista aktiivinen kuulokemikki ja äänenvoimakkuus.</p>
           <div class="hero-actions">
-            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">Aloita mikrofonitesti (Teams & Zoom)</span></button>
+            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">Aloita Teams & Zoom -testi</span></button>
           </div>
           <div class="hero-device-row">
             <label for="home-device-select">Valitse mikrofoni</label>
@@ -500,24 +459,24 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">Ominaisuudet</p>
-          <h2>Kaikki mitä tarvitset mikrofonisi tarkistamiseen.</h2>
-          <p class="section-lead">Selkeät työkalut tärkeimpiin tarkistuksiin: onko oikea mikrofoni valittuna, poimiiko se äänesi ja kuuluuko äänite puhtaasti?</p>
+          <h2>Valmis Teams-, Zoom- ja Meet-puheluihin.</h2>
+          <p class="section-lead">Tarkista kuulokkeet, äänen selkeys ja taustamelu ennen kokoukseen liittymistä.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card feature-card-highlight" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-            <h3>Reaaliaikainen ääniaalto</h3>
-            <p>Näe vaste heti kun puhut. Liikkuva aaltomuoto vahvistaa, että selain vastaanottaa mikrofonisi äänen.</p><span class="feature-number">01</span>
+            <h3>Esikuuntelu ennen kokousta</h3>
+            <p>Tallenna lyhyt tervehdys ja kuule tarkalleen, miltä äänesi kuulostaa muille.</p><span class="feature-number">01</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">⌁</div>
-            <h3>Valitse äänilaite</h3>
-            <p>Vaihda vaivattomasti kannettavan sisäisen mikrofonin, USB-mikrofonin, web-kameran tai kuulokemikrofonin välillä.</p><span class="feature-number">02</span>
+            <h3>Suora loopback-kuuntelu</h3>
+            <p>Käytä kuulokkeita ja kuuntele ääntäsi suorana sopivan etäisyyden löytämiseksi.</p><span class="feature-number">02</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">🎧</div>
-            <h3>Kuule mitä muut kuulevat</h3>
-            <p>Tee lyhyt äänite tai kuuntele ääntäsi reaaliajassa ilman viivettä äänenvoimakkuuden arvioimiseksi.</p><span class="feature-number">03</span>
+            <h3>Oikea kokousmikrofoni</h3>
+            <p>Tarkista aktiivinen laitenimi, ettei kone käytä vahingossa etäistä webkameramikkiä.</p><span class="feature-number">03</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -542,38 +501,26 @@
       <div class="container how-layout">
         <div class="how-intro">
           <p class="section-kicker">Käyttöohjeet</p>
-          <h2>Tulos viidessä sekunnissa.</h2>
-          <p>Ei rekisteröitymistä, ei ohjelmien latausta. Liitä mikrofoni, anna lupa ja testaa äänesi ennen etäpalaveria.</p>
+          <h2>5 sekunnin tarkistus ennen kokousta.</h2>
+          <p>Vältä mykistykset ja kaiku ennen kuin klikkaat Liity.</p>
         </div>
         <ol class="steps-list">
           <li><span class="step-number">01</span>
             <div>
-              <h3>Napsauta aloituspainiketta</h3>
-              <p>Aloita testi, kun olet valmis antamaan selaimelle mikrofonin käyttöoikeuden.</p>
+              <h3>Valitse kokouskuulokkeet</h3>
+              <p>Klikkaa Näytä mikrofonit ja valitse sama laite kuin Teamsissa tai Zoomissa.</p>
             </div>
           </li>
           <li><span class="step-number">02</span>
             <div>
-              <h3>Salli mikrofonin käyttö</h3>
-              <p>Valitse 'Salli' (Allow) selaimen esittämässä ikkunassa.</p>
+              <h3>Puhu normaalilla puheäänellä</h3>
+              <p>Aloita testi ja tähtää -18…-6 dBFS huippuihin ilman säröä.</p>
             </div>
           </li>
           <li><span class="step-number">03</span>
             <div>
-              <h3>Puhu ja seuraa mittaria</h3>
-              <p>Puhu normaalilla äänellä ja varmista, että tasopalkit ja aaltomuoto reagoivat.</p>
-            </div>
-          </li>
-          <li><span class="step-number">04</span>
-            <div>
-              <h3>Vaihda mikrofonia tarvittaessa</h3>
-              <p>Valitse kuulokemikrofoni tai erillinen USB-mikrofoni laitelistasta.</p>
-            </div>
-          </li>
-          <li><span class="step-number">05</span>
-            <div>
-              <h3>Kuuntele testiäänite</h3>
-              <p>Toista äänittämäsi näyte varmistaaksesi, että äänesi kuuluu kirkkaasti ja ilman kohinaa.</p>
+              <h3>Kuuntele testitallenne</h3>
+              <p>Tarkista ettei äänessä kuulu hurinaa, kaikua tai tukkoisuutta.</p>
             </div>
           </li>
         </ol>
@@ -584,11 +531,27 @@
       <div class="container troubleshooting-layout">
         <div class="troubleshooting-intro">
           <p class="section-kicker">Usein kysytyt kysymykset</p>
-          <h2>Usein kysyttyä mikrofonitestistä</h2>
-          <p>Pikaiset vastaukset mikrofonin testaamiseen verkossa, Windows 10 & 11:ssä, Macilla, Teamsissa, Zoomissa tai AirPods-kuulokkeilla.</p>
+          <h2>Teams & Zoom -mikrofonin kysymykset</h2>
+          <p>Ratkaise yleisimmät videopuheluiden ääniongelmat etukäteen.</p>
         </div>
         <div class="faq-list">
           <details open>
+            <summary><span>Mikrofonini toimii täällä, mutta Teamsissa kukaan ei kuule – miksi?</span><span class="summary-icon">+</span></summary>
+            <p>Avaa Teamsin Asetukset > Laitteet ja valitse täsmälleen sama mikrofoni, joka reagoi tällä sivulla.</p>
+          </details>
+          <details>
+            <summary><span>Miksi ääneni kuuluu kaukaa Zoomissa tai Meetissä?</span><span class="summary-icon">+</span></summary>
+            <p>Tietokone käyttää usein sisäistä mikkiä kuulokkeiden sijaan. Tarkista aktiivinen laite tästä testistä.</p>
+          </details>
+          <details>
+            <summary><span>Voiko käynnissä oleva puhelu estää selaintestin?</span><span class="summary-icon">+</span></summary>
+            <p>Kyllä, jos toinen sovellus varaa laitteen yksinoikeudella Windowsissa. Sulje puhelu ja yritä uudelleen.</p>
+          </details>
+          <details>
+            <summary><span>Tarvitsenko kuulokkeet suoraan kuunteluun?</span><span class="summary-icon">+</span></summary>
+            <p>Kyllä. Kytke aina kuulokkeet ennen live-loopbackin käyttöä kierron välttämiseksi.</p>
+          </details>
+          <details>
             <summary><span>Miten testaan mikrofonin netissä?</span><span class="summary-icon">+</span></summary>
             <p>Napsauta 'Aloita mikrofonitesti', salli käyttö selaimessa ja puhu tavallisella äänellä. Äänitasomittari liikkuu, kun mikrofoni havaitsee äänesi. Voit myös äänittää lyhyen näytteen ja kuunnella sen heti.</p>
           </details>
@@ -603,38 +566,6 @@
           <details>
             <summary><span>Miten testata mikrofoni Windows 11:ssä?</span><span class="summary-icon">+</span></summary>
             <p>Avaa Asetukset > Ääni, valitse mikrofoni ja käynnistä syöttötesti. Voit testata sen myös suoraan tällä sivulla ilman asetusikkunoiden avaamista.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata mikrofoni Mac-tietokoneella?</span><span class="summary-icon">+</span></summary>
-            <p>Avaa Järjestelmäasetukset > Ääni > Syöttö ja puhu nähdäksesi syöttötason liikkuvan. Voit testata myös tällä sivustolla Safarissa tai Chromessa.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata kannettavan tietokoneen oma mikrofoni?</span><span class="summary-icon">+</span></summary>
-            <p>Varmista, ettei näppäimistön mykistyspainike ole päällä, paina tällä sivulla testipainiketta ja puhu normaalisti ruudulle päin.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata mikrofoni ennen Zoom- tai Teams-kokousta?</span><span class="summary-icon">+</span></summary>
-            <p>Ennen kokousta avaa tämä sivu ja laita päälle 'Kuuntele omaa ääntä'. Kuulet äänesi juuri siten kuin muut kokoukseen osallistujat sen kuulevat.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata AirPods- tai Bluetooth-kuulokkeiden mikrofoni?</span><span class="summary-icon">+</span></summary>
-            <p>Yhdistä AirPods tietokoneeseen, valitse ne laitelistasta ja aloita testi. Äänitä 5 sekuntia tarkistaaksesi äänenlaadun.</p>
-          </details>
-          <details>
-            <summary><span>Miten kuulla oma ääni siten kuin muut sen kuulevat?</span><span class="summary-icon">+</span></summary>
-            <p>Laita kuulokkeet päähän, aloita testi ja kytke 'Kuuntele omaa ääntä' päälle. Kuulet puheesi reaaliajassa ilman viivettä.</p>
-          </details>
-          <details>
-            <summary><span>Miksi mikrofoni ei toimi lainkaan?</span><span class="summary-icon">+</span></summary>
-            <p>Tarkista selaimen mikrofoniluvat, johdon fyysinen mykistyskytkin ja sulje muut sovellukset (Discord, Skype), jotka saattavat varata mikrofonin.</p>
-          </details>
-          <details>
-            <summary><span>Lähetetäänkö äänitteeni internetiin?</span><span class="summary-icon">+</span></summary>
-            <p>Ei koskaan. Testi käyttää Web Audio API -rajapintaa ja käsittelee kaiken paikallisesti tietokoneellasi.</p>
-          </details>
-          <details>
-            <summary><span>Voiko tietokoneen mikrofonin testata avaamatta Windowsin asetuksia?</span><span class="summary-icon">+</span></summary>
-            <p>Kyllä, avaa vain TestYourMicrophone.com selaimessasi. Se näyttää dBFS-desibelit, taajuuden ja toistaa äänitteen yhdellä napsautuksella.</p>
           </details>
         </div>
       </div>

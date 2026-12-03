@@ -2,10 +2,12 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { languageList, allLocales } from './locale-data-definitions.mjs';
+import { getSubpageData } from './subpage-i18n.mjs';
 
 const projectRoot = resolve(fileURLToPath(import.meta.url), '../../');
 const distDir = resolve(projectRoot, 'dist');
 const SITE_URL = 'https://testyourmicrophone.com';
+const SITEMAP_LASTMOD = '2026-12-03';
 
 export function buildHreflangTags(pageSlug = '') {
   const cleanSlug = pageSlug ? pageSlug.replace(/\.html$/, '') : '';
@@ -44,6 +46,7 @@ export function buildSitemapXml() {
     const priority = lang.code === 'en' ? '1.0' : '0.9';
     xml += `  <url>\n`;
     xml += `    <loc>${pageUrl}</loc>\n`;
+    xml += `    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n`;
     xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/" />\n`;
     for (const alt of languageList) {
       const altUrl = alt.path ? `${SITE_URL}/${alt.path}/` : `${SITE_URL}/`;
@@ -60,6 +63,7 @@ export function buildSitemapXml() {
       const pageUrl = lang.path ? `${SITE_URL}/${lang.path}/${pageSlug}` : `${SITE_URL}/${pageSlug}`;
       xml += `  <url>\n`;
       xml += `    <loc>${pageUrl}</loc>\n`;
+      xml += `    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n`;
       xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${pageSlug}" />\n`;
       for (const alt of languageList) {
         const altUrl = alt.path ? `${SITE_URL}/${alt.path}/${pageSlug}` : `${SITE_URL}/${pageSlug}`;
@@ -75,6 +79,7 @@ export function buildSitemapXml() {
   for (const item of legalUrls) {
     xml += `  <url>\n`;
     xml += `    <loc>${SITE_URL}/${item.path}</loc>\n`;
+    xml += `    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n`;
     xml += `    <changefreq>${item.changefreq}</changefreq>\n`;
     xml += `    <priority>${item.priority}</priority>\n`;
     xml += `  </url>\n`;
@@ -108,117 +113,33 @@ export function generatePageHtml(locale, pageType = 'home') {
   let heroHeading = `<h1>${content.heroHeading} <span>${content.heroHeadingAccent}</span></h1>`;
   let heroDescription = content.heroDescription;
   let startBtnLabel = ui.startTest || 'Start microphone test';
-
-  const subpageConfigs = {
-    windows: {
-      en: {
-        title: 'How to Test Microphone on Windows 10 & 11 | Free PC Mic Test',
-        description: 'Free microphone test for Windows 10, Windows 11, and PC laptops. Test Realtek, USB, or wireless headsets instantly with live dBFS meter and playback.',
-        badge: 'Windows 10 & 11 • 100% Local',
-        heading: '<h1>Test your microphone on <span>Windows</span></h1>',
-        heroDescription: 'Free, private microphone test for Windows 10, Windows 11, and PC laptops. Test Realtek, USB, or wireless headsets instantly without opening confusing settings—verify dBFS levels and hear what others hear.',
-        button: 'Start Windows mic test'
-      },
-      hi: {
-        title: 'Windows 10 और 11 पर माइक टेस्ट करें | Free PC Mic Test',
-        description: 'Windows 10, 11 और PC लैपटॉप पर माइक टेस्ट करें। लाइव वेवफ़ॉर्म और तुरंत प्लेबैक के साथ Realtek या USB माइक की आवाज़ जाँचें।',
-        badge: 'Windows 10 और 11 • 100% सुरक्षित व लोकल',
-        heading: '<h1><span>Windows</span> पर माइक टेस्ट करें</h1>',
-        heroDescription: 'Windows 10, Windows 11 और PC लैपटॉप के लिए मुफ़्त और 100% प्राइवेट माइक टेस्ट। Realtek, USB या वायरलेस हेडसेट की आवाज़ तुरंत चेक करें।',
-        button: 'Windows माइक टेस्ट शुरू करें'
-      }
-    },
-    mac: {
-      en: {
-        title: 'How to Test Microphone on Mac & Safari | Free macOS Mic Test',
-        description: 'Private microphone test for macOS, MacBook, iMac, and Safari. Test built-in and external microphones with live decibel feedback and zero uploads.',
-        badge: 'macOS & Safari • 100% Local',
-        heading: '<h1>Test your microphone on <span>Mac</span></h1>',
-        heroDescription: 'Private, browser-based microphone test for macOS, MacBook, and Safari. Check built-in and external USB microphones with real-time level meters and instant audio playback.',
-        button: 'Start Mac mic test'
-      },
-      hi: {
-        title: 'Mac और Safari पर माइक टेस्ट करें | Free macOS Mic Test',
-        description: 'macOS, MacBook, iMac और Safari के लिए प्राइवेट माइक टेस्ट। इनबिल्ट और USB माइक की लाइव आवाज़ जाँचें।',
-        badge: 'macOS और Safari • 100% सुरक्षित व लोकल',
-        heading: '<h1><span>Mac और Safari</span> पर माइक टेस्ट करें</h1>',
-        heroDescription: 'macOS, MacBook और Safari के लिए 100% प्राइवेट ब्राउज़र माइक टेस्ट। इनबिल्ट और USB माइक की लाइव वेवफ़ॉर्म और प्लेबैक तुरंत सुनें।',
-        button: 'Mac माइक टेस्ट शुरू करें'
-      }
-    },
-    teams: {
-      en: {
-        title: 'Microsoft Teams & Zoom Mic Test | Check Mic Before Calls',
-        description: 'Check your microphone before Microsoft Teams and Zoom calls. Hear yourself with zero-latency loopback and test vocal clarity before meeting clients.',
-        badge: 'Microsoft Teams & Zoom • 100% Local',
-        heading: '<h1>Test your microphone for <span>Teams & Zoom</span></h1>',
-        heroDescription: 'Check your microphone before Microsoft Teams, Zoom, and Google Meet calls. Hear yourself with live loopback monitoring to ensure crisp vocal clarity.',
-        button: 'Start Teams & Zoom test'
-      },
-      hi: {
-        title: 'Teams और Zoom के लिए माइक टेस्ट करें | Check Mic Before Calls',
-        description: 'Microsoft Teams, Zoom और Google Meet मीटिंग से पहले माइक चेक करें। बिना देरी लाइव आवाज़ सुनें और बातचीत में रुकावट से बचें।',
-        badge: 'Teams और Zoom • 100% सुरक्षित व लोकल',
-        heading: '<h1><span>Teams और Zoom</span> के लिए माइक टेस्ट करें</h1>',
-        heroDescription: 'Microsoft Teams, Zoom और Google Meet कॉल से पहले अपना माइक टेस्ट करें। लाइव आवाज़ सुनकर स्पष्टता पक्की करें।',
-        button: 'Teams & Zoom माइक टेस्ट शुरू करें'
-      }
-    },
-    airpods: {
-      en: {
-        title: 'AirPods & Bluetooth Mic Test | Check Wireless Headset',
-        description: 'Test AirPods and Bluetooth headset microphones with live volume levels, frequency detection, and instant playback to verify microphone clarity.',
-        badge: 'AirPods & Bluetooth • 100% Local',
-        heading: '<h1>Test your microphone on <span>AirPods</span></h1>',
-        heroDescription: 'Test AirPods, earbuds, and Bluetooth headset microphones in your browser. Verify audio clarity, detect pitch, and test playback before meetings and calls.',
-        button: 'Start AirPods mic test'
-      },
-      hi: {
-        title: 'AirPods और Bluetooth माइक टेस्ट करें | Check Wireless Headset',
-        description: 'AirPods और ब्लूटूथ हेडसेट माइक की लाइव टेस्टिंग करें। आवाज़ की स्पष्टता और प्लेबैक सुनकर कॉल के लिए तैयार रहें।',
-        badge: 'AirPods और Bluetooth • 100% सुरक्षित व लोकल',
-        heading: '<h1><span>AirPods और Bluetooth</span> माइक टेस्ट करें</h1>',
-        heroDescription: 'AirPods और वायरलेस ब्लूटूथ हेडसेट का माइक टेस्ट करें। पिच, लाइव वॉल्यूम लेवल और लोकल रिकॉर्डिंग से आवाज़ परखें।',
-        button: 'AirPods माइक टेस्ट शुरू करें'
-      }
-    }
-  };
+  let pageFeatures = content.features;
+  let pageSteps = content.steps;
+  let pageFaqs = faqs;
+  let subpageData = null;
 
   if (pageType !== 'home') {
-    const devNames = {
-      windows: 'Windows 10 & 11',
-      mac: 'Mac & Safari',
-      teams: 'Teams & Zoom',
-      airpods: 'AirPods & Bluetooth'
-    };
-    const devLabel = devNames[pageType] || pageType;
-    const custom = subpageConfigs[pageType]?.[code];
-    if (custom) {
-      pageTitle = custom.title;
-      pageDescription = custom.description;
-      heroBadge = custom.badge;
-      heroHeading = custom.heading;
-      heroDescription = custom.heroDescription;
-      startBtnLabel = custom.button;
-    } else {
-      pageTitle = `${ui.yourMicrophone || 'Microphone Test'} - ${devLabel} | TestYourMicrophone`;
-      pageDescription = `${ui.yourMicrophone || 'Microphone test'} for ${devLabel}. ${content.heroDescription}`;
-      heroBadge = `${devLabel} • ${content.privacyBadge || '100% Local'}`;
-      heroHeading = `<h1>${ui.yourMicrophone || 'Test microphone'} <span>${devLabel}</span></h1>`;
-      heroDescription = content.heroDescription;
-      startBtnLabel = `${ui.startTest || 'Start test'} (${devLabel})`;
-    }
+    subpageData = getSubpageData(code, pageType);
+    pageTitle = subpageData.title;
+    pageDescription = subpageData.description;
+    heroBadge = subpageData.badge;
+    heroHeading = subpageData.heading;
+    heroDescription = subpageData.heroDescription;
+    startBtnLabel = subpageData.button;
+    pageFeatures = [...subpageData.features, ...content.features.slice(3)];
+    pageSteps = subpageData.steps;
+    pageFaqs = [...subpageData.faqs, ...faqs.slice(0, 4)];
   }
 
   // JSON-LD Schemas
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": `${schemas.webAppName}${pageType !== 'home' ? ` - ${pageType.charAt(0).toUpperCase() + pageType.slice(1)}` : ''}`,
+    "name": subpageData ? `${schemas.webAppName} — ${subpageData.breadcrumbLabel}` : schemas.webAppName,
     "url": pageUrl,
     "description": pageDescription,
     "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any",
+    "operatingSystem": pageType === 'windows' ? 'Windows 10, Windows 11' : pageType === 'mac' ? 'macOS' : 'Any',
     "browserRequirements": "Requires a modern browser with microphone access",
     "isAccessibleForFree": true,
     "inLanguage": code
@@ -227,7 +148,7 @@ export function generatePageHtml(locale, pageType = 'home') {
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": faqs.map(f => ({
+    "mainEntity": pageFaqs.map(f => ({
       "@type": "Question",
       "name": f.q,
       "acceptedAnswer": {
@@ -245,11 +166,11 @@ export function generatePageHtml(locale, pageType = 'home') {
       "item": path ? `${SITE_URL}/${path}/` : `${SITE_URL}/`
     }
   ];
-  if (pageType !== 'home') {
+  if (subpageData) {
     breadcrumbElements.push({
       "@type": "ListItem",
       "position": 2,
-      "name": pageType.charAt(0).toUpperCase() + pageType.slice(1),
+      "name": subpageData.breadcrumbLabel,
       "item": pageUrl
     });
   }
@@ -262,11 +183,18 @@ export function generatePageHtml(locale, pageType = 'home') {
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": schemas.howToName,
-    "description": schemas.howToDescription,
+    "name": subpageData ? subpageData.howHeading : schemas.howToName,
+    "description": subpageData ? subpageData.howLead : schemas.howToDescription,
     "totalTime": "PT1M",
     "inLanguage": code,
-    "step": schemas.howToSteps.map(step => ({
+    "step": (subpageData
+      ? subpageData.steps.map((step, idx) => ({
+          position: idx + 1,
+          name: step.title,
+          text: step.desc
+        }))
+      : schemas.howToSteps
+    ).map(step => ({
       "@type": "HowToStep",
       "position": step.position,
       "name": step.name,
@@ -298,7 +226,7 @@ export function generatePageHtml(locale, pageType = 'home') {
   }).join('\n            ');
 
   // Feature cards HTML
-  const featuresHtml = content.features.map((feat, idx) => {
+  const featuresHtml = pageFeatures.map((feat, idx) => {
     const num = String(idx + 1).padStart(2, '0');
     const highlight = idx === 0 ? ' feature-card-highlight' : '';
     return `          <article class="feature-card${highlight}" data-reveal-child>
@@ -309,7 +237,7 @@ export function generatePageHtml(locale, pageType = 'home') {
   }).join('\n');
 
   // Steps HTML
-  const stepsHtml = content.steps.map((st, idx) => {
+  const stepsHtml = pageSteps.map((st, idx) => {
     const num = String(idx + 1).padStart(2, '0');
     return `          <li><span class="step-number">${num}</span>
             <div>
@@ -320,7 +248,7 @@ export function generatePageHtml(locale, pageType = 'home') {
   }).join('\n');
 
   // FAQs HTML
-  const faqsHtml = faqs.map((f, idx) => {
+  const faqsHtml = pageFaqs.map((f, idx) => {
     const openAttr = idx === 0 ? ' open' : '';
     return `          <details${openAttr}>
             <summary><span>${f.q}</span><span class="summary-icon">+</span></summary>
@@ -339,14 +267,14 @@ export function generatePageHtml(locale, pageType = 'home') {
   const testerKicker = content.testerKicker || (code === 'hi' ? 'लाइव इनपुट मॉनिटर' : code === 'de' ? 'Live-Eingangsmonitor' : code === 'fr' ? 'Moniteur d\'entrée en direct' : code === 'es' ? 'Monitor de entrada en vivo' : 'Live input monitor');
   const testerTitle = content.testerTitle || ui.yourMicrophone || 'Your microphone';
   const featuresKicker = content.featuresKicker || content.featuresLabel || 'Features';
-  const featuresHeading = content.featuresHeading || content.featuresTitle || 'Everything you need to check your microphone.';
-  const featuresLead = content.featuresLead || content.featuresDescription || '';
+  const featuresHeading = subpageData?.featuresHeading || content.featuresHeading || content.featuresTitle || 'Everything you need to check your microphone.';
+  const featuresLead = subpageData?.featuresLead || content.featuresLead || content.featuresDescription || '';
   const howKicker = content.howKicker || content.howLabel || 'How to test your microphone';
-  const howHeading = content.howHeading || content.howTitle || 'Five seconds to a useful answer.';
-  const howLead = content.howLead || content.howDesc || '';
+  const howHeading = subpageData?.howHeading || content.howHeading || content.howTitle || 'Five seconds to a useful answer.';
+  const howLead = subpageData?.howLead || content.howLead || content.howDesc || '';
   const faqKicker = content.faqKicker || content.faqLabel || 'Microphone FAQs';
-  const faqHeading = content.faqHeading || content.faqTitle || 'How do I test my microphone?';
-  const faqLead = content.faqLead || content.faqIntro || '';
+  const faqHeading = subpageData?.faqHeading || content.faqHeading || content.faqTitle || 'How do I test my microphone?';
+  const faqLead = subpageData?.faqLead || content.faqLead || content.faqIntro || '';
   const privacyBannerHeading = content.privacyBannerHeading || content.privacyTitle || 'Your microphone stream stays on this page.';
   const privacyBannerText = content.privacyBannerText || content.privacyDesc || '';
   const privacyBannerButton = content.privacyBannerButton || content.privacyButton || ui.startTest || 'Test privately';

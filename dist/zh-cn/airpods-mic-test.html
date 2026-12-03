@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>当前麦克风 - AirPods & Bluetooth | TestYourMicrophone</title>
-  <meta name="description" content="当前麦克风 for AirPods & Bluetooth. 检测 Windows、PC、Mac 或笔记本电脑麦克风是否正常工作。在进入腾讯会议、Zoom、Teams 或微信语音前试听真实音质。100% 私密安全。" />
+  <title>AirPods & 蓝牙麦克风测试 — 无线耳机收音检测</title>
+  <meta name="description" content="在线测试 AirPods、AirPods Pro 与蓝牙耳机麦克风。检查免提模式、实时 dBFS 电平与本地回放，通话前确认无线语音清晰度。" />
   <meta name="theme-color" content="#111111" data-theme-color />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://testyourmicrophone.com/zh-cn/airpods-mic-test" />
@@ -50,15 +50,15 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TestYourMicrophone.com" />
-  <meta property="og:title" content="当前麦克风 - AirPods & Bluetooth | TestYourMicrophone" />
-  <meta property="og:description" content="当前麦克风 for AirPods & Bluetooth. 检测 Windows、PC、Mac 或笔记本电脑麦克风是否正常工作。在进入腾讯会议、Zoom、Teams 或微信语音前试听真实音质。100% 私密安全。" />
+  <meta property="og:title" content="AirPods & 蓝牙麦克风测试 — 无线耳机收音检测" />
+  <meta property="og:description" content="在线测试 AirPods、AirPods Pro 与蓝牙耳机麦克风。检查免提模式、实时 dBFS 电平与本地回放，通话前确认无线语音清晰度。" />
   <meta property="og:url" content="https://testyourmicrophone.com/zh-cn/airpods-mic-test" />
   <meta property="og:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="当前麦克风 - AirPods & Bluetooth | TestYourMicrophone" />
-  <meta name="twitter:description" content="当前麦克风 for AirPods & Bluetooth. 检测 Windows、PC、Mac 或笔记本电脑麦克风是否正常工作。在进入腾讯会议、Zoom、Teams 或微信语音前试听真实音质。100% 私密安全。" />
+  <meta name="twitter:title" content="AirPods & 蓝牙麦克风测试 — 无线耳机收音检测" />
+  <meta name="twitter:description" content="在线测试 AirPods、AirPods Pro 与蓝牙耳机麦克风。检查免提模式、实时 dBFS 电平与本地回放，通话前确认无线语音清晰度。" />
   <meta name="twitter:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
@@ -96,9 +96,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "TestYourMicrophone.com - 简体中文 - Airpods",
+  "name": "TestYourMicrophone.com - 简体中文 — AirPods 麦克风测试",
   "url": "https://testyourmicrophone.com/zh-cn/airpods-mic-test",
-  "description": "当前麦克风 for AirPods & Bluetooth. 检测 Windows、PC、Mac 或笔记本电脑麦克风是否正常工作。在进入腾讯会议、Zoom、Teams 或微信语音前试听真实音质。100% 私密安全。",
+  "description": "在线测试 AirPods、AirPods Pro 与蓝牙耳机麦克风。检查免提模式、实时 dBFS 电平与本地回放，通话前确认无线语音清晰度。",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "browserRequirements": "Requires a modern browser with microphone access",
@@ -111,6 +111,38 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "为什么在 Windows 上开启麦克风后 AirPods 音质会变闷？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "启用麦克风时蓝牙会从立体声 A2DP 切换为窄带免提模式（HFP）。请选择 Hands-Free AG Audio 并靠近电脑使用。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何单独测试左耳或右耳 AirPod 麦克风？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在 iPhone 或 Mac 的 AirPods 蓝牙设置中将麦克风设为“始终左耳”或“始终右耳”，然后在此录制两段对比。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "为什么电脑用了内置麦克风而不是我的 AirPods？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "点击“显示麦克风”手动选择 AirPods，并在系统声音设置中将其设为默认输入。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "AirPods 收音发闷怎么改善？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "轻柔清理耳机柄底部的防尘网，再通过本地回放确认效果。"
+      }
+    },
     {
       "@type": "Question",
       "name": "如何在线测试麦克风？",
@@ -142,70 +174,6 @@
         "@type": "Answer",
         "text": "进入'设置' > '系统' > '声音'，选择输入麦克风并点击'开始测试'。或者直接使用本站免安装工具实时查看分贝波形。"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Mac 电脑如何测试麦克风？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "在苹果 Mac 上打开'系统设置' > '声音' > '输入'，对着麦克风说话观察输入音量表。使用本网站也能在 Safari 或 Chrome 中即时测试。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "笔记本电脑自带麦克风怎么测？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "先确认键盘上的麦克风物理静音快捷键（如 F4/F8/Fn）未开启，然后在本页面点击开始测试，对着屏幕说话即可。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "开腾讯会议、Zoom 或 Teams 前如何确认声音？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "建议在参会前打开本站，戴上耳机开启'实时监听'功能，即可听见自己发出的声音，确认有无房间回音和杂音。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "AirPods 或蓝牙耳机麦克风如何测试？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "将 AirPods 与电脑连接，在设备下拉列表中选择 AirPods 麦克风，点击开始测试并录制 5 秒钟，回放即可判断蓝牙拾音质量。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何听到别人听到的自己的声音？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "戴上耳机，点击开始测试并开启'实时监听'，或者录制一段语音点击播放。这能让你体验到与通话对方完全一致的声音效果。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "为什么麦克风没有声音输入？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "请检查：1. 浏览器麦克风权限；2. 耳机线控上的静音开关；3. 系统隐私设置是否禁止应用访问麦克风；4. 关闭可能占用麦克风的其他软件。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "测试录音会上传到互联网上吗？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "绝对不会。本网站完全利用 HTML5 Web Audio API 在您的设备本地执行计算和临时存储，关闭网页后数据即刻清除。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "如何在不打开系统设置的情况下测试 PC 麦克风？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "直接打开 TestYourMicrophone.com 即可。它能立即测算 dBFS 分贝、基频音高，并提供免配置的本地录音试听功能。"
-      }
     }
   ]
 }
@@ -224,7 +192,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Airpods",
+      "name": "AirPods 麦克风测试",
       "item": "https://testyourmicrophone.com/zh-cn/airpods-mic-test"
     }
   ]
@@ -234,39 +202,30 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "麦克风在线测试 – 免费麦克风声音与动作测试 (PC/Mac/Win)",
-  "description": "在线测试 Windows 10、Windows 11、PC、Mac 或笔记本电脑的麦克风。实时分贝电平表、音调检测及即时录音回放，开会通话前快速确认声音效果。",
+  "name": "三步检测 AirPods 麦克风。",
+  "description": "适用于 AirPods、AirPods Pro、Max 及 Sony、Bose、Jabra 蓝牙耳机。",
   "totalTime": "PT1M",
   "inLanguage": "zh-cn",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "点击开始测试",
-      "text": "准备好授予浏览器临时麦克风权限后，点击按钮开始。",
+      "position": 1,
+      "name": "蓝牙连接 AirPods",
+      "text": "戴上 AirPods 确认蓝牙已连接，然后点击“显示麦克风”。",
       "url": "https://testyourmicrophone.com/zh-cn/airpods-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "允许麦克风权限",
-      "text": "在浏览器弹出的权限提示中选择'允许'。",
+      "position": 2,
+      "name": "选择 AirPods 作为输入",
+      "text": "在列表中选择 AirPods（Windows 下通常显示为 Hands-Free AG Audio）。",
       "url": "https://testyourmicrophone.com/zh-cn/airpods-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "正常说话观察电平",
-      "text": "以正常说话音量发声，观察彩色电平表与波形跳动。",
-      "url": "https://testyourmicrophone.com/zh-cn/airpods-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "按需切换输入设备",
-      "text": "如果连接了外接耳机或声卡，从下拉列表中选择对应设备。",
-      "url": "https://testyourmicrophone.com/zh-cn/airpods-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "试听测试录音",
-      "text": "回放刚才录制的声音片段，确认音量饱满、没有底噪爆音。",
+      "position": 3,
+      "name": "录音回放检查语音清晰度",
+      "text": "正常说话 5 秒并回放录音，确认音量与无线稳定性。",
       "url": "https://testyourmicrophone.com/zh-cn/airpods-mic-test#tester"
     }
   ]
@@ -402,11 +361,11 @@
     <section class="hero-section" id="tester" data-home-view>
       <div class="container hero-layout">
         <div class="hero-copy">
-          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> AirPods & Bluetooth • 100% 浏览器本地运行 • 零数据上传服务器</div>
-          <h1>当前麦克风 <span>AirPods & Bluetooth</span></h1>
-          <p class="hero-description">检测 Windows、PC、Mac 或笔记本电脑麦克风是否正常工作。在进入腾讯会议、Zoom、Teams 或微信语音前试听真实音质。100% 私密安全。</p>
+          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> AirPods & 蓝牙 • 100% 本地</div>
+          <h1><span>AirPods</span> 麦克风测试</h1>
+          <p class="hero-description">在浏览器中直接检测 AirPods、AirPods Pro 与蓝牙耳机的收音清晰度、左右切换与连接稳定性。</p>
           <div class="hero-actions">
-            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">开始麦克风测试 (AirPods & Bluetooth)</span></button>
+            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">开始 AirPods 测试</span></button>
           </div>
           <div class="hero-device-row">
             <label for="home-device-select">选择您的麦克风</label>
@@ -500,24 +459,24 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">功能亮点</p>
-          <h2>麦克风检测所需的一切功能，一应俱全。</h2>
-          <p class="section-lead">轻松搞定最关键的检查：是否选对了麦克风、能否拾取声音、录音听起来是否清晰无杂音。</p>
+          <h2>专为 AirPods 与蓝牙耳机打造。</h2>
+          <p class="section-lead">验证免提模式切换、人声清晰度与无线抗断连表现。</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card feature-card-highlight" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-            <h3>实时动态声波</h3>
-            <p>说话时声波跳动反馈，直观确认浏览器已正常接收到麦克风音频信号。</p><span class="feature-number">01</span>
+            <h3>左右 AirPod 单独测试</h3>
+            <p>检查左侧、右侧或自动切换的 AirPods 麦克风是否都能清晰收音。</p><span class="feature-number">01</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">⌁</div>
-            <h3>多设备自由切换</h3>
-            <p>在笔记本内置麦克风、USB 麦克风、外置摄像头或耳机耳麦之间一键切换。</p><span class="feature-number">02</span>
+            <h3>蓝牙免提输入验证</h3>
+            <p>确认电脑确实使用了蓝牙耳机麦克风，而非笔记本内置麦。</p><span class="feature-number">02</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">🎧</div>
-            <h3>听听别人眼中的你</h3>
-            <p>录制一段声音或开启零延迟耳返监听，在开会前确认你的音量大小和讲话清晰度。</p><span class="feature-number">03</span>
+            <h3>排查断续与电流杂音</h3>
+            <p>录制 5 秒本地音频，快速发现蓝牙断音、压缩发闷或风噪。</p><span class="feature-number">03</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -542,38 +501,26 @@
       <div class="container how-layout">
         <div class="how-intro">
           <p class="section-kicker">使用步骤</p>
-          <h2>五秒内获得明确答案。</h2>
-          <p>无需注册账号，无需下载客户端。连接麦克风，点击允许，开会前快速自检。</p>
+          <h2>三步检测 AirPods 麦克风。</h2>
+          <p>适用于 AirPods、AirPods Pro、Max 及 Sony、Bose、Jabra 蓝牙耳机。</p>
         </div>
         <ol class="steps-list">
           <li><span class="step-number">01</span>
             <div>
-              <h3>点击开始测试</h3>
-              <p>准备好授予浏览器临时麦克风权限后，点击按钮开始。</p>
+              <h3>蓝牙连接 AirPods</h3>
+              <p>戴上 AirPods 确认蓝牙已连接，然后点击“显示麦克风”。</p>
             </div>
           </li>
           <li><span class="step-number">02</span>
             <div>
-              <h3>允许麦克风权限</h3>
-              <p>在浏览器弹出的权限提示中选择'允许'。</p>
+              <h3>选择 AirPods 作为输入</h3>
+              <p>在列表中选择 AirPods（Windows 下通常显示为 Hands-Free AG Audio）。</p>
             </div>
           </li>
           <li><span class="step-number">03</span>
             <div>
-              <h3>正常说话观察电平</h3>
-              <p>以正常说话音量发声，观察彩色电平表与波形跳动。</p>
-            </div>
-          </li>
-          <li><span class="step-number">04</span>
-            <div>
-              <h3>按需切换输入设备</h3>
-              <p>如果连接了外接耳机或声卡，从下拉列表中选择对应设备。</p>
-            </div>
-          </li>
-          <li><span class="step-number">05</span>
-            <div>
-              <h3>试听测试录音</h3>
-              <p>回放刚才录制的声音片段，确认音量饱满、没有底噪爆音。</p>
+              <h3>录音回放检查语音清晰度</h3>
+              <p>正常说话 5 秒并回放录音，确认音量与无线稳定性。</p>
             </div>
           </li>
         </ol>
@@ -584,11 +531,27 @@
       <div class="container troubleshooting-layout">
         <div class="troubleshooting-intro">
           <p class="section-kicker">常见问题解答</p>
-          <h2>麦克风测试常见问题</h2>
-          <p>快速了解如何在 Windows 10/11、Mac、笔记本电脑、腾讯会议、Zoom、Teams 或 AirPods 上测试麦克风。</p>
+          <h2>AirPods & 蓝牙麦克风常见问题</h2>
+          <p>解答 Windows 蓝牙音质变差、左右耳单独检测及声音发闷问题。</p>
         </div>
         <div class="faq-list">
           <details open>
+            <summary><span>为什么在 Windows 上开启麦克风后 AirPods 音质会变闷？</span><span class="summary-icon">+</span></summary>
+            <p>启用麦克风时蓝牙会从立体声 A2DP 切换为窄带免提模式（HFP）。请选择 Hands-Free AG Audio 并靠近电脑使用。</p>
+          </details>
+          <details>
+            <summary><span>如何单独测试左耳或右耳 AirPod 麦克风？</span><span class="summary-icon">+</span></summary>
+            <p>在 iPhone 或 Mac 的 AirPods 蓝牙设置中将麦克风设为“始终左耳”或“始终右耳”，然后在此录制两段对比。</p>
+          </details>
+          <details>
+            <summary><span>为什么电脑用了内置麦克风而不是我的 AirPods？</span><span class="summary-icon">+</span></summary>
+            <p>点击“显示麦克风”手动选择 AirPods，并在系统声音设置中将其设为默认输入。</p>
+          </details>
+          <details>
+            <summary><span>AirPods 收音发闷怎么改善？</span><span class="summary-icon">+</span></summary>
+            <p>轻柔清理耳机柄底部的防尘网，再通过本地回放确认效果。</p>
+          </details>
+          <details>
             <summary><span>如何在线测试麦克风？</span><span class="summary-icon">+</span></summary>
             <p>点击'开始麦克风测试'，在浏览器弹窗中点击'允许'访问麦克风，然后正常说话。如果页面上的分贝波形跳动，说明麦克风正在工作。您还可以录制一段语音试听。</p>
           </details>
@@ -603,38 +566,6 @@
           <details>
             <summary><span>Windows 11 如何测试麦克风？</span><span class="summary-icon">+</span></summary>
             <p>进入'设置' > '系统' > '声音'，选择输入麦克风并点击'开始测试'。或者直接使用本站免安装工具实时查看分贝波形。</p>
-          </details>
-          <details>
-            <summary><span>Mac 电脑如何测试麦克风？</span><span class="summary-icon">+</span></summary>
-            <p>在苹果 Mac 上打开'系统设置' > '声音' > '输入'，对着麦克风说话观察输入音量表。使用本网站也能在 Safari 或 Chrome 中即时测试。</p>
-          </details>
-          <details>
-            <summary><span>笔记本电脑自带麦克风怎么测？</span><span class="summary-icon">+</span></summary>
-            <p>先确认键盘上的麦克风物理静音快捷键（如 F4/F8/Fn）未开启，然后在本页面点击开始测试，对着屏幕说话即可。</p>
-          </details>
-          <details>
-            <summary><span>开腾讯会议、Zoom 或 Teams 前如何确认声音？</span><span class="summary-icon">+</span></summary>
-            <p>建议在参会前打开本站，戴上耳机开启'实时监听'功能，即可听见自己发出的声音，确认有无房间回音和杂音。</p>
-          </details>
-          <details>
-            <summary><span>AirPods 或蓝牙耳机麦克风如何测试？</span><span class="summary-icon">+</span></summary>
-            <p>将 AirPods 与电脑连接，在设备下拉列表中选择 AirPods 麦克风，点击开始测试并录制 5 秒钟，回放即可判断蓝牙拾音质量。</p>
-          </details>
-          <details>
-            <summary><span>如何听到别人听到的自己的声音？</span><span class="summary-icon">+</span></summary>
-            <p>戴上耳机，点击开始测试并开启'实时监听'，或者录制一段语音点击播放。这能让你体验到与通话对方完全一致的声音效果。</p>
-          </details>
-          <details>
-            <summary><span>为什么麦克风没有声音输入？</span><span class="summary-icon">+</span></summary>
-            <p>请检查：1. 浏览器麦克风权限；2. 耳机线控上的静音开关；3. 系统隐私设置是否禁止应用访问麦克风；4. 关闭可能占用麦克风的其他软件。</p>
-          </details>
-          <details>
-            <summary><span>测试录音会上传到互联网上吗？</span><span class="summary-icon">+</span></summary>
-            <p>绝对不会。本网站完全利用 HTML5 Web Audio API 在您的设备本地执行计算和临时存储，关闭网页后数据即刻清除。</p>
-          </details>
-          <details>
-            <summary><span>如何在不打开系统设置的情况下测试 PC 麦克风？</span><span class="summary-icon">+</span></summary>
-            <p>直接打开 TestYourMicrophone.com 即可。它能立即测算 dBFS 分贝、基频音高，并提供免配置的本地录音试听功能。</p>
           </details>
         </div>
       </div>

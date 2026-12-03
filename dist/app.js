@@ -15,7 +15,7 @@
   const loadDevicesLabel = $("#load-devices-label");
   const homeDeviceHint = $("#home-device-hint");
   const waveform = $("#waveform");
-  const waveformBars = [...waveform.querySelectorAll("span")];
+  const waveformBars = waveform ? [...waveform.querySelectorAll("span")] : [];
   const meterShell = $("#meter-shell");
   const permissionState = $("#permission-state");
   const permissionLabel = $("#permission-label");
@@ -116,13 +116,14 @@
   const themeStorageKey = "tym-theme";
 
   function setView(view) {
+    if (!homeView || !testView) return;
     const isTestView = view === "test";
     document.body.dataset.view = isTestView ? "test" : "home";
     homeView.hidden = isTestView;
     testView.hidden = !isTestView;
     if (isTestView) {
       window.requestAnimationFrame(() => testView.focus({ preventScroll: true }));
-    } else {
+    } else if (startButton) {
       window.requestAnimationFrame(() => startButton.focus({ preventScroll: true }));
     }
   }
@@ -611,36 +612,37 @@
     else recorder.stop();
   }
 
-  startButton.addEventListener("click", requestTestStart);
-  loadDevicesButton.addEventListener("click", loadHomeDevices);
-  homeDeviceSelect.addEventListener("change", () => {
+  startButton?.addEventListener("click", requestTestStart);
+  loadDevicesButton?.addEventListener("click", loadHomeDevices);
+  homeDeviceSelect?.addEventListener("change", () => {
     const option = homeDeviceSelect.selectedOptions[0];
     setHomeSelection(homeDeviceSelect.value, option?.textContent || "");
   });
-  backToHome.addEventListener("click", async () => {
+  backToHome?.addEventListener("click", async () => {
     await stopTest();
     setView("home");
   });
-  recordButton.addEventListener("click", toggleRecording);
+  recordButton?.addEventListener("click", toggleRecording);
   loopbackButton?.addEventListener("click", toggleLoopback);
-  deviceSelect.addEventListener("change", switchDevice);
-  downloadRecording.addEventListener("click", (event) => {
+  deviceSelect?.addEventListener("change", switchDevice);
+  downloadRecording?.addEventListener("click", (event) => {
     if (downloadRecording.classList.contains("is-disabled")) event.preventDefault();
   });
 
   setTheme(getInitialTheme());
-  themeToggle.addEventListener("click", () => {
+  themeToggle?.addEventListener("click", () => {
     const nextTheme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
     setTheme(nextTheme);
     try { localStorage.setItem(themeStorageKey, nextTheme); } catch {}
   });
 
-  menuToggle.addEventListener("click", () => {
+  menuToggle?.addEventListener("click", () => {
+    if (!mobileNav) return;
     const isOpen = mobileNav.classList.toggle("is-open");
     menuToggle.setAttribute("aria-expanded", String(isOpen));
   });
-  mobileNav.addEventListener("click", (event) => {
-    if (event.target.closest("a")) { mobileNav.classList.remove("is-open"); menuToggle.setAttribute("aria-expanded", "false"); }
+  mobileNav?.addEventListener("click", (event) => {
+    if (event.target.closest("a")) { mobileNav.classList.remove("is-open"); menuToggle?.setAttribute("aria-expanded", "false"); }
   });
 
   // Language Dropdown & Navigation Persistence

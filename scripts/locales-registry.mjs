@@ -7,10 +7,10 @@ export const allLocales = {
     "englishName": "English",
     "dir": "ltr",
     "meta": {
-      "title": "How to Test your microphone | Free Mic Test",
-      "description": "Learn how to Test your microphone on Windows 10, Windows 11, PC, Mac, Teams, or a laptop with a free live mic test and local playback.",
-      "ogTitle": "How to Test your microphone | Free Mic Test",
-      "ogDescription": "Test a microphone online on Windows, PC, Mac, Teams, laptop, or AirPods with live levels and local playback."
+      "title": "Online Microphone Test — Free Instant Mic Check & Playback",
+      "description": "Test your microphone online in seconds on Windows, Mac, Teams, Zoom, or AirPods. Live dBFS meter, waveform, and 100% private local playback—no uploads.",
+      "ogTitle": "Online Microphone Test — Free Instant Mic Check & Playback",
+      "ogDescription": "Test your microphone online on Windows, Mac, Teams, Zoom, or AirPods with live dBFS levels and 100% local playback."
     },
     "ui": {
       "startTest": "Start microphone test",

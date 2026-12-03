@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>使用中のマイク - Teams & Zoom | TestYourMicrophone</title>
-  <meta name="description" content="使用中のマイク for Teams & Zoom. Windows、PC、Mac、ノートPCのマイクが正常に動作しているか確認し、ZoomやTeams、LINE通話の前に自分の声の聞こえ方をチェック。完全プライベート仕様。" />
+  <title>Teams・Zoom マイクテスト — Web会議前の音声確認</title>
+  <meta name="description" content="Microsoft Teams・Zoom・Google Meetの会議前にマイクをテスト。リアルタイムモニターやローカル録音で自分の声の聞こえ方を5秒で確認。" />
   <meta name="theme-color" content="#111111" data-theme-color />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://testyourmicrophone.com/ja/teams-mic-test" />
@@ -50,15 +50,15 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TestYourMicrophone.com" />
-  <meta property="og:title" content="使用中のマイク - Teams & Zoom | TestYourMicrophone" />
-  <meta property="og:description" content="使用中のマイク for Teams & Zoom. Windows、PC、Mac、ノートPCのマイクが正常に動作しているか確認し、ZoomやTeams、LINE通話の前に自分の声の聞こえ方をチェック。完全プライベート仕様。" />
+  <meta property="og:title" content="Teams・Zoom マイクテスト — Web会議前の音声確認" />
+  <meta property="og:description" content="Microsoft Teams・Zoom・Google Meetの会議前にマイクをテスト。リアルタイムモニターやローカル録音で自分の声の聞こえ方を5秒で確認。" />
   <meta property="og:url" content="https://testyourmicrophone.com/ja/teams-mic-test" />
   <meta property="og:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="使用中のマイク - Teams & Zoom | TestYourMicrophone" />
-  <meta name="twitter:description" content="使用中のマイク for Teams & Zoom. Windows、PC、Mac、ノートPCのマイクが正常に動作しているか確認し、ZoomやTeams、LINE通話の前に自分の声の聞こえ方をチェック。完全プライベート仕様。" />
+  <meta name="twitter:title" content="Teams・Zoom マイクテスト — Web会議前の音声確認" />
+  <meta name="twitter:description" content="Microsoft Teams・Zoom・Google Meetの会議前にマイクをテスト。リアルタイムモニターやローカル録音で自分の声の聞こえ方を5秒で確認。" />
   <meta name="twitter:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
@@ -96,9 +96,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "TestYourMicrophone.com - 日本語 - Teams",
+  "name": "TestYourMicrophone.com - 日本語 — Teams・Zoomテスト",
   "url": "https://testyourmicrophone.com/ja/teams-mic-test",
-  "description": "使用中のマイク for Teams & Zoom. Windows、PC、Mac、ノートPCのマイクが正常に動作しているか確認し、ZoomやTeams、LINE通話の前に自分の声の聞こえ方をチェック。完全プライベート仕様。",
+  "description": "Microsoft Teams・Zoom・Google Meetの会議前にマイクをテスト。リアルタイムモニターやローカル録音で自分の声の聞こえ方を5秒で確認。",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "browserRequirements": "Requires a modern browser with microphone access",
@@ -111,6 +111,38 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ここでは反応するのにMicrosoft Teamsで声が届かないのは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Teamsの「設定＞デバイス」を開き、このページで正常に動いたマイクと全く同じデバイス名を選択してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ZoomやGoogle Meetで声が遠く聞こえる原因は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ヘッドセットではなくPC内蔵マイクが使われているケースが多いです。ここでアクティブなデバイス名を確認してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "通話中だとブラウザのマイクテストが動かないことがありますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。Windowsで別アプリが排他モードでマイクを占有している場合は通話を閉じてから再実行してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "リアルタイム返聴を使う時はイヤホンが必要ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。スピーカーからハウリングが起きるため、必ずイヤホンやヘッドホンを接続してから有効にしてください。"
+      }
+    },
     {
       "@type": "Question",
       "name": "オンラインでマイクをテストするには？",
@@ -142,70 +174,6 @@
         "@type": "Answer",
         "text": "「設定」>「システム」>「サウンド」を開き、入力デバイスからマイクを選択してテストを実行します。本サイトならインストール不要ですぐにテスト可能です。"
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Macでマイクをテストする方法は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "「システム設定」>「サウンド」>「入力」を開き、話した時に入力音量インジケータが動くか確認します。本サイトでもSafariやChromeから直接テストできます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "ノートパソコンの内蔵マイクをテストするには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ファンクションキーでマイクが物理ミュートになっていないか確認し、本ページの「マイクテストを開始」を押して話しかけてください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "TeamsやZoom会議の前にマイクをチェックするには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "会議前に本サイトで「自分の声を聞く」をオンにすることで、周囲の雑音や音量のバランスを自分自身の耳で事前に確認できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "AirPodsやワイヤレスイヤホンのマイクをテストするには？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "AirPodsをPCやスマホに接続し、マイク選択メニューからAirPodsを選んでテストを開始します。短い録音で通話時の音質を確かめられます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "相手に聞こえる実際の音声を確認する方法は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "イヤホンを着用した状態で「自分の声を聞く」を有効にするか、短い録音を再生してください。相手に届く音量やこもり感を遅延なしで把握できます。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "マイクが反応しない時の対処法は？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ブラウザのアドレスバーにある鍵マークからマイク許可を確認し、マイクケーブルの挿し直しや、他の通話ソフト（Discord、Skype等）を終了して再度お試しください。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "録音した音声がインターネット上に送信される心配はありますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ありません。本ツールはWeb Audio APIを使用し、すべての波形分析や録音処理をお使いのパソコンやスマホのメモリ上でのみ実行します。"
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Windowsの設定画面を開かずに手軽にテストできますか？",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "はい。TestYourMicrophone.comをブラウザで開くだけで、dBFS単位の正確な音量と周波数測定、即時再生がワンクリックで行えます。"
-      }
     }
   ]
 }
@@ -224,7 +192,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Teams",
+      "name": "Teams・Zoomテスト",
       "item": "https://testyourmicrophone.com/ja/teams-mic-test"
     }
   ]
@@ -234,39 +202,30 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "マイクテスト オンライン – 無料マイク動作確認・音声テスト",
-  "description": "Windows 10/11、Mac、PC、ノートパソコンのマイクをブラウザ上で無料テスト。リアルタイム音量メーター、ピッチ検出、録音再生でZoomやTeams前の動作確認が可能です。",
+  "name": "会議前5秒のクイックチェック。",
+  "description": "「参加」を押す前にミュートや入力間違いを防ぎます。",
   "totalTime": "PT1M",
   "inLanguage": "ja",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "テスト開始ボタンをクリック",
-      "text": "ブラウザにマイクへのアクセス権限を与える準備ができたら開始します。",
+      "position": 1,
+      "name": "会議用ヘッドセットを選択",
+      "text": "「マイクを表示」からTeamsやZoomで使うのと同じマイクを選びます。",
       "url": "https://testyourmicrophone.com/ja/teams-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "マイクの使用を許可",
-      "text": "ブラウザのプロンプトで「許可」を選択してください。",
+      "position": 2,
+      "name": "会議と同じ声量で話す",
+      "text": "テストを開始し、音割れしない-18〜-6 dBFS程度に収まるか確認します。",
       "url": "https://testyourmicrophone.com/ja/teams-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "声を出してメーターを確認",
-      "text": "通常の音量で話しかけ、波形やレベルメーターが反応することを確認します。",
-      "url": "https://testyourmicrophone.com/ja/teams-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "必要に応じてマイクを変更",
-      "text": "複数マイクがある場合は、ドロップダウンからテストしたいデバイスを選択します。",
-      "url": "https://testyourmicrophone.com/ja/teams-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "テスト録音を再生",
-      "text": "録音した音声を再生し、声の大きさやノイズ、こもりがないか確認します。",
+      "position": 3,
+      "name": "録音再生でクリアさを確認",
+      "text": "5秒録音して聞き直し、エアコン音や反響・こもりがないか確認します。",
       "url": "https://testyourmicrophone.com/ja/teams-mic-test#tester"
     }
   ]
@@ -402,11 +361,11 @@
     <section class="hero-section" id="tester" data-home-view>
       <div class="container hero-layout">
         <div class="hero-copy">
-          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> Teams & Zoom • 100% ブラウザ内ローカル処理 • サーバー送信なし</div>
-          <h1>使用中のマイク <span>Teams & Zoom</span></h1>
-          <p class="hero-description">Windows、PC、Mac、ノートPCのマイクが正常に動作しているか確認し、ZoomやTeams、LINE通話の前に自分の声の聞こえ方をチェック。完全プライベート仕様。</p>
+          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> Teams・Zoom・Meet • 100%ローカル</div>
+          <h1><span>Teams・Zoom</span> 向けマイクテスト</h1>
+          <p class="hero-description">Teams・Zoom・Google Meetの打ち合わせ前に「聞こえていますか？」の不安を解消。5秒でヘッドセット・音量・声のクリアさを確認できます。</p>
           <div class="hero-actions">
-            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">マイクテストを開始 (Teams & Zoom)</span></button>
+            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">Teams・Zoomテストを開始</span></button>
           </div>
           <div class="hero-device-row">
             <label for="home-device-select">マイクを選択</label>
@@ -500,24 +459,24 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">主な機能</p>
-          <h2>マイクのチェックに必要なすべてが揃っています。</h2>
-          <p class="section-lead">適切なマイクが選択されているか、音声を拾っているか、録音の音質にノイズがないかを簡単かつ正確に確認できます。</p>
+          <h2>Teams・Zoom・Google Meet会議前に最適。</h2>
+          <p class="section-lead">入室前にマイク選択ミス、小さな声、生活音やエコーを素早くチェック。</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card feature-card-highlight" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-            <h3>リアルタイム音声波形</h3>
-            <p>話した瞬間に波形がリアルタイムに反応。ブラウザが正常に音声を認識しているかを一目で確認できます。</p><span class="feature-number">01</span>
+            <h3>会議前の事前ボイス確認</h3>
+            <p>短い挨拶を録音して再生すれば、会議相手に届くそのままの音質を確認できます。</p><span class="feature-number">01</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">⌁</div>
-            <h3>デバイス切り替え</h3>
-            <p>内蔵マイク、USBマイク、Webカメラ、ヘッドセットなど、利用可能なマイクを自由に切り替え可能。</p><span class="feature-number">02</span>
+            <h3>リアルタイム返聴モニター</h3>
+            <p>イヤホン装着時にライブ返聴をオンにし、マイクとの距離やノイズを即調整。</p><span class="feature-number">02</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">🎧</div>
-            <h3>相手に届く声を確認</h3>
-            <p>短いテスト録音や遅延ゼロのループバックモニターで、相手に聞こえる音量と明瞭度を直接チェック。</p><span class="feature-number">03</span>
+            <h3>使用中デバイス名を可視化</h3>
+            <p>ヘッドセットではなく遠いWebカメラのマイクが選ばれていないか名称で確認。</p><span class="feature-number">03</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -542,38 +501,26 @@
       <div class="container how-layout">
         <div class="how-intro">
           <p class="section-kicker">使い方</p>
-          <h2>わずか5秒でマイクの動作を確認。</h2>
-          <p>アカウント登録やアプリのインストールは不要。マイクを接続し、ブラウザで許可するだけで、ZoomやTeams会議の直前にすぐテストできます。</p>
+          <h2>会議前5秒のクイックチェック。</h2>
+          <p>「参加」を押す前にミュートや入力間違いを防ぎます。</p>
         </div>
         <ol class="steps-list">
           <li><span class="step-number">01</span>
             <div>
-              <h3>テスト開始ボタンをクリック</h3>
-              <p>ブラウザにマイクへのアクセス権限を与える準備ができたら開始します。</p>
+              <h3>会議用ヘッドセットを選択</h3>
+              <p>「マイクを表示」からTeamsやZoomで使うのと同じマイクを選びます。</p>
             </div>
           </li>
           <li><span class="step-number">02</span>
             <div>
-              <h3>マイクの使用を許可</h3>
-              <p>ブラウザのプロンプトで「許可」を選択してください。</p>
+              <h3>会議と同じ声量で話す</h3>
+              <p>テストを開始し、音割れしない-18〜-6 dBFS程度に収まるか確認します。</p>
             </div>
           </li>
           <li><span class="step-number">03</span>
             <div>
-              <h3>声を出してメーターを確認</h3>
-              <p>通常の音量で話しかけ、波形やレベルメーターが反応することを確認します。</p>
-            </div>
-          </li>
-          <li><span class="step-number">04</span>
-            <div>
-              <h3>必要に応じてマイクを変更</h3>
-              <p>複数マイクがある場合は、ドロップダウンからテストしたいデバイスを選択します。</p>
-            </div>
-          </li>
-          <li><span class="step-number">05</span>
-            <div>
-              <h3>テスト録音を再生</h3>
-              <p>録音した音声を再生し、声の大きさやノイズ、こもりがないか確認します。</p>
+              <h3>録音再生でクリアさを確認</h3>
+              <p>5秒録音して聞き直し、エアコン音や反響・こもりがないか確認します。</p>
             </div>
           </li>
         </ol>
@@ -584,11 +531,27 @@
       <div class="container troubleshooting-layout">
         <div class="troubleshooting-intro">
           <p class="section-kicker">よくある質問 (FAQ)</p>
-          <h2>マイクテストに関するよくある質問</h2>
-          <p>Windows 10/11、Mac、ノートパソコン、Microsoft Teams、Zoom、AirPodsでのマイクテストに関する疑問にお答えします。</p>
+          <h2>Teams・Zoomマイクのよくある質問</h2>
+          <p>オンライン会議で声が届かない・遠い・ハウリングする時の対策。</p>
         </div>
         <div class="faq-list">
           <details open>
+            <summary><span>ここでは反応するのにMicrosoft Teamsで声が届かないのは？</span><span class="summary-icon">+</span></summary>
+            <p>Teamsの「設定＞デバイス」を開き、このページで正常に動いたマイクと全く同じデバイス名を選択してください。</p>
+          </details>
+          <details>
+            <summary><span>ZoomやGoogle Meetで声が遠く聞こえる原因は？</span><span class="summary-icon">+</span></summary>
+            <p>ヘッドセットではなくPC内蔵マイクが使われているケースが多いです。ここでアクティブなデバイス名を確認してください。</p>
+          </details>
+          <details>
+            <summary><span>通話中だとブラウザのマイクテストが動かないことがありますか？</span><span class="summary-icon">+</span></summary>
+            <p>はい。Windowsで別アプリが排他モードでマイクを占有している場合は通話を閉じてから再実行してください。</p>
+          </details>
+          <details>
+            <summary><span>リアルタイム返聴を使う時はイヤホンが必要ですか？</span><span class="summary-icon">+</span></summary>
+            <p>はい。スピーカーからハウリングが起きるため、必ずイヤホンやヘッドホンを接続してから有効にしてください。</p>
+          </details>
+          <details>
             <summary><span>オンラインでマイクをテストするには？</span><span class="summary-icon">+</span></summary>
             <p>「マイクテストを開始」をクリックし、ブラウザのマイク許可ダイアログで「許可」を選んで声を出してください。メーターが動けば音声が入力されています。録音して聞き直すことも可能です。</p>
           </details>
@@ -603,38 +566,6 @@
           <details>
             <summary><span>Windows 11でマイクをテストするには？</span><span class="summary-icon">+</span></summary>
             <p>「設定」>「システム」>「サウンド」を開き、入力デバイスからマイクを選択してテストを実行します。本サイトならインストール不要ですぐにテスト可能です。</p>
-          </details>
-          <details>
-            <summary><span>Macでマイクをテストする方法は？</span><span class="summary-icon">+</span></summary>
-            <p>「システム設定」>「サウンド」>「入力」を開き、話した時に入力音量インジケータが動くか確認します。本サイトでもSafariやChromeから直接テストできます。</p>
-          </details>
-          <details>
-            <summary><span>ノートパソコンの内蔵マイクをテストするには？</span><span class="summary-icon">+</span></summary>
-            <p>ファンクションキーでマイクが物理ミュートになっていないか確認し、本ページの「マイクテストを開始」を押して話しかけてください。</p>
-          </details>
-          <details>
-            <summary><span>TeamsやZoom会議の前にマイクをチェックするには？</span><span class="summary-icon">+</span></summary>
-            <p>会議前に本サイトで「自分の声を聞く」をオンにすることで、周囲の雑音や音量のバランスを自分自身の耳で事前に確認できます。</p>
-          </details>
-          <details>
-            <summary><span>AirPodsやワイヤレスイヤホンのマイクをテストするには？</span><span class="summary-icon">+</span></summary>
-            <p>AirPodsをPCやスマホに接続し、マイク選択メニューからAirPodsを選んでテストを開始します。短い録音で通話時の音質を確かめられます。</p>
-          </details>
-          <details>
-            <summary><span>相手に聞こえる実際の音声を確認する方法は？</span><span class="summary-icon">+</span></summary>
-            <p>イヤホンを着用した状態で「自分の声を聞く」を有効にするか、短い録音を再生してください。相手に届く音量やこもり感を遅延なしで把握できます。</p>
-          </details>
-          <details>
-            <summary><span>マイクが反応しない時の対処法は？</span><span class="summary-icon">+</span></summary>
-            <p>ブラウザのアドレスバーにある鍵マークからマイク許可を確認し、マイクケーブルの挿し直しや、他の通話ソフト（Discord、Skype等）を終了して再度お試しください。</p>
-          </details>
-          <details>
-            <summary><span>録音した音声がインターネット上に送信される心配はありますか？</span><span class="summary-icon">+</span></summary>
-            <p>ありません。本ツールはWeb Audio APIを使用し、すべての波形分析や録音処理をお使いのパソコンやスマホのメモリ上でのみ実行します。</p>
-          </details>
-          <details>
-            <summary><span>Windowsの設定画面を開かずに手軽にテストできますか？</span><span class="summary-icon">+</span></summary>
-            <p>はい。TestYourMicrophone.comをブラウザで開くだけで、dBFS単位の正確な音量と周波数測定、即時再生がワンクリックで行えます。</p>
           </details>
         </div>
       </div>

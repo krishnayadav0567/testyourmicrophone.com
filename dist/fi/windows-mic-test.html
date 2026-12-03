@@ -4,8 +4,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mikrofonisi - Windows 10 & 11 | TestYourMicrophone</title>
-  <meta name="description" content="Mikrofonisi for Windows 10 & 11. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen." />
+  <title>Windows 10 & 11 Mikrofonitesti — Ilmainen PC-Testi</title>
+  <meta name="description" content="Testaa mikrofoni Windows 10-, Windows 11- tai PC-koneella selaimessa. Tarkista Realtek-, USB- ja kuulokemikrofonit live-dBFS-mittarilla ja toistolla." />
   <meta name="theme-color" content="#111111" data-theme-color />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://testyourmicrophone.com/fi/windows-mic-test" />
@@ -50,15 +50,15 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TestYourMicrophone.com" />
-  <meta property="og:title" content="Mikrofonisi - Windows 10 & 11 | TestYourMicrophone" />
-  <meta property="og:description" content="Mikrofonisi for Windows 10 & 11. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen." />
+  <meta property="og:title" content="Windows 10 & 11 Mikrofonitesti — Ilmainen PC-Testi" />
+  <meta property="og:description" content="Testaa mikrofoni Windows 10-, Windows 11- tai PC-koneella selaimessa. Tarkista Realtek-, USB- ja kuulokemikrofonit live-dBFS-mittarilla ja toistolla." />
   <meta property="og:url" content="https://testyourmicrophone.com/fi/windows-mic-test" />
   <meta property="og:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mikrofonisi - Windows 10 & 11 | TestYourMicrophone" />
-  <meta name="twitter:description" content="Mikrofonisi for Windows 10 & 11. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen." />
+  <meta name="twitter:title" content="Windows 10 & 11 Mikrofonitesti — Ilmainen PC-Testi" />
+  <meta name="twitter:description" content="Testaa mikrofoni Windows 10-, Windows 11- tai PC-koneella selaimessa. Tarkista Realtek-, USB- ja kuulokemikrofonit live-dBFS-mittarilla ja toistolla." />
   <meta name="twitter:image" content="https://testyourmicrophone.com/assets/og-image.png" />
   <link rel="stylesheet" href="/styles.css" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin />
@@ -96,11 +96,11 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "TestYourMicrophone.com - Suomi - Windows",
+  "name": "TestYourMicrophone.com - Suomi — Windows Mikrofonitesti",
   "url": "https://testyourmicrophone.com/fi/windows-mic-test",
-  "description": "Mikrofonisi for Windows 10 & 11. Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen.",
+  "description": "Testaa mikrofoni Windows 10-, Windows 11- tai PC-koneella selaimessa. Tarkista Realtek-, USB- ja kuulokemikrofonit live-dBFS-mittarilla ja toistolla.",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
+  "operatingSystem": "Windows 10, Windows 11",
   "browserRequirements": "Requires a modern browser with microphone access",
   "isAccessibleForFree": true,
   "inLanguage": "fi"
@@ -111,6 +111,38 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Miksi Windows 11 -mikrofonini ei näy Chromessa tai Edgessä?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Avaa Asetukset > Tietosuoja ja suojaus > Mikrofoni ja varmista, että mikrofonin käyttö sekä työpöytäsovellusten käyttö ovat päällä."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miten nostan hiljaisen Realtek-mikrofonin tasoa Windowsissa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mene Asetukset > Järjestelmä > Ääni > Syöttö, valitse mikrofoni ja nosta tulovoimakkuus 80–100 %:iin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Voinko testata USB-mikrofonin tai kuulokemikin Windows-kannettavalla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä. Kytke laite, klikkaa Näytä mikrofonit, valitse laite listasta ja aloita testi."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Miksi Windows-äänitteessä kuuluu suhinaa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Laske Mikrofonivahvistus arvoon +0 dB tai +10 dB kohdassa Ääni > Tallennus > Tasot ja testaa uudelleen."
+      }
+    },
     {
       "@type": "Question",
       "name": "Miten testaan mikrofonin netissä?",
@@ -142,70 +174,6 @@
         "@type": "Answer",
         "text": "Avaa Asetukset > Ääni, valitse mikrofoni ja käynnistä syöttötesti. Voit testata sen myös suoraan tällä sivulla ilman asetusikkunoiden avaamista."
       }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata mikrofoni Mac-tietokoneella?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Avaa Järjestelmäasetukset > Ääni > Syöttö ja puhu nähdäksesi syöttötason liikkuvan. Voit testata myös tällä sivustolla Safarissa tai Chromessa."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata kannettavan tietokoneen oma mikrofoni?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Varmista, ettei näppäimistön mykistyspainike ole päällä, paina tällä sivulla testipainiketta ja puhu normaalisti ruudulle päin."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata mikrofoni ennen Zoom- tai Teams-kokousta?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ennen kokousta avaa tämä sivu ja laita päälle 'Kuuntele omaa ääntä'. Kuulet äänesi juuri siten kuin muut kokoukseen osallistujat sen kuulevat."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten testata AirPods- tai Bluetooth-kuulokkeiden mikrofoni?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yhdistä AirPods tietokoneeseen, valitse ne laitelistasta ja aloita testi. Äänitä 5 sekuntia tarkistaaksesi äänenlaadun."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miten kuulla oma ääni siten kuin muut sen kuulevat?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Laita kuulokkeet päähän, aloita testi ja kytke 'Kuuntele omaa ääntä' päälle. Kuulet puheesi reaaliajassa ilman viivettä."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Miksi mikrofoni ei toimi lainkaan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tarkista selaimen mikrofoniluvat, johdon fyysinen mykistyskytkin ja sulje muut sovellukset (Discord, Skype), jotka saattavat varata mikrofonin."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Lähetetäänkö äänitteeni internetiin?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ei koskaan. Testi käyttää Web Audio API -rajapintaa ja käsittelee kaiken paikallisesti tietokoneellasi."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Voiko tietokoneen mikrofonin testata avaamatta Windowsin asetuksia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Kyllä, avaa vain TestYourMicrophone.com selaimessasi. Se näyttää dBFS-desibelit, taajuuden ja toistaa äänitteen yhdellä napsautuksella."
-      }
     }
   ]
 }
@@ -224,7 +192,7 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Windows",
+      "name": "Windows Mikrofonitesti",
       "item": "https://testyourmicrophone.com/fi/windows-mic-test"
     }
   ]
@@ -234,39 +202,30 @@
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "Testaa mikrofoni netissä – Ilmainen mikrofonitesti (PC, Mac)",
-  "description": "Testaa toimiiko mikrofonisi Windows 10, 11, PC- tai Mac-tietokoneella. Reaaliaikainen desibelimittari, taajuustunnistus ja paikallinen toisto ilman palvelinlatausta.",
+  "name": "Testaa Windows-mikrofoni 3 vaiheessa.",
+  "description": "Toimii Edgessä, Chromessa ja Firefoxissa ilman asennuksia.",
   "totalTime": "PT1M",
   "inLanguage": "fi",
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Napsauta aloituspainiketta",
-      "text": "Aloita testi, kun olet valmis antamaan selaimelle mikrofonin käyttöoikeuden.",
+      "position": 1,
+      "name": "Salli mikrofoni Windowsissa",
+      "text": "Paina Aloita Windows-mikrofonitesti ja valitse Salli. Tarkista tarvittaessa Windowsin tietosuoja-asetukset.",
       "url": "https://testyourmicrophone.com/fi/windows-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "Salli mikrofonin käyttö",
-      "text": "Valitse 'Salli' (Allow) selaimen esittämässä ikkunassa.",
+      "position": 2,
+      "name": "Valitse PC-mikrofonisi",
+      "text": "Valitse listasta Realtek-, USB- tai kuulokemikrofoni ja puhu normaalilla äänellä.",
       "url": "https://testyourmicrophone.com/fi/windows-mic-test#tester"
     },
     {
       "@type": "HowToStep",
-      "name": "Puhu ja seuraa mittaria",
-      "text": "Puhu normaalilla äänellä ja varmista, että tasopalkit ja aaltomuoto reagoivat.",
-      "url": "https://testyourmicrophone.com/fi/windows-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "Vaihda mikrofonia tarvittaessa",
-      "text": "Valitse kuulokemikrofoni tai erillinen USB-mikrofoni laitelistasta.",
-      "url": "https://testyourmicrophone.com/fi/windows-mic-test#tester"
-    },
-    {
-      "@type": "HowToStep",
-      "name": "Kuuntele testiäänite",
-      "text": "Toista äänittämäsi näyte varmistaaksesi, että äänesi kuuluu kirkkaasti ja ilman kohinaa.",
+      "position": 3,
+      "name": "Tarkista dBFS ja kuuntele",
+      "text": "Tavoittele -24…-6 dBFS tasoa ja kuuntele lyhyt paikallinen näyte.",
       "url": "https://testyourmicrophone.com/fi/windows-mic-test#tester"
     }
   ]
@@ -402,11 +361,11 @@
     <section class="hero-section" id="tester" data-home-view>
       <div class="container hero-layout">
         <div class="hero-copy">
-          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> Windows 10 & 11 • 100% Selaimessa & Paikallinen • Ei palvelinlähetyksiä</div>
-          <h1>Mikrofonisi <span>Windows 10 & 11</span></h1>
-          <p class="hero-description">Tarkista toimiiko mikrofonisi Windows-, PC-, Mac- tai kannettavalla tietokoneella—ja kuuntele miltä kuulostat ennen Zoom-, Teams- tai Google Meet -puheluita. 100% yksityinen.</p>
+          <div class="privacy-badge"><span class="privacy-badge-icon" aria-hidden="true">✓</span> Windows 10 & 11 • 100% Paikallinen</div>
+          <h1>Testaa mikrofoni <span>Windowsissa</span></h1>
+          <p class="hero-description">Tarkista Realtek-, USB-, webkamera- ja kuulokemikrofonit Windows 10:ssä ja 11:ssä suoraan selaimessa—reaaliaikainen dBFS-taso ja paikallinen toisto.</p>
           <div class="hero-actions">
-            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">Aloita mikrofonitesti (Windows 10 & 11)</span></button>
+            <button class="primary-button" id="start-test" type="button"><span class="button-icon" aria-hidden="true">🎤</span><span id="start-test-label">Aloita Windows-mikrofonitesti</span></button>
           </div>
           <div class="hero-device-row">
             <label for="home-device-select">Valitse mikrofoni</label>
@@ -500,24 +459,24 @@
       <div class="container">
         <div class="section-header">
           <p class="section-kicker">Ominaisuudet</p>
-          <h2>Kaikki mitä tarvitset mikrofonisi tarkistamiseen.</h2>
-          <p class="section-lead">Selkeät työkalut tärkeimpiin tarkistuksiin: onko oikea mikrofoni valittuna, poimiiko se äänesi ja kuuluuko äänite puhtaasti?</p>
+          <h2>Tehty Windows 10 & 11 -äänitarkistuksiin.</h2>
+          <p class="section-lead">Löydä mykistetyt tulot, väärä liitäntä tai matala äänenvoimakkuus sekunneissa.</p>
         </div>
         <div class="feature-grid">
           <article class="feature-card feature-card-highlight" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
-            <h3>Reaaliaikainen ääniaalto</h3>
-            <p>Näe vaste heti kun puhut. Liikkuva aaltomuoto vahvistaa, että selain vastaanottaa mikrofonisi äänen.</p><span class="feature-number">01</span>
+            <h3>Windowsin tietosuojatarkistus</h3>
+            <p>Varmista heti, että Asetukset > Tietosuoja > Mikrofoni sallii selaimen käytön.</p><span class="feature-number">01</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">⌁</div>
-            <h3>Valitse äänilaite</h3>
-            <p>Vaihda vaivattomasti kannettavan sisäisen mikrofonin, USB-mikrofonin, web-kameran tai kuulokemikrofonin välillä.</p><span class="feature-number">02</span>
+            <h3>Realtek- ja USB-laitevalinta</h3>
+            <p>Vaihda Realtek Audion, USB-mikrofonin, webkameran ja 3,5 mm kuulokkeiden välillä.</p><span class="feature-number">02</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true">🎧</div>
-            <h3>Kuule mitä muut kuulevat</h3>
-            <p>Tee lyhyt äänite tai kuuntele ääntäsi reaaliajassa ilman viivettä äänenvoimakkuuden arvioimiseksi.</p><span class="feature-number">03</span>
+            <h3>Live dBFS ja kohinatesti</h3>
+            <p>Havaitse liian hiljainen taso tai Windowsin mikrofonivahvistuksen suhina paikallisella äänitteellä.</p><span class="feature-number">03</span>
           </article>
           <article class="feature-card" data-reveal-child>
             <div class="feature-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -542,38 +501,26 @@
       <div class="container how-layout">
         <div class="how-intro">
           <p class="section-kicker">Käyttöohjeet</p>
-          <h2>Tulos viidessä sekunnissa.</h2>
-          <p>Ei rekisteröitymistä, ei ohjelmien latausta. Liitä mikrofoni, anna lupa ja testaa äänesi ennen etäpalaveria.</p>
+          <h2>Testaa Windows-mikrofoni 3 vaiheessa.</h2>
+          <p>Toimii Edgessä, Chromessa ja Firefoxissa ilman asennuksia.</p>
         </div>
         <ol class="steps-list">
           <li><span class="step-number">01</span>
             <div>
-              <h3>Napsauta aloituspainiketta</h3>
-              <p>Aloita testi, kun olet valmis antamaan selaimelle mikrofonin käyttöoikeuden.</p>
+              <h3>Salli mikrofoni Windowsissa</h3>
+              <p>Paina Aloita Windows-mikrofonitesti ja valitse Salli. Tarkista tarvittaessa Windowsin tietosuoja-asetukset.</p>
             </div>
           </li>
           <li><span class="step-number">02</span>
             <div>
-              <h3>Salli mikrofonin käyttö</h3>
-              <p>Valitse 'Salli' (Allow) selaimen esittämässä ikkunassa.</p>
+              <h3>Valitse PC-mikrofonisi</h3>
+              <p>Valitse listasta Realtek-, USB- tai kuulokemikrofoni ja puhu normaalilla äänellä.</p>
             </div>
           </li>
           <li><span class="step-number">03</span>
             <div>
-              <h3>Puhu ja seuraa mittaria</h3>
-              <p>Puhu normaalilla äänellä ja varmista, että tasopalkit ja aaltomuoto reagoivat.</p>
-            </div>
-          </li>
-          <li><span class="step-number">04</span>
-            <div>
-              <h3>Vaihda mikrofonia tarvittaessa</h3>
-              <p>Valitse kuulokemikrofoni tai erillinen USB-mikrofoni laitelistasta.</p>
-            </div>
-          </li>
-          <li><span class="step-number">05</span>
-            <div>
-              <h3>Kuuntele testiäänite</h3>
-              <p>Toista äänittämäsi näyte varmistaaksesi, että äänesi kuuluu kirkkaasti ja ilman kohinaa.</p>
+              <h3>Tarkista dBFS ja kuuntele</h3>
+              <p>Tavoittele -24…-6 dBFS tasoa ja kuuntele lyhyt paikallinen näyte.</p>
             </div>
           </li>
         </ol>
@@ -584,11 +531,27 @@
       <div class="container troubleshooting-layout">
         <div class="troubleshooting-intro">
           <p class="section-kicker">Usein kysytyt kysymykset</p>
-          <h2>Usein kysyttyä mikrofonitestistä</h2>
-          <p>Pikaiset vastaukset mikrofonin testaamiseen verkossa, Windows 10 & 11:ssä, Macilla, Teamsissa, Zoomissa tai AirPods-kuulokkeilla.</p>
+          <h2>Windows-mikrofonitestin usein kysytyt</h2>
+          <p>Nopeat ratkaisut, jos Windows 10- tai 11-mikrofoni on hiljainen tai puuttuu.</p>
         </div>
         <div class="faq-list">
           <details open>
+            <summary><span>Miksi Windows 11 -mikrofonini ei näy Chromessa tai Edgessä?</span><span class="summary-icon">+</span></summary>
+            <p>Avaa Asetukset > Tietosuoja ja suojaus > Mikrofoni ja varmista, että mikrofonin käyttö sekä työpöytäsovellusten käyttö ovat päällä.</p>
+          </details>
+          <details>
+            <summary><span>Miten nostan hiljaisen Realtek-mikrofonin tasoa Windowsissa?</span><span class="summary-icon">+</span></summary>
+            <p>Mene Asetukset > Järjestelmä > Ääni > Syöttö, valitse mikrofoni ja nosta tulovoimakkuus 80–100 %:iin.</p>
+          </details>
+          <details>
+            <summary><span>Voinko testata USB-mikrofonin tai kuulokemikin Windows-kannettavalla?</span><span class="summary-icon">+</span></summary>
+            <p>Kyllä. Kytke laite, klikkaa Näytä mikrofonit, valitse laite listasta ja aloita testi.</p>
+          </details>
+          <details>
+            <summary><span>Miksi Windows-äänitteessä kuuluu suhinaa?</span><span class="summary-icon">+</span></summary>
+            <p>Laske Mikrofonivahvistus arvoon +0 dB tai +10 dB kohdassa Ääni > Tallennus > Tasot ja testaa uudelleen.</p>
+          </details>
+          <details>
             <summary><span>Miten testaan mikrofonin netissä?</span><span class="summary-icon">+</span></summary>
             <p>Napsauta 'Aloita mikrofonitesti', salli käyttö selaimessa ja puhu tavallisella äänellä. Äänitasomittari liikkuu, kun mikrofoni havaitsee äänesi. Voit myös äänittää lyhyen näytteen ja kuunnella sen heti.</p>
           </details>
@@ -603,38 +566,6 @@
           <details>
             <summary><span>Miten testata mikrofoni Windows 11:ssä?</span><span class="summary-icon">+</span></summary>
             <p>Avaa Asetukset > Ääni, valitse mikrofoni ja käynnistä syöttötesti. Voit testata sen myös suoraan tällä sivulla ilman asetusikkunoiden avaamista.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata mikrofoni Mac-tietokoneella?</span><span class="summary-icon">+</span></summary>
-            <p>Avaa Järjestelmäasetukset > Ääni > Syöttö ja puhu nähdäksesi syöttötason liikkuvan. Voit testata myös tällä sivustolla Safarissa tai Chromessa.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata kannettavan tietokoneen oma mikrofoni?</span><span class="summary-icon">+</span></summary>
-            <p>Varmista, ettei näppäimistön mykistyspainike ole päällä, paina tällä sivulla testipainiketta ja puhu normaalisti ruudulle päin.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata mikrofoni ennen Zoom- tai Teams-kokousta?</span><span class="summary-icon">+</span></summary>
-            <p>Ennen kokousta avaa tämä sivu ja laita päälle 'Kuuntele omaa ääntä'. Kuulet äänesi juuri siten kuin muut kokoukseen osallistujat sen kuulevat.</p>
-          </details>
-          <details>
-            <summary><span>Miten testata AirPods- tai Bluetooth-kuulokkeiden mikrofoni?</span><span class="summary-icon">+</span></summary>
-            <p>Yhdistä AirPods tietokoneeseen, valitse ne laitelistasta ja aloita testi. Äänitä 5 sekuntia tarkistaaksesi äänenlaadun.</p>
-          </details>
-          <details>
-            <summary><span>Miten kuulla oma ääni siten kuin muut sen kuulevat?</span><span class="summary-icon">+</span></summary>
-            <p>Laita kuulokkeet päähän, aloita testi ja kytke 'Kuuntele omaa ääntä' päälle. Kuulet puheesi reaaliajassa ilman viivettä.</p>
-          </details>
-          <details>
-            <summary><span>Miksi mikrofoni ei toimi lainkaan?</span><span class="summary-icon">+</span></summary>
-            <p>Tarkista selaimen mikrofoniluvat, johdon fyysinen mykistyskytkin ja sulje muut sovellukset (Discord, Skype), jotka saattavat varata mikrofonin.</p>
-          </details>
-          <details>
-            <summary><span>Lähetetäänkö äänitteeni internetiin?</span><span class="summary-icon">+</span></summary>
-            <p>Ei koskaan. Testi käyttää Web Audio API -rajapintaa ja käsittelee kaiken paikallisesti tietokoneellasi.</p>
-          </details>
-          <details>
-            <summary><span>Voiko tietokoneen mikrofonin testata avaamatta Windowsin asetuksia?</span><span class="summary-icon">+</span></summary>
-            <p>Kyllä, avaa vain TestYourMicrophone.com selaimessasi. Se näyttää dBFS-desibelit, taajuuden ja toistaa äänitteen yhdellä napsautuksella.</p>
           </details>
         </div>
       </div>

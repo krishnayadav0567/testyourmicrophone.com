@@ -110,6 +110,47 @@ export function generateMockBingData(siteUrl) {
   };
 }
 
+export function prioritizeBingUrls(sitemapUrls, baseUrl, explicitUrls = []) {
+  const base = baseUrl.replace(/\/$/, '');
+  const priorityOrder = [
+    `${base}/`,
+    `${base}/windows-mic-test`,
+    `${base}/mac-mic-test`,
+    `${base}/teams-mic-test`,
+    `${base}/airpods-mic-test`,
+    `${base}/de/`,
+    `${base}/fr/`,
+    `${base}/es/`,
+    `${base}/ja/`,
+    `${base}/pt/`,
+    `${base}/it/`,
+    `${base}/nl/`,
+    `${base}/ko/`,
+    `${base}/hi/`,
+    `${base}/vi/`,
+    `${base}/de/windows-mic-test`,
+    `${base}/de/teams-mic-test`,
+    `${base}/fr/windows-mic-test`,
+    `${base}/fr/teams-mic-test`,
+    `${base}/es/windows-mic-test`,
+    `${base}/es/teams-mic-test`,
+    `${base}/ja/mac-mic-test`,
+    `${base}/ja/airpods-mic-test`,
+    `${base}/hi/windows-mic-test`,
+    `${base}/vi/teams-mic-test`,
+    `${base}/pt/windows-mic-test`,
+    `${base}/privacy`,
+    `${base}/terms`
+  ];
+  const validSet = new Set(sitemapUrls);
+  const prioritized = [
+    ...explicitUrls,
+    ...priorityOrder.filter((u) => validSet.has(u)),
+    ...sitemapUrls
+  ];
+  return [...new Set(prioritized)];
+}
+
 export async function runBingAutomation(options = {}) {
   const apiKey = options.mock ? 'mock-key' : loadApiKey(options.apiKey);
   if (!apiKey && !options.mock) {
@@ -197,19 +238,31 @@ export async function runBingAutomation(options = {}) {
     }
 
     const sitemapUrls = await discoverSitemapUrls(siteUrl);
-    const urlsToSubmit = [
-      ...(options.submitUrls || []),
-      ...sitemapUrls
-    ];
-    const uniqueUrls = [...new Set(urlsToSubmit)];
+    const uniqueUrls = prioritizeBingUrls(sitemapUrls, siteUrl, options.submitUrls || []);
+    const dailyLimit = Number.isFinite(quota?.DailyQuota) ? Math.max(0, quota.DailyQuota) : 10;
+    const directBatch = uniqueUrls.slice(0, dailyLimit);
+    const skippedCount = Math.max(0, uniqueUrls.length - directBatch.length);
 
-    for (const u of uniqueUrls) {
+    if (dailyLimit === 0) {
+      console.log(`\x1b[33mSkipping direct SubmitUrl (daily Bing quota is 0; all ${uniqueUrls.length} URLs will sync via IndexNow).\x1b[0m`);
+    } else {
+      console.log(`Submitting top ${directBatch.length} priority URLs directly to Bing (within daily quota ${dailyLimit}; remaining ${skippedCount} synced via IndexNow)...`);
+    }
+
+    for (const u of directBatch) {
       try {
         await callBingApi('SubmitUrl', apiKey, 'POST', { siteUrl, url: u });
         submittedDirectly.push({ url: u, status: 'SUCCESS' });
         console.log(`\x1b[32m✔ Submitted URL directly to Bing:\x1b[0m ${u}`);
       } catch (err) {
-        submittedDirectly.push({ url: u, status: 'NOTICE', error: err.message });
+        const isQuotaExhausted = /ErrorCode["']?\s*:\s*8\b|quota/i.test(err.message);
+        if (isQuotaExhausted) {
+          submittedDirectly.push({ url: u, status: 'QUOTA_SKIPPED', error: err.message });
+          console.log(`\x1b[33m⏭ Bing daily SubmitUrl quota reached; deferring remaining URLs to IndexNow.\x1b[0m`);
+          break;
+        }
+        submittedDirectly.push({ url: u, status: 'ERROR', error: err.message });
+        console.warn(`\x1b[31m✖ SubmitUrl error for ${u}:\x1b[0m ${err.message}`);
       }
     }
 
@@ -287,8 +340,16 @@ export async function runBingAutomation(options = {}) {
     `| URL | Status |`,
     `| :--- | :--- |`,
     ...(submittedDirectly.length > 0
-      ? submittedDirectly.map((s) => `| \`${s.url}\` | ${s.status === 'SUCCESS' ? '🟢 SUBMITTED' : '🟡 ACCEPTED'} |`)
-      : [`| (None submitted) | — |`]),
+      ? submittedDirectly.map((s) => {
+          const badge =
+            s.status === 'SUCCESS'
+              ? '🟢 SUBMITTED'
+              : s.status === 'QUOTA_SKIPPED'
+                ? '⏭️ QUOTA_SKIPPED'
+                : '🔴 ERROR';
+          return `| \`${s.url}\` | ${badge} |`;
+        })
+      : [`| (Quota exhausted — synced via IndexNow) | ⏭️ INDEXNOW |`]),
     ``,
     `## Recommendations & Next Steps`,
     ``,

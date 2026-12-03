@@ -37,7 +37,7 @@ function parseArgs(args) {
   const options = {
     credentialsPath: null,
     siteUrl: DEFAULT_SITE_URL,
-    maxUrls: 15,
+    maxUrls: 25,
     mock: false,
     submitSitemap: false,
     urls: []
@@ -558,7 +558,7 @@ export async function run() {
     console.warn(`Could not query sitemaps: ${err.message}`);
   }
 
-  // 3. URLs to Inspect
+  // 3. URLs to Inspect (stratified across root, EN subpages, legal, and non-EN homepages + subpages)
   const baseUrl = options.siteUrl.replace(/\/$/, '');
   let targetUrls = [];
 
@@ -567,7 +567,35 @@ export async function run() {
   } else {
     const localSitemapUrls = extractUrlsFromLocalSitemap();
     if (localSitemapUrls.length > 0) {
-      targetUrls = localSitemapUrls;
+      const priorityRoutes = [
+        '/',
+        '/windows-mic-test',
+        '/mac-mic-test',
+        '/teams-mic-test',
+        '/airpods-mic-test',
+        '/privacy',
+        '/terms',
+        '/de/',
+        '/de/windows-mic-test',
+        '/fr/',
+        '/fr/teams-mic-test',
+        '/es/',
+        '/es/mac-mic-test',
+        '/ja/',
+        '/ja/airpods-mic-test',
+        '/hi/',
+        '/hi/windows-mic-test',
+        '/vi/',
+        '/vi/teams-mic-test',
+        '/pt/',
+        '/pt/windows-mic-test',
+        '/it/',
+        '/nl/',
+        '/ko/',
+        '/zh-cn/'
+      ].map((p) => `${baseUrl}${p}`);
+      const valid = new Set(localSitemapUrls);
+      targetUrls = [...new Set([...priorityRoutes.filter((u) => valid.has(u)), ...localSitemapUrls])];
     } else {
       targetUrls = DEFAULT_SAMPLE_ROUTES;
     }

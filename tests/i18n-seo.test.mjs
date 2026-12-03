@@ -45,6 +45,80 @@ describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
     assert.ok(urls.includes('https://testyourmicrophone.com/ar/'));
     assert.ok(urls.includes('https://testyourmicrophone.com/privacy'));
     assert.ok(urls.includes('https://testyourmicrophone.com/terms'));
+    const lastmodMatches = [...xml.matchAll(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g)];
+    assert.equal(lastmodMatches.length, 162, `Expected 162 <lastmod> tags in sitemap, got ${lastmodMatches.length}`);
+  });
+
+  test('every specialized subpage across all 32 locales has native non-fallback metadata, features, steps, FAQs, and HowTo schema', () => {
+    const subpages = ['windows-mic-test.html', 'mac-mic-test.html', 'teams-mic-test.html', 'airpods-mic-test.html'];
+    const fallbackPhrases = [
+      ' for Windows 10 & 11.',
+      ' for Mac & Safari.',
+      ' for Teams & Zoom.',
+      ' for AirPods & Bluetooth.',
+      ' | TestYourMicrophone</title>'
+    ];
+
+    const extractTag = (html, regex) => {
+      const m = html.match(regex);
+      return m ? m[1].trim() : '';
+    };
+
+    for (const lang of languageList) {
+      const homeRel = lang.path ? `${lang.path}/index.html` : 'index.html';
+      const homeHtml = readFileSync(resolve(distDir, homeRel), 'utf8');
+      const homeTitle = extractTag(homeHtml, /<title>([^<]+)<\/title>/i);
+      const homeDesc = extractTag(homeHtml, /<meta\s+name="description"\s+content="([^"]+)"/i);
+      const homeH1 = extractTag(homeHtml, /<h1>([\s\S]*?)<\/h1>/i);
+      const homeFirstFaq = extractTag(homeHtml, /<summary><span>([^<]+)<\/span>/i);
+
+      const seenTitles = new Set([homeTitle]);
+      const seenDescs = new Set([homeDesc]);
+      const seenH1s = new Set([homeH1]);
+      const seenFirstFaqs = new Set([homeFirstFaq]);
+      const seenHowToNames = new Set();
+
+      for (const sp of subpages) {
+        const rel = lang.path ? `${lang.path}/${sp}` : sp;
+        const html = readFileSync(resolve(distDir, rel), 'utf8');
+
+        for (const phrase of fallbackPhrases) {
+          assert.ok(!html.includes(phrase), `English fallback phrase "${phrase}" leaked into dist/${rel}`);
+        }
+
+        const title = extractTag(html, /<title>([^<]+)<\/title>/i);
+        const desc = extractTag(html, /<meta\s+name="description"\s+content="([^"]+)"/i);
+        const h1 = extractTag(html, /<h1>([\s\S]*?)<\/h1>/i);
+        const firstFaq = extractTag(html, /<summary><span>([^<]+)<\/span>/i);
+
+        assert.ok(!seenTitles.has(title), `Duplicate <title> "${title}" in dist/${rel}`);
+        seenTitles.add(title);
+        assert.ok(!seenDescs.has(desc), `Duplicate meta description in dist/${rel}`);
+        seenDescs.add(desc);
+        assert.ok(!seenH1s.has(h1), `Duplicate <h1> in dist/${rel}`);
+        seenH1s.add(h1);
+        assert.ok(!seenFirstFaqs.has(firstFaq), `Duplicate first FAQ "${firstFaq}" in dist/${rel}`);
+        seenFirstFaqs.add(firstFaq);
+
+        const jsonLdBlocks = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)]
+          .map((m) => JSON.parse(m[1]));
+        const howTo = jsonLdBlocks.find((b) => b['@type'] === 'HowTo');
+        const faqSchema = jsonLdBlocks.find((b) => b['@type'] === 'FAQPage');
+        assert.ok(howTo && howTo.name, `Missing HowTo JSON-LD in dist/${rel}`);
+        assert.ok(!seenHowToNames.has(howTo.name), `Duplicate HowTo name "${howTo.name}" in dist/${rel}`);
+        seenHowToNames.add(howTo.name);
+        assert.ok(faqSchema && faqSchema.mainEntity?.[0]?.name === firstFaq, `FAQPage JSON-LD mismatch with visible FAQ in dist/${rel}`);
+      }
+    }
+  });
+
+  test('legal pages load root-relative assets and app.js for working theme/language controls', () => {
+    for (const legalFile of ['privacy.html', 'terms.html']) {
+      const html = readFileSync(resolve(distDir, legalFile), 'utf8');
+      assert.ok(html.includes('href="/styles.css"'), `${legalFile} should use root-relative /styles.css`);
+      assert.ok(html.includes('href="/assets/favicon.svg"'), `${legalFile} should use root-relative /assets/favicon.svg`);
+      assert.ok(html.includes('<script src="/app.js" defer></script>'), `${legalFile} should load /app.js`);
+    }
   });
 
   test('specialized subpages have clean self-canonical tags', () => {

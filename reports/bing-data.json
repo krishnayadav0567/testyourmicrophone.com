@@ -1,61 +1,1635 @@
 {
-  "generatedAt": "2026-11-15T20:06:18.058Z",
+  "generatedAt": "2026-12-03T15:37:07.778Z",
   "siteUrl": "https://testyourmicrophone.com/",
   "verified": true,
   "quota": {
+    "__type": "UrlSubmissionQuota:#Microsoft.Bing.Webmaster.Api",
     "DailyQuota": 100,
-    "MonthlyQuota": 1600
+    "MonthlyQuota": 2900
   },
   "sitemaps": [
     {
-      "Url": "https://testyourmicrophone.com/sitemap.xml",
+      "__type": "Feed:#Microsoft.Bing.Webmaster.Api",
+      "Compressed": false,
+      "FileSize": 589597,
+      "LastCrawled": "/Date(1794852808000)/",
       "Status": "Success",
-      "Submitted": "2026-11-15T20:06:18.056Z"
+      "Submitted": "/Date(1794852808707)/",
+      "Type": "Sitemap",
+      "Url": "https://testyourmicrophone.com/sitemap.xml",
+      "UrlCount": 162
     }
   ],
   "crawlIssues": [],
   "crawlStats": [
     {
-      "Date": "2026-11-15T20:06:18.057Z",
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792281600000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 1,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792368000000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792454400000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792540800000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 3,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792627200000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 1,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792713600000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 4,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792800000000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 1,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 2,
+      "CrawlErrors": 0,
+      "Date": "/Date(1792886400000)/",
+      "DnsFailures": 0,
+      "InIndex": 1,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 1,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793145600000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793232000000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793318400000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793404800000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 1,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793491200000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793577600000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 2,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793664000000)/",
+      "DnsFailures": 0,
+      "InIndex": 2,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793750400000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1793836800000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 1,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 4,
+      "CrawlErrors": 2,
+      "Date": "/Date(1793923200000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794009600000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 2,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794096000000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794182400000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794268800000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 1,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 3,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 3,
+      "CrawlErrors": 1,
+      "Date": "/Date(1794355200000)/",
+      "DnsFailures": 0,
+      "InIndex": 3,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 2,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794441600000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794528000000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794614400000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794700800000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 11,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794787200000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 1,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 10,
+      "CrawlErrors": 1,
+      "Date": "/Date(1794873600000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 10,
+      "CrawlErrors": 0,
+      "Date": "/Date(1794960000000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 0,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795046400000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 4,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795132800000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 4,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795219200000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 5,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795305600000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 0,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 4,
+      "Code301": 0,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 6,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795392000000)/",
+      "DnsFailures": 0,
+      "InIndex": 4,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 8,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 5,
+      "Code301": 9,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 20,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795478400000)/",
+      "DnsFailures": 0,
+      "InIndex": 5,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 7,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 7,
+      "Code301": 11,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
       "CrawledPages": 7,
-      "InCodeErrors": 0
+      "CrawlErrors": 0,
+      "Date": "/Date(1795564800000)/",
+      "DnsFailures": 0,
+      "InIndex": 7,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 8,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 7,
+      "Code301": 13,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 7,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795651200000)/",
+      "DnsFailures": 0,
+      "InIndex": 7,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 8,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 7,
+      "Code301": 13,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 3,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795737600000)/",
+      "DnsFailures": 0,
+      "InIndex": 7,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 8,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 7,
+      "Code301": 15,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 3,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795824000000)/",
+      "DnsFailures": 0,
+      "InIndex": 7,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 9,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 7,
+      "Code301": 15,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 11,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795910400000)/",
+      "DnsFailures": 0,
+      "InIndex": 7,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 9,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 8,
+      "Code301": 15,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 4,
+      "CrawlErrors": 0,
+      "Date": "/Date(1795996800000)/",
+      "DnsFailures": 0,
+      "InIndex": 8,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 9,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 8,
+      "Code301": 17,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 7,
+      "CrawlErrors": 0,
+      "Date": "/Date(1796083200000)/",
+      "DnsFailures": 0,
+      "InIndex": 8,
+      "InLinks": 0
+    },
+    {
+      "__type": "CrawlStats:#Microsoft.Bing.Webmaster.Api",
+      "AllOtherCodes": 9,
+      "BlockedByRobotsTxt": 0,
+      "Code2xx": 8,
+      "Code301": 17,
+      "Code302": 0,
+      "Code4xx": 0,
+      "Code5xx": 0,
+      "ConnectionTimeout": 0,
+      "ContainsMalware": 0,
+      "CrawledPages": 6,
+      "CrawlErrors": 0,
+      "Date": "/Date(1796169600000)/",
+      "DnsFailures": 0,
+      "InIndex": 8,
+      "InLinks": 0
     }
   ],
-  "queryStatsCount": 5,
-  "totalImpressions": 11,
+  "queryStatsCount": 107,
+  "totalImpressions": 126,
   "totalClicks": 0,
   "topQueries": [
     {
-      "Query": "how to test laptop microphone before first whatsapp call",
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 10,
+      "Clicks": 0,
+      "Date": "/Date(1793923200000)/",
       "Impressions": 3,
-      "Clicks": 0,
-      "AvgClickPosition": 2
+      "Query": "how to test your microphone on your pc"
     },
     {
-      "Query": "windows test microphone locally",
-      "Impressions": 2,
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 7,
       "Clicks": 0,
-      "AvgClickPosition": 4
+      "Date": "/Date(1794528000000)/",
+      "Impressions": 3,
+      "Query": "f11-2 wireless microphone test to see if they working"
     },
     {
-      "Query": "how to test micphoeo realtek",
-      "Impressions": 2,
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 9,
       "Clicks": 0,
-      "AvgClickPosition": 4
+      "Date": "/Date(1795132800000)/",
+      "Impressions": 3,
+      "Query": "how to test my microphone"
     },
     {
-      "Query": "how to test your microphone on your pc that other person hears",
-      "Impressions": 2,
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 9,
       "Clicks": 0,
-      "AvgClickPosition": 8
+      "Date": "/Date(1795737600000)/",
+      "Impressions": 3,
+      "Query": "how to test microphone"
     },
     {
-      "Query": "how to test your microphone",
-      "Impressions": 2,
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 10,
       "Clicks": 0,
-      "AvgClickPosition": 8.5
+      "Date": "/Date(1795737600000)/",
+      "Impressions": 3,
+      "Query": "how to test my microphone"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 6,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 2,
+      "Query": "access to your camera and microphone.#R##N#click here and count out loud to 10 to test recording#R##N#   #R##N#microphone#R##N##R##N#default - microphone array (realtek(r) audio)#R##N#   #R##N#camera#R##N##R##N#default camera#R##N#to proceed you must record and play back a test video"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 7,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 2,
+      "Query": "cmd mic test"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 10,
+      "Clicks": 0,
+      "Date": "/Date(1793318400000)/",
+      "Impressions": 2,
+      "Query": "how to test microphone in simple practice on pc"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 8,
+      "Clicks": 0,
+      "Date": "/Date(1793318400000)/",
+      "Impressions": 2,
+      "Query": "test your microphone"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 10,
+      "Clicks": 0,
+      "Date": "/Date(1793318400000)/",
+      "Impressions": 2,
+      "Query": "how do you test the microphone on a hp desktop rtb1hee"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 7,
+      "Clicks": 0,
+      "Date": "/Date(1794528000000)/",
+      "Impressions": 2,
+      "Query": "how test micro phone"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 8,
+      "Clicks": 0,
+      "Date": "/Date(1795132800000)/",
+      "Impressions": 2,
+      "Query": "how to test your microphone"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 9,
+      "Clicks": 0,
+      "Date": "/Date(1795737600000)/",
+      "Impressions": 2,
+      "Query": "microphone test cmd"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 8,
+      "Clicks": 0,
+      "Date": "/Date(1795737600000)/",
+      "Impressions": 2,
+      "Query": "zkouška mikrofonu"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 7,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how can i test whether my laptop microphone"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 9,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how do i test my microphone on my xps windows 10 laptom"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 4,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how to test micphoeo realtek"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 5,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how to test my microphone in my computer that are incorporated"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 5,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how can i test the mic in powerpoint live"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 2,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how to test laptop microphone before first whatsapp call"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 7,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "microphone test for dell monitor"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 9,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "test microphone windows 10 online"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 7,
+      "Clicks": 0,
+      "Date": "/Date(1792713600000)/",
+      "Impressions": 1,
+      "Query": "how to test microphone on my dell latitude 7320 laptop"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 9,
+      "Clicks": 0,
+      "Date": "/Date(1793318400000)/",
+      "Impressions": 1,
+      "Query": "how to test wired microphone"
+    },
+    {
+      "__type": "QueryStats:#Microsoft.Bing.Webmaster.Api",
+      "AvgClickPosition": -1,
+      "AvgImpressionPosition": 8,
+      "Clicks": 0,
+      "Date": "/Date(1793318400000)/",
+      "Impressions": 1,
+      "Query": "test laptop microphone windows 11"
     }
   ],
-  "submittedDirectly": [],
-  "indexNow": null
+  "submittedDirectly": [
+    {
+      "url": "https://testyourmicrophone.com/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/teams-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/airpods-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/de/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fr/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/es/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ja/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pt/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/it/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/nl/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ko/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hi/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/vi/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/de/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/de/teams-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fr/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fr/teams-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/es/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/es/teams-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ja/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ja/airpods-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hi/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/vi/teams-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pt/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/privacy",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/terms",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/sv/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/no/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/da/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fi/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pl/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ru/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/tr/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/cs/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hu/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ro/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/el/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/sk/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/bg/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hr/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/uk/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/zh-cn/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/zh-tw/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ar/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/he/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/th/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/id/",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/it/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/nl/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ja/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ko/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/sv/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/no/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/da/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fi/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pl/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ru/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/tr/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/cs/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hu/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ro/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/el/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/sk/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/bg/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hr/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/uk/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/zh-cn/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/zh-tw/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ar/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/he/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/th/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/vi/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/id/windows-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/de/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fr/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/es/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/it/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/nl/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ko/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/sv/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/no/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/da/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fi/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pl/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pt/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ru/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/tr/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/cs/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hu/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ro/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/el/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/sk/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/bg/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hr/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/uk/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/zh-cn/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/zh-tw/mac-mic-test",
+      "status": "SUCCESS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ar/mac-mic-test",
+      "status": "SUCCESS"
+    }
+  ],
+  "indexNow": {
+    "success": true,
+    "host": "testyourmicrophone.com",
+    "key": "8f4e2a9c1b7d450398a6b5c4d3e2f1a0",
+    "keyLocation": "https://testyourmicrophone.com/8f4e2a9c1b7d450398a6b5c4d3e2f1a0.txt",
+    "submittedCount": 162,
+    "urls": [
+      "https://testyourmicrophone.com/",
+      "https://testyourmicrophone.com/de/",
+      "https://testyourmicrophone.com/fr/",
+      "https://testyourmicrophone.com/es/",
+      "https://testyourmicrophone.com/it/",
+      "https://testyourmicrophone.com/nl/",
+      "https://testyourmicrophone.com/ja/",
+      "https://testyourmicrophone.com/ko/",
+      "https://testyourmicrophone.com/sv/",
+      "https://testyourmicrophone.com/no/",
+      "https://testyourmicrophone.com/da/",
+      "https://testyourmicrophone.com/fi/",
+      "https://testyourmicrophone.com/pl/",
+      "https://testyourmicrophone.com/pt/",
+      "https://testyourmicrophone.com/ru/",
+      "https://testyourmicrophone.com/tr/",
+      "https://testyourmicrophone.com/cs/",
+      "https://testyourmicrophone.com/hu/",
+      "https://testyourmicrophone.com/ro/",
+      "https://testyourmicrophone.com/el/",
+      "https://testyourmicrophone.com/sk/",
+      "https://testyourmicrophone.com/bg/",
+      "https://testyourmicrophone.com/hr/",
+      "https://testyourmicrophone.com/uk/",
+      "https://testyourmicrophone.com/zh-cn/",
+      "https://testyourmicrophone.com/zh-tw/",
+      "https://testyourmicrophone.com/ar/",
+      "https://testyourmicrophone.com/he/",
+      "https://testyourmicrophone.com/th/",
+      "https://testyourmicrophone.com/vi/",
+      "https://testyourmicrophone.com/id/",
+      "https://testyourmicrophone.com/hi/",
+      "https://testyourmicrophone.com/windows-mic-test",
+      "https://testyourmicrophone.com/de/windows-mic-test",
+      "https://testyourmicrophone.com/fr/windows-mic-test",
+      "https://testyourmicrophone.com/es/windows-mic-test",
+      "https://testyourmicrophone.com/it/windows-mic-test",
+      "https://testyourmicrophone.com/nl/windows-mic-test",
+      "https://testyourmicrophone.com/ja/windows-mic-test",
+      "https://testyourmicrophone.com/ko/windows-mic-test",
+      "https://testyourmicrophone.com/sv/windows-mic-test",
+      "https://testyourmicrophone.com/no/windows-mic-test",
+      "https://testyourmicrophone.com/da/windows-mic-test",
+      "https://testyourmicrophone.com/fi/windows-mic-test",
+      "https://testyourmicrophone.com/pl/windows-mic-test",
+      "https://testyourmicrophone.com/pt/windows-mic-test",
+      "https://testyourmicrophone.com/ru/windows-mic-test",
+      "https://testyourmicrophone.com/tr/windows-mic-test",
+      "https://testyourmicrophone.com/cs/windows-mic-test",
+      "https://testyourmicrophone.com/hu/windows-mic-test",
+      "https://testyourmicrophone.com/ro/windows-mic-test",
+      "https://testyourmicrophone.com/el/windows-mic-test",
+      "https://testyourmicrophone.com/sk/windows-mic-test",
+      "https://testyourmicrophone.com/bg/windows-mic-test",
+      "https://testyourmicrophone.com/hr/windows-mic-test",
+      "https://testyourmicrophone.com/uk/windows-mic-test",
+      "https://testyourmicrophone.com/zh-cn/windows-mic-test",
+      "https://testyourmicrophone.com/zh-tw/windows-mic-test",
+      "https://testyourmicrophone.com/ar/windows-mic-test",
+      "https://testyourmicrophone.com/he/windows-mic-test",
+      "https://testyourmicrophone.com/th/windows-mic-test",
+      "https://testyourmicrophone.com/vi/windows-mic-test",
+      "https://testyourmicrophone.com/id/windows-mic-test",
+      "https://testyourmicrophone.com/hi/windows-mic-test",
+      "https://testyourmicrophone.com/mac-mic-test",
+      "https://testyourmicrophone.com/de/mac-mic-test",
+      "https://testyourmicrophone.com/fr/mac-mic-test",
+      "https://testyourmicrophone.com/es/mac-mic-test",
+      "https://testyourmicrophone.com/it/mac-mic-test",
+      "https://testyourmicrophone.com/nl/mac-mic-test",
+      "https://testyourmicrophone.com/ja/mac-mic-test",
+      "https://testyourmicrophone.com/ko/mac-mic-test",
+      "https://testyourmicrophone.com/sv/mac-mic-test",
+      "https://testyourmicrophone.com/no/mac-mic-test",
+      "https://testyourmicrophone.com/da/mac-mic-test",
+      "https://testyourmicrophone.com/fi/mac-mic-test",
+      "https://testyourmicrophone.com/pl/mac-mic-test",
+      "https://testyourmicrophone.com/pt/mac-mic-test",
+      "https://testyourmicrophone.com/ru/mac-mic-test",
+      "https://testyourmicrophone.com/tr/mac-mic-test",
+      "https://testyourmicrophone.com/cs/mac-mic-test",
+      "https://testyourmicrophone.com/hu/mac-mic-test",
+      "https://testyourmicrophone.com/ro/mac-mic-test",
+      "https://testyourmicrophone.com/el/mac-mic-test",
+      "https://testyourmicrophone.com/sk/mac-mic-test",
+      "https://testyourmicrophone.com/bg/mac-mic-test",
+      "https://testyourmicrophone.com/hr/mac-mic-test",
+      "https://testyourmicrophone.com/uk/mac-mic-test",
+      "https://testyourmicrophone.com/zh-cn/mac-mic-test",
+      "https://testyourmicrophone.com/zh-tw/mac-mic-test",
+      "https://testyourmicrophone.com/ar/mac-mic-test",
+      "https://testyourmicrophone.com/he/mac-mic-test",
+      "https://testyourmicrophone.com/th/mac-mic-test",
+      "https://testyourmicrophone.com/vi/mac-mic-test",
+      "https://testyourmicrophone.com/id/mac-mic-test",
+      "https://testyourmicrophone.com/hi/mac-mic-test",
+      "https://testyourmicrophone.com/teams-mic-test",
+      "https://testyourmicrophone.com/de/teams-mic-test",
+      "https://testyourmicrophone.com/fr/teams-mic-test",
+      "https://testyourmicrophone.com/es/teams-mic-test",
+      "https://testyourmicrophone.com/it/teams-mic-test",
+      "https://testyourmicrophone.com/nl/teams-mic-test",
+      "https://testyourmicrophone.com/ja/teams-mic-test",
+      "https://testyourmicrophone.com/ko/teams-mic-test",
+      "https://testyourmicrophone.com/sv/teams-mic-test",
+      "https://testyourmicrophone.com/no/teams-mic-test",
+      "https://testyourmicrophone.com/da/teams-mic-test",
+      "https://testyourmicrophone.com/fi/teams-mic-test",
+      "https://testyourmicrophone.com/pl/teams-mic-test",
+      "https://testyourmicrophone.com/pt/teams-mic-test",
+      "https://testyourmicrophone.com/ru/teams-mic-test",
+      "https://testyourmicrophone.com/tr/teams-mic-test",
+      "https://testyourmicrophone.com/cs/teams-mic-test",
+      "https://testyourmicrophone.com/hu/teams-mic-test",
+      "https://testyourmicrophone.com/ro/teams-mic-test",
+      "https://testyourmicrophone.com/el/teams-mic-test",
+      "https://testyourmicrophone.com/sk/teams-mic-test",
+      "https://testyourmicrophone.com/bg/teams-mic-test",
+      "https://testyourmicrophone.com/hr/teams-mic-test",
+      "https://testyourmicrophone.com/uk/teams-mic-test",
+      "https://testyourmicrophone.com/zh-cn/teams-mic-test",
+      "https://testyourmicrophone.com/zh-tw/teams-mic-test",
+      "https://testyourmicrophone.com/ar/teams-mic-test",
+      "https://testyourmicrophone.com/he/teams-mic-test",
+      "https://testyourmicrophone.com/th/teams-mic-test",
+      "https://testyourmicrophone.com/vi/teams-mic-test",
+      "https://testyourmicrophone.com/id/teams-mic-test",
+      "https://testyourmicrophone.com/hi/teams-mic-test",
+      "https://testyourmicrophone.com/airpods-mic-test",
+      "https://testyourmicrophone.com/de/airpods-mic-test",
+      "https://testyourmicrophone.com/fr/airpods-mic-test",
+      "https://testyourmicrophone.com/es/airpods-mic-test",
+      "https://testyourmicrophone.com/it/airpods-mic-test",
+      "https://testyourmicrophone.com/nl/airpods-mic-test",
+      "https://testyourmicrophone.com/ja/airpods-mic-test",
+      "https://testyourmicrophone.com/ko/airpods-mic-test",
+      "https://testyourmicrophone.com/sv/airpods-mic-test",
+      "https://testyourmicrophone.com/no/airpods-mic-test",
+      "https://testyourmicrophone.com/da/airpods-mic-test",
+      "https://testyourmicrophone.com/fi/airpods-mic-test",
+      "https://testyourmicrophone.com/pl/airpods-mic-test",
+      "https://testyourmicrophone.com/pt/airpods-mic-test",
+      "https://testyourmicrophone.com/ru/airpods-mic-test",
+      "https://testyourmicrophone.com/tr/airpods-mic-test",
+      "https://testyourmicrophone.com/cs/airpods-mic-test",
+      "https://testyourmicrophone.com/hu/airpods-mic-test",
+      "https://testyourmicrophone.com/ro/airpods-mic-test",
+      "https://testyourmicrophone.com/el/airpods-mic-test",
+      "https://testyourmicrophone.com/sk/airpods-mic-test",
+      "https://testyourmicrophone.com/bg/airpods-mic-test",
+      "https://testyourmicrophone.com/hr/airpods-mic-test",
+      "https://testyourmicrophone.com/uk/airpods-mic-test",
+      "https://testyourmicrophone.com/zh-cn/airpods-mic-test",
+      "https://testyourmicrophone.com/zh-tw/airpods-mic-test",
+      "https://testyourmicrophone.com/ar/airpods-mic-test",
+      "https://testyourmicrophone.com/he/airpods-mic-test",
+      "https://testyourmicrophone.com/th/airpods-mic-test",
+      "https://testyourmicrophone.com/vi/airpods-mic-test",
+      "https://testyourmicrophone.com/id/airpods-mic-test",
+      "https://testyourmicrophone.com/hi/airpods-mic-test",
+      "https://testyourmicrophone.com/privacy",
+      "https://testyourmicrophone.com/terms"
+    ],
+    "results": [
+      {
+        "endpoint": "https://api.indexnow.org/indexnow",
+        "status": 200,
+        "ok": true,
+        "body": ""
+      },
+      {
+        "endpoint": "https://www.bing.com/indexnow",
+        "status": 200,
+        "ok": true,
+        "body": ""
+      }
+    ]
+  }
 }
