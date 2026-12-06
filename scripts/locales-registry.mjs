@@ -201,7 +201,7 @@ export const allLocales = {
         "Permission clarity",
         "Private in your browser"
       ],
-      "howToName": "How to Test your microphone | Free Mic Test",
+      "howToName": "How to Test Your Microphone Online in Five Steps",
       "howToDescription": "Learn how to Test your microphone on Windows 10, Windows 11, PC, Mac, Teams, or a laptop with a free live mic test and local playback.",
       "howToSteps": [
         {
@@ -239,7 +239,7 @@ export const allLocales = {
     "englishName": "German",
     "dir": "ltr",
     "meta": {
-      "title": "Mikrofon testen online – Kostenloser Mikrofon-Test (PC, Mac, Windows)",
+      "title": "Mikrofon testen online – Kostenloser Mic-Test (PC & Mac)",
       "description": "Testen Sie Ihr Mikrofon online für Windows 10, 11, PC, Mac oder Laptop mit Pegelmesser, Sofort-Wiedergabe und Tonhöhenerkennung. 100% privat im Browser.",
       "ogTitle": "Mikrofon testen online – Kostenloser Mikrofontest",
       "ogDescription": "Mikrofon online prüfen für Windows, PC, Mac, Teams, Laptop oder AirPods mit Live-Pegel und lokaler Audio-Wiedergabe."
@@ -935,7 +935,7 @@ export const allLocales = {
     "englishName": "Italian",
     "dir": "ltr",
     "meta": {
-      "title": "Prova microfono online – Test microfono gratuito (PC, Mac, Windows)",
+      "title": "Prova microfono online – Test microfono gratis (PC & Mac)",
       "description": "Verifica se il tuo microfono funziona su Windows 10, 11, PC, Mac o portatile con misuratore di decibel in tempo reale e riascolto immediato. 100% sicuro nel browser.",
       "ogTitle": "Prova microfono online – Test microfono gratis",
       "ogDescription": "Testa il microfono online per Windows, PC, Mac, Teams, laptop o AirPods con livelli live e registrazione audio locale."
@@ -5576,7 +5576,7 @@ export const allLocales = {
     "dir": "ltr",
     "meta": {
       "title": "Test microfon online – Verificare microfon gratuit (PC & Mac)",
-      "description": "Verifică dacă microfonul tău funcționează pe Windows 10, 11, PC, Mac sau laptop cu măsurător de decibeli în direct și redare audio instantanee. 100% privat în browser.",
+      "description": "Verifică microfonul pe Windows, PC, Mac sau laptop cu măsurător de decibeli live și redare audio instantanee. 100% privat în browser.",
       "ogTitle": "Test microfon online – Verificare gratuită microfon",
       "ogDescription": "Verifică funcționarea microfonului în browser pentru PC, Mac, Teams, Zoom sau căști cu decibelmetru live."
     },
@@ -5808,7 +5808,7 @@ export const allLocales = {
     "dir": "ltr",
     "meta": {
       "title": "Τεστ μικροφώνου online – Δωρεάν έλεγχος μικροφώνου (PC & Mac)",
-      "description": "Ελέγξτε αν λειτουργεί το μικρόφωνό σας σε Windows 10, 11, PC, Mac ή laptop με ζωντανό μετρητή στάθμης ήχου και άμεση αναπαραγωγή. 100% ιδιωτικό στο πρόγραμμα περιήγησης.",
+      "description": "Ελέγξτε το μικρόφωνό σας σε Windows, PC, Mac ή laptop με ζωντανό μετρητή στάθμης ήχου και άμεση αναπαραγωγή. 100% ιδιωτικό στον browser.",
       "ogTitle": "Τεστ μικροφώνου online – Δωρεάν έλεγχος ήχου",
       "ogDescription": "Δοκιμάστε το μικρόφωνό σας σε Windows, PC, Mac, Teams, Zoom ή AirPods με ζωντανή μέτρηση έντασης ήχου χωρίς αποστολή σε διακομιστή."
     },
@@ -6504,7 +6504,7 @@ export const allLocales = {
     "dir": "ltr",
     "meta": {
       "title": "Test mikrofona online – Besplatna provjera mikrofona (PC, Mac)",
-      "description": "Testirajte mikrofon na Windows 10, 11, PC-u, Macu ili prijenosnom računalu uz mjerač decibela u stvarnom vremenu i trenutnu reprodukciju. 100% privatno u pregledniku.",
+      "description": "Testirajte mikrofon na Windows, PC-u, Macu ili laptopu uz live mjerač decibela i trenutnu reprodukciju. 100% privatno u pregledniku.",
       "ogTitle": "Test mikrofona online – Besplatna provjera zvuka",
       "ogDescription": "Provjerite radi li vaš mikrofon na računalu, Macu, Teamsima ili Zoomu uz live mjerač glasnoće i lokalno snimanje."
     },

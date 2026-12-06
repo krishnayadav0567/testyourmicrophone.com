@@ -279,6 +279,18 @@ export function generatePageHtml(locale, pageType = 'home') {
   const privacyBannerText = content.privacyBannerText || content.privacyDesc || '';
   const privacyBannerButton = content.privacyBannerButton || content.privacyButton || ui.startTest || 'Test privately';
   const navFaqLabel = (content.faqLabel && content.faqLabel.length <= 15) ? content.faqLabel : 'FAQ';
+  const ogLocaleMap = {
+    en: 'en_US', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', it: 'it_IT', nl: 'nl_NL',
+    ja: 'ja_JP', ko: 'ko_KR', sv: 'sv_SE', no: 'nb_NO', da: 'da_DK', fi: 'fi_FI',
+    pl: 'pl_PL', pt: 'pt_BR', ru: 'ru_RU', tr: 'tr_TR', cs: 'cs_CZ', hu: 'hu_HU',
+    ro: 'ro_RO', el: 'el_GR', sk: 'sk_SK', bg: 'bg_BG', hr: 'hr_HR', uk: 'uk_UA',
+    'zh-cn': 'zh_CN', 'zh-tw': 'zh_TW', ar: 'ar_AR', he: 'he_IL', th: 'th_TH',
+    vi: 'vi_VN', id: 'id_ID', hi: 'hi_IN'
+  };
+  const ogLocale = ogLocaleMap[code] || code.replace('-', '_');
+  const homeAnchorLabel = code === 'en'
+    ? 'Online Microphone Test'
+    : `${content.heroHeading}${content.heroHeadingAccent ? ` ${content.heroHeadingAccent}` : ''}`.trim();
 
   return `<!doctype html>
 <html lang="${code}" dir="${dir}">
@@ -300,6 +312,7 @@ ${hreflangs}
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="TestYourMicrophone.com" />
+  <meta property="og:locale" content="${ogLocale}" />
   <meta property="og:title" content="${pageTitle}" />
   <meta property="og:description" content="${pageDescription}" />
   <meta property="og:url" content="${pageUrl}" />
@@ -584,7 +597,7 @@ ${faqsHtml}
         <div>
           <h3>${content.footerHelpTitle}</h3>
           <a href="#how-it-works">${content.howLabel}</a>
-          <a href="#troubleshooting">${content.faqLabel}</a>
+          <a href="#troubleshooting">${content.faqLabel}</a>${pageType !== 'home' ? `\n          <a href="${homeTarget}">${homeAnchorLabel}</a>` : ''}
           <a href="${windowsTarget}">Windows Mic Test</a>
           <a href="${macTarget}">Mac Mic Test</a>
           <a href="${teamsTarget}">Teams & Zoom Mic Test</a>

@@ -293,6 +293,9 @@ export function formatMarkdownReport(data, historyComparison = null) {
   const serverErrors = inspectionResults.filter(
     (r) => r.coverageState?.toLowerCase().includes('5xx') || r.pageFetchState?.toLowerCase().includes('server_error')
   ).length;
+  const alternateCanonical = inspectionResults.filter(
+    (r) => r.coverageState?.toLowerCase().includes('alternate page with proper canonical')
+  );
   const issues = inspectionResults.filter(
     (r) => r.verdict !== 'PASS' || !r.coverageState?.toLowerCase().includes('indexed') || r.coverageState?.toLowerCase().includes('not indexed')
   );
@@ -414,17 +417,31 @@ export function formatMarkdownReport(data, historyComparison = null) {
   }
 
   md += `## 6. Actionable Next Steps\n\n`;
+  let stepsAdded = 0;
+  if (alternateCanonical.length > 0) {
+    const urlsList = alternateCanonical.map((r) => `\`${r.url}\``).join(', ');
+    md += `- **Alternate page with proper canonical tag (${alternateCanonical.length}):** ${urlsList} — verify the live page returns \`200 OK\` with a self-canonical and legacy \`.html\` variants return \`301\`, then wait for Googlebot recrawl (or trigger via \`npm run gsc:automate\`).\n`;
+    stepsAdded++;
+  }
   if (crawledNotIndexed > 0) {
     md += `- **Crawled - currently not indexed:** Google has crawled these pages. Enhance internal linking, expand unique content sections, and ensure rich FAQ schema.\n`;
+    stepsAdded++;
   }
   if (discoveredNotIndexed > 0 || unknownToGoogle > 0) {
     md += `- **Discovered / Unknown to Google:** New landing pages queued for indexing. Keep sitemap refreshed via \`npm run gsc:submit\`.\n`;
+    stepsAdded++;
   }
   if (serverErrors > 0) {
     md += `- **Server Error (5xx):** Inspect Cloudflare status and HTTP edge responses.\n`;
+    stepsAdded++;
   }
   if (sitemaps.length === 0) {
     md += `- **Submit Sitemap:** Submit \`${siteUrl}/sitemap.xml\` using \`npm run gsc:submit\`.\n`;
+    stepsAdded++;
+  }
+  if (issues.length > 0 && stepsAdded === 0) {
+    md += `- **Review non-indexed URLs (${issues.length}):** Inspect the flagged URLs in Section 3 via Google Search Console URL Inspection and confirm canonical tags and crawlability.\n`;
+    stepsAdded++;
   }
   if (issues.length === 0 && sitemaps.length > 0) {
     md += `- **All clear:** All sampled URLs are indexed and performing properly. Monitor regularly via \`npm run gsc:fetch\`.\n`;
@@ -720,6 +737,7 @@ export async function run() {
   // 5. History Comparison & Save
   const currentSnapshot = {
     recordedAt: new Date().toISOString(),
+    inspections: inspectionResults,
     searchAnalytics: {
       summary,
       topQueries,

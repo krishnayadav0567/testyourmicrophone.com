@@ -1,7 +1,9 @@
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { computeTrendDiff } from '../scripts/automate-gsc-issues.mjs';
-import { findCredentialsPath } from '../scripts/fetch-gsc-issues.mjs';
+import { findCredentialsPath, formatMarkdownReport } from '../scripts/fetch-gsc-issues.mjs';
 import { extractSitemapUrls, extractCanonicalUrl, extractRobotsMeta } from '../scripts/monitor-production.mjs';
 
 describe('GSC Automation & SEO Tooling Suite', () => {
@@ -96,5 +98,34 @@ describe('GSC Automation & SEO Tooling Suite', () => {
     `;
     const robots = extractRobotsMeta(html);
     assert.equal(robots, 'index, follow');
+  });
+
+  test('formatMarkdownReport emits Actionable Next Steps for canonical-pending NEUTRAL pages', () => {
+    const md = formatMarkdownReport({
+      siteUrl: 'https://testyourmicrophone.com',
+      matchedProperty: 'sc-domain:testyourmicrophone.com',
+      sitemaps: [{ path: 'https://testyourmicrophone.com/sitemap.xml', errors: 0, warnings: 0 }],
+      inspectionResults: [
+        {
+          url: 'https://testyourmicrophone.com/mac-mic-test',
+          coverageState: 'Alternate page with proper canonical tag',
+          verdict: 'NEUTRAL',
+          pageFetchState: 'SUCCESSFUL',
+          mobileVerdict: 'VERDICT_UNSPECIFIED',
+          googleCanonical: 'https://testyourmicrophone.com/mac-mic-test.html',
+          userCanonical: 'https://testyourmicrophone.com/mac-mic-test.html'
+        }
+      ],
+      searchAnalytics: null
+    });
+    assert.match(md, /## 6\. Actionable Next Steps\n\n- \*\*Alternate page with proper canonical tag \(1\):\*\*/);
+  });
+
+  test('dist/_headers exists with caching and microphone=(self) Permissions-Policy', () => {
+    const headersPath = resolve(process.cwd(), 'dist/_headers');
+    assert.equal(existsSync(headersPath), true);
+    const content = readFileSync(headersPath, 'utf8');
+    assert.match(content, /Permissions-Policy:\s*microphone=\(self\)/);
+    assert.match(content, /Cache-Control:\s*public,\s*max-age=/);
   });
 });

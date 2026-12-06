@@ -2,14 +2,14 @@
 
 **Target Site:** `https://testyourmicrophone.com`  
 **Matched Property:** `sc-domain:testyourmicrophone.com`  
-**Report Generated At:** 2026-12-06T03:36:32.552Z  
-**Total URLs Sampled:** 25  
+**Report Generated At:** 2026-12-06T10:11:38.691Z  
+**Total URLs Sampled:** 50  
 
 ## 1. Executive Summary
 
 | Metric | Count | Status |
 | :--- | :--- | :--- |
-| **Indexed (Valid)** | 24 / 25 | 🟡 Review Needed |
+| **Indexed (Valid)** | 50 / 50 | 🟢 Fully Indexed |
 | **Crawled - Currently Not Indexed** | 0 | 🟢 None |
 | **Discovered - Currently Not Indexed** | 0 | 🟢 None |
 | **URL is Unknown to Google** | 0 | 🟢 None |
@@ -20,21 +20,20 @@
 
 | Sitemap URL | Last Downloaded | Submitted URLs | Indexed URLs | Errors | Warnings |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `https://testyourmicrophone.com/sitemap.xml` | 2026-12-06T02:58:42.413Z | 162 | 0 | 0 | 0 |
+| `https://testyourmicrophone.com/sitemap.xml` | 2026-12-06T03:33:28.691Z | 162 | 0 | 0 | 0 |
 
 ## 3. URL Inspection Verdicts & Issues
 
-| URL | Coverage State | Verdict | Fetch State | Mobile Usability | Canonical Match |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| `https://testyourmicrophone.com/mac-mic-test` | **Alternate page with proper canonical tag** | `NEUTRAL` | `SUCCESSFUL` | `VERDICT_UNSPECIFIED` | ✅ Yes |
+> [!NOTE]
+> All inspected URLs are healthy and verified with status `Submitted and indexed`!
 
 ## 4. Inspected URL Details
 
 | URL | Coverage State | Verdict | Last Crawled | Crawled As |
 | :--- | :--- | :--- | :--- | :--- |
-| `https://testyourmicrophone.com/` | Submitted and indexed | `PASS` | 2026-12-05T01:19:00Z | MOBILE |
+| `https://testyourmicrophone.com/` | Submitted and indexed | `PASS` | 2026-12-06T05:33:07Z | MOBILE |
 | `https://testyourmicrophone.com/windows-mic-test` | Submitted and indexed | `PASS` | 2026-12-04T13:59:13Z | MOBILE |
-| `https://testyourmicrophone.com/mac-mic-test` | Alternate page with proper canonical tag | `NEUTRAL` | 2026-11-17T01:15:17Z | MOBILE |
+| `https://testyourmicrophone.com/mac-mic-test` | Submitted and indexed | `PASS` | 2026-12-06T05:21:24Z | MOBILE |
 | `https://testyourmicrophone.com/teams-mic-test` | Submitted and indexed | `PASS` | 2026-12-05T15:00:51Z | MOBILE |
 | `https://testyourmicrophone.com/airpods-mic-test` | Submitted and indexed | `PASS` | 2026-11-30T21:11:37Z | MOBILE |
 | `https://testyourmicrophone.com/privacy` | Submitted and indexed | `PASS` | 2026-12-02T07:17:17Z | MOBILE |
@@ -57,6 +56,31 @@
 | `https://testyourmicrophone.com/nl/` | Submitted and indexed | `PASS` | 2026-11-30T16:52:30Z | MOBILE |
 | `https://testyourmicrophone.com/ko/` | Submitted and indexed | `PASS` | 2026-12-04T04:01:59Z | MOBILE |
 | `https://testyourmicrophone.com/zh-cn/` | Submitted and indexed | `PASS` | 2026-12-03T02:24:47Z | MOBILE |
+| `https://testyourmicrophone.com/sv/` | Submitted and indexed | `PASS` | 2026-12-05T05:12:49Z | MOBILE |
+| `https://testyourmicrophone.com/no/` | Submitted and indexed | `PASS` | 2026-12-05T17:05:54Z | MOBILE |
+| `https://testyourmicrophone.com/da/` | Submitted and indexed | `PASS` | 2026-12-02T06:02:16Z | MOBILE |
+| `https://testyourmicrophone.com/fi/` | Submitted and indexed | `PASS` | 2026-12-06T01:59:03Z | MOBILE |
+| `https://testyourmicrophone.com/pl/` | Submitted and indexed | `PASS` | 2026-11-30T21:49:08Z | MOBILE |
+| `https://testyourmicrophone.com/ru/` | Submitted and indexed | `PASS` | 2026-12-03T20:06:00Z | MOBILE |
+| `https://testyourmicrophone.com/tr/` | Submitted and indexed | `PASS` | 2026-12-04T02:47:01Z | MOBILE |
+| `https://testyourmicrophone.com/cs/` | Submitted and indexed | `PASS` | 2026-12-04T08:06:02Z | MOBILE |
+| `https://testyourmicrophone.com/hu/` | Submitted and indexed | `PASS` | 2026-12-05T05:35:39Z | MOBILE |
+| `https://testyourmicrophone.com/ro/` | Submitted and indexed | `PASS` | 2026-12-03T03:08:47Z | MOBILE |
+| `https://testyourmicrophone.com/el/` | Submitted and indexed | `PASS` | 2026-12-03T18:04:55Z | MOBILE |
+| `https://testyourmicrophone.com/sk/` | Submitted and indexed | `PASS` | 2026-11-16T18:15:26Z | MOBILE |
+| `https://testyourmicrophone.com/bg/` | Submitted and indexed | `PASS` | 2026-12-03T01:53:46Z | MOBILE |
+| `https://testyourmicrophone.com/hr/` | Submitted and indexed | `PASS` | 2026-12-06T03:14:09Z | MOBILE |
+| `https://testyourmicrophone.com/uk/` | Submitted and indexed | `PASS` | 2026-11-26T07:49:07Z | MOBILE |
+| `https://testyourmicrophone.com/zh-tw/` | Submitted and indexed | `PASS` | 2026-12-01T15:49:21Z | MOBILE |
+| `https://testyourmicrophone.com/ar/` | Submitted and indexed | `PASS` | 2026-12-05T15:37:27Z | MOBILE |
+| `https://testyourmicrophone.com/he/` | Submitted and indexed | `PASS` | 2026-12-02T16:14:58Z | MOBILE |
+| `https://testyourmicrophone.com/th/` | Submitted and indexed | `PASS` | 2026-12-05T05:23:35Z | MOBILE |
+| `https://testyourmicrophone.com/id/` | Submitted and indexed | `PASS` | 2026-12-03T06:09:46Z | MOBILE |
+| `https://testyourmicrophone.com/fr/windows-mic-test` | Submitted and indexed | `PASS` | 2026-12-01T15:11:50Z | MOBILE |
+| `https://testyourmicrophone.com/es/windows-mic-test` | Submitted and indexed | `PASS` | 2026-12-06T00:52:03Z | MOBILE |
+| `https://testyourmicrophone.com/it/windows-mic-test` | Submitted and indexed | `PASS` | 2026-12-04T01:31:59Z | MOBILE |
+| `https://testyourmicrophone.com/nl/windows-mic-test` | Submitted and indexed | `PASS` | 2026-12-02T01:19:21Z | MOBILE |
+| `https://testyourmicrophone.com/ja/windows-mic-test` | Submitted and indexed | `PASS` | 2026-12-03T21:28:15Z | MOBILE |
 
 ## 5. Search Analytics (Last 28 Days)
 
@@ -106,3 +130,4 @@
 
 ## 6. Actionable Next Steps
 
+- **All clear:** All sampled URLs are indexed and performing properly. Monitor regularly via `npm run gsc:fetch`.
