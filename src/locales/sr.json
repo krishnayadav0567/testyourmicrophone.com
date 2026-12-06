@@ -1,0 +1,232 @@
+{
+  "code": "sr",
+  "path": "sr",
+  "name": "Srpski",
+  "englishName": "Serbian",
+  "dir": "ltr",
+  "meta": {
+    "title": "Test mikrofona online – Besplatna provera mikrofona (PC i Mac)",
+    "description": "Testirajte mikrofon online za nekoliko sekundi na Windows, Mac, laptop, Teams, Zoom ili AirPods uređajima. Uživo dBFS merač i 100% privatna lokalna reprodukcija.",
+    "ogTitle": "Test mikrofona online – Brza provera i reprodukcija zvuka",
+    "ogDescription": "Proverite da li vaš mikrofon radi na Windows, Mac, Teams, Zoom ili AirPods uređajima uz uživo dBFS merač i 100% lokalnu reprodukciju."
+  },
+  "ui": {
+    "startTest": "Pokreni test mikrofona",
+    "stopTest": "Zaustavi test mikrofona",
+    "requestingAccess": "Traženje dozvole…",
+    "showMicrophones": "Prikaži mikrofone",
+    "refreshMicrophones": "Osveži mikrofone",
+    "chooseMicrophone": "Izaberite mikrofon",
+    "allowAccessToList": "Dozvolite pristup za prikaz mikrofona",
+    "namesRevealedHint": "Nazivi su prikazani. Izaberite mikrofon, pa pokrenite test.",
+    "noMicDetected": "Mikrofon nije pronađen",
+    "notStarted": "Nije pokrenuto",
+    "lastTested": "Poslednji test",
+    "notYet": "Još uvek ne",
+    "yourMicrophone": "Vaš mikrofon",
+    "status": "Status",
+    "ready": "Spremno",
+    "testing": "Testiranje u toku",
+    "needsAttention": "Potrebna pažnja",
+    "waitingForPermission": "Čekanje dozvole",
+    "listeningForSignal": "Osluškivanje signala",
+    "signalDetected": "Signal je detektovan",
+    "testStopped": "Test je zaustavljen",
+    "currentLevel": "Trenutni nivo",
+    "peakLevel": "Maksimalni nivo",
+    "decibels": "Decibeli (dBFS)",
+    "pitchNote": "Visina / Nota",
+    "sampleRate": "Frekvencija uzorkovanja",
+    "channels": "Kanali",
+    "hearMyselfOff": "Čuj sebe (isključeno)",
+    "hearMyselfOn": "Čuj sebe: UKLJUČENO (Uživo)",
+    "headphoneHint": "💡 Povežite slušalice pre uključivanja da biste izbegli mikrofoniju i eho",
+    "recordClip": "Snimi isečak",
+    "stopRecording": "Zaustavi snimanje",
+    "startTestBeforeRecording": "Pokrenite test pre snimanja.",
+    "recordingStatus": "Lokalno snimanje… maks. 30 sekundi.",
+    "recordingReady": "Snimak je spreman — pustite ga da čujete svoj mikrofon.",
+    "latestRecording": "Poslednji lokalni snimak",
+    "downloadClip": "Preuzmi snimak",
+    "localPrivacyLock": "Ovaj test se obrađuje lokalno. Pristup mikrofonu je aktivan samo tokom testa.",
+    "silentDbfs": "Tišina (<-60 dBFS)",
+    "errPermissionDenied": "Dozvola za mikrofon je odbijena. Dozvolite pristup u podešavanjima pregledača i pokušajte ponovo.",
+    "errNotFound": "Mikrofon nije pronađen. Povežite ulazni uređaj i pokušajte ponovo.",
+    "errNotReadable": "Mikrofon nije dostupan, verovatno ga koristi druga aplikacija. Zatvorite druge audio programe i pokušajte ponovo.",
+    "errDefault": "Nije moguće pokrenuti mikrofon. Proverite kabl i dozvole u pregledaču.",
+    "errNotSupported": "Prikaz mikrofona nije podržan u ovom pregledaču. Koristite noviji Chrome, Edge, Firefox ili Safari preko HTTPS-a."
+  },
+  "content": {
+    "privacyBadge": "100% U pregledaču i lokalno • Bez slanja na server",
+    "heroHeading": "Testirajte mikrofon",
+    "heroHeadingAccent": "online",
+    "heroDescription": "Proverite da li vaš mikrofon radi na Windows, PC, Mac ili laptop računaru—i čujte kako zvučite pre poziva na WhatsApp-u, Teams-u ili Zoom-u. 100% privatno u pregledaču.",
+    "deviceHint": "Nazivi uređaja ostaju skriveni dok ne dozvolite pristup. Pristup služi samo za prikaz liste i odmah se prekida.",
+    "featuresLabel": "Funkcije",
+    "featuresTitle": "Sve što vam je potrebno za proveru mikrofona.",
+    "featuresDescription": "Jednostavni alati za najvažnije provere: da li je izabran pravi mikrofon, da li hvata vaš glas i da li snimak zvuči čisto?",
+    "features": [
+      {
+        "title": "Talasni oblik u realnom vremenu",
+        "desc": "Posmatrajte reakciju zvuka dok govorite. Pokretni talasni oblik potvrđuje da pregledač prima signal sa vašeg mikrofona."
+      },
+      {
+        "title": "Izaberite uređaj",
+        "desc": "Lako prelazite između ugrađenog mikrofona, USB mikrofona, veb kamere ili slušalica sa mikrofonom."
+      },
+      {
+        "title": "Čujte ono što drugi čuju",
+        "desc": "Napravite kratak snimak ili uključite nadzor uživo bez kašnjenja da proverite tačnu jačinu i jasnoću glasa pre poziva."
+      },
+      {
+        "title": "Informacije o mikrofonu",
+        "desc": "Pregledajte aktivnu frekvenciju uzorkovanja, broj kanala i naziv detektovanog uređaja radi lakšeg rešavanja problema."
+      },
+      {
+        "title": "Jasne dozvole",
+        "desc": "Precizne poruke statusa pokazuju kada je potrebna dozvola, kada je test aktivan i kada je mikrofon isključen."
+      },
+      {
+        "title": "Privatnost u pregledaču",
+        "desc": "Stranica analizira zvuk isključivo lokalno na vašem uređaju. Nijedan audio snimak se ne šalje na server."
+      }
+    ],
+    "promo1Title": "Želite bolji zvuk mikrofona?",
+    "promo1Desc": "Proverite položaj mikrofona, akustiku prostorije, ulazni uređaj i dozvole pregledača pre sledećeg sastanka.",
+    "promo1Link": "Pročitajte vodič za rešavanje problema",
+    "promo2Title": "Mikrofon ne radi?",
+    "promo2Desc": "Prođite korak po korak kroz najčešće probleme sa dozvolama, prekidačima i izborom uređaja.",
+    "promo2Link": "Saznajte kako da popravite",
+    "howLabel": "Kako testirati mikrofon",
+    "howTitle": "Pet sekundi do sigurnog odgovora.",
+    "howDesc": "Nije potreban nalog niti preuzimanje programa. Povežite mikrofon, dozvolite pristup i proverite nivo zvuka pre Zoom, Teams, Meet ili Discord poziva.",
+    "steps": [
+      {
+        "title": "Kliknite na dugme za test",
+        "desc": "Pokrenite test kada ste spremni da ovoj stranici date pristup mikrofonu."
+      },
+      {
+        "title": "Dozvolite pristup mikrofonu",
+        "desc": "Izaberite Dozvoli u prozoru pregledača. Pregledač uvek kontroliše pristup vašem mikrofonu."
+      },
+      {
+        "title": "Govorite i pratite merač",
+        "desc": "Izgovorite nekoliko reči normalnim glasom. Trake nivoa zvuka treba da reaguju dok pričate."
+      },
+      {
+        "title": "Promenite ulazni uređaj po potrebi",
+        "desc": "Izaberite slušalice, USB mikrofon ili drugi dostupan ulaz iz padajuće liste."
+      },
+      {
+        "title": "Snimite kratak isečak",
+        "desc": "Pustite lokalni snimak da objektivno proverite jasnoću glasa i pozadinsku buku."
+      }
+    ],
+    "faqLabel": "Česta pitanja",
+    "faqTitle": "Kako da testiram svoj mikrofon?",
+    "faqIntro": "Brzi odgovori za testiranje mikrofona online na Windows 10 i 11, PC-u, Mac-u, laptopu, Microsoft Teams-u ili sa AirPods slušalicama.",
+    "privacyLabel": "Jasno obećanje privatnosti",
+    "privacyTitle": "Vaš audio signal ostaje samo na ovoj stranici.",
+    "privacyDesc": "Pristup mikrofonu počinje tek nakon vašeg klika i odobrenja u pregledaču. Merenje nivoa i snimanje odvijaju se lokalno bez slanja podataka na server.",
+    "privacyButton": "Testiraj privatno",
+    "footerTagline": "Brz i pouzdan alat za proveru mikrofona pre sastanaka, snimanja i svakodnevnih poziva.",
+    "footerToolsTitle": "Alati za mikrofon",
+    "footerHelpTitle": "Pomoć i vodiči",
+    "footerAboutTitle": "O nama",
+    "footerLanguagesTitle": "Jezici",
+    "footerRights": "© 2026 TestYourMicrophone.com. Sva prava zadržana.",
+    "footerSlogan": "Napravljeno za jasnije pozive.",
+    "footerNote": "Radi pomoću Web Audio API-ja, bez otpremanja fajlova."
+  },
+  "faqs": [
+    {
+      "q": "Kako testirati mikrofon online?",
+      "a": "Kliknite na Pokreni test mikrofona, dozvolite pristup u pregledaču i govorite normalno. Merač uživo reaguje čim mikrofon primi zvuk, a možete snimiti i kratak isečak za reprodukciju."
+    },
+    {
+      "q": "Kako da proverim da li mikrofon radi?",
+      "a": "Pokrenite test i govorite u mikrofon. Ako merač reaguje i snimak se jasno čuje, mikrofon je ispravan. Ako nema signala, proverite izabrani ulaz, fizički prekidač za utišavanje i kabl."
+    },
+    {
+      "q": "Kako testirati mikrofon na Windows 10?",
+      "a": "Na Windows 10 otvorite Settings > System > Sound i izaberite mikrofon pod Input. Još brže možete pokrenuti test ovde u pregledaču uz live dBFS merač i lokalni snimak."
+    },
+    {
+      "q": "Kako testirati mikrofon na Windows 11?",
+      "a": "Otvorite Settings > System > Sound > Input da proverite ulazni nivo ili pokrenite ovaj besplatni online test sa prikazom decibela i trenutnom reprodukcijom."
+    },
+    {
+      "q": "Kako testirati mikrofon na Mac računaru?",
+      "a": "Otvorite System Settings > Sound > Input na Mac-u ili koristite ovu stranicu u Safariju i Chrome-u da proverite nivo zvuka i čujete lokalni snimak."
+    },
+    {
+      "q": "Kako testirati mikrofon na laptopu?",
+      "a": "Proverite da mikrofon laptopa nije utišan na tastaturi, kliknite Pokreni test mikrofona, dozvolite pristup i govorite normalnim glasom dok pratite talasni oblik."
+    },
+    {
+      "q": "Kako testirati mikrofon za Microsoft Teams i Zoom?",
+      "a": "U podešavanjima za Audio/Devices u Teams-u ili Zoom-u možete pokrenuti probni poziv, a ovde možete unapred proveriti isti mikrofon, jačinu glasa i eho."
+    },
+    {
+      "q": "Kako testirati AirPods ili Bluetooth mikrofon?",
+      "a": "Povežite AirPods ili Bluetooth slušalice, izaberite ih kao ulazni uređaj sa liste, pokrenite test i snimite 5 sekundi govora da ocenite kvalitet."
+    },
+    {
+      "q": "Kako da čujem svoj mikrofon onako kako me drugi čuju?",
+      "a": "Stavite slušalice, pokrenite test i uključite opciju 'Čuj sebe'. Čućete svoj glas uživo bez kašnjenja, što olakšava proveru šuma i jačine."
+    },
+    {
+      "q": "Zašto moj mikrofon ne radi?",
+      "a": "Proverite dozvole pregledača, izabrani ulazni uređaj, fizičko dugme za mute na kablu i zatvorite druge aplikacije (poput Discorda ili Zooma) koje možda zauzimaju mikrofon."
+    },
+    {
+      "q": "Da li se moj glas šalje na server tokom testa?",
+      "a": "Ne. Test koristi Web Audio API i obrađuje sav zvuk 100% lokalno u vašem pregledaču. Snimci nikada ne napuštaju vaš uređaj."
+    },
+    {
+      "q": "Kako proveriti PC mikrofon bez otvaranja Windows podešavanja zvuka?",
+      "a": "Otvorite TestYourMicrophone.com u pregledaču. Odmah dobijate live dBFS merač, detekciju visine tona i lokalnu reprodukciju bez instalacije."
+    }
+  ],
+  "schemas": {
+    "webAppName": "TestYourMicrophone.com - Srpski",
+    "webAppDescription": "Testirajte mikrofon online na Windows 10, Windows 11, PC, Mac, Teams ili laptop uređajima uz besplatan dBFS merač i lokalnu reprodukciju.",
+    "featuresList": [
+      "Talasni oblik u realnom vremenu",
+      "Izaberite uređaj",
+      "Čujte ono što drugi čuju",
+      "Informacije o mikrofonu",
+      "Jasne dozvole",
+      "Privatnost u pregledaču"
+    ],
+    "howToName": "Kako testirati mikrofon online u pet koraka",
+    "howToDescription": "Brza i privatna provera mikrofona u pregledaču za Windows, Mac, Teams, Zoom i AirPods.",
+    "howToSteps": [
+      {
+        "name": "Kliknite na dugme za test",
+        "text": "Pokrenite test kada ste spremni da ovoj stranici date pristup mikrofonu.",
+        "url": "https://testyourmicrophone.com/sr/#tester"
+      },
+      {
+        "name": "Dozvolite pristup mikrofonu",
+        "text": "Izaberite Dozvoli u prozoru pregledača. Pregledač uvek kontroliše pristup vašem mikrofonu.",
+        "url": "https://testyourmicrophone.com/sr/#tester"
+      },
+      {
+        "name": "Govorite i pratite merač",
+        "text": "Izgovorite nekoliko reči normalnim glasom. Trake nivoa zvuka treba da reaguju dok pričate.",
+        "url": "https://testyourmicrophone.com/sr/#tester"
+      },
+      {
+        "name": "Promenite ulazni uređaj po potrebi",
+        "text": "Izaberite slušalice, USB mikrofon ili drugi dostupan ulaz iz padajuće liste.",
+        "url": "https://testyourmicrophone.com/sr/#tester"
+      },
+      {
+        "name": "Snimite kratak isečak",
+        "text": "Pustite lokalni snimak da objektivno proverite jasnoću glasa i pozadinsku buku.",
+        "url": "https://testyourmicrophone.com/sr/#tester"
+      }
+    ]
+  }
+}

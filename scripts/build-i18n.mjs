@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { languageList, allLocales } from './locale-data-definitions.mjs';
@@ -7,7 +7,17 @@ import { getSubpageData } from './subpage-i18n.mjs';
 const projectRoot = resolve(fileURLToPath(import.meta.url), '../../');
 const distDir = resolve(projectRoot, 'dist');
 const SITE_URL = 'https://testyourmicrophone.com';
-const SITEMAP_LASTMOD = '2026-12-03';
+// Explicit content modification dates (bump only when real content/features ship).
+const TOOL_LASTMOD = '2026-12-06';
+const LEGAL_LASTMOD = '2026-12-06';
+
+function formatEnglishDate(isoDate) {
+  const [year, month, day] = isoDate.split('-').map(Number);
+  return new Intl.DateTimeFormat('en-US', {
+    dateStyle: 'long',
+    timeZone: 'UTC'
+  }).format(new Date(Date.UTC(year, month - 1, day)));
+}
 
 export function buildHreflangTags(pageSlug = '') {
   const cleanSlug = pageSlug ? pageSlug.replace(/\.html$/, '') : '';
@@ -40,13 +50,13 @@ export function buildSitemapXml() {
   xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n`;
   xml += `        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n`;
 
-  // 1. Homepages (32 languages with reciprocal hreflangs)
+  // 1. Homepages (all configured languages with reciprocal hreflangs)
   for (const lang of languageList) {
     const pageUrl = lang.path ? `${SITE_URL}/${lang.path}/` : `${SITE_URL}/`;
     const priority = lang.code === 'en' ? '1.0' : '0.9';
     xml += `  <url>\n`;
     xml += `    <loc>${pageUrl}</loc>\n`;
-    xml += `    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n`;
+    xml += `    <lastmod>${TOOL_LASTMOD}</lastmod>\n`;
     xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/" />\n`;
     for (const alt of languageList) {
       const altUrl = alt.path ? `${SITE_URL}/${alt.path}/` : `${SITE_URL}/`;
@@ -57,13 +67,13 @@ export function buildSitemapXml() {
     xml += `  </url>\n`;
   }
 
-  // 2. Specialized Pages (Windows, Mac, Teams, AirPods across all 32 languages)
+  // 2. Specialized Pages (Windows, Mac, Teams, AirPods across all configured languages)
   for (const pageSlug of specializedPages) {
     for (const lang of languageList) {
       const pageUrl = lang.path ? `${SITE_URL}/${lang.path}/${pageSlug}` : `${SITE_URL}/${pageSlug}`;
       xml += `  <url>\n`;
       xml += `    <loc>${pageUrl}</loc>\n`;
-      xml += `    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n`;
+      xml += `    <lastmod>${TOOL_LASTMOD}</lastmod>\n`;
       xml += `    <xhtml:link rel="alternate" hreflang="x-default" href="${SITE_URL}/${pageSlug}" />\n`;
       for (const alt of languageList) {
         const altUrl = alt.path ? `${SITE_URL}/${alt.path}/${pageSlug}` : `${SITE_URL}/${pageSlug}`;
@@ -79,7 +89,7 @@ export function buildSitemapXml() {
   for (const item of legalUrls) {
     xml += `  <url>\n`;
     xml += `    <loc>${SITE_URL}/${item.path}</loc>\n`;
-    xml += `    <lastmod>${SITEMAP_LASTMOD}</lastmod>\n`;
+    xml += `    <lastmod>${LEGAL_LASTMOD}</lastmod>\n`;
     xml += `    <changefreq>${item.changefreq}</changefreq>\n`;
     xml += `    <priority>${item.priority}</priority>\n`;
     xml += `  </url>\n`;
@@ -142,7 +152,8 @@ export function generatePageHtml(locale, pageType = 'home') {
     "operatingSystem": pageType === 'windows' ? 'Windows 10, Windows 11' : pageType === 'mac' ? 'macOS' : 'Any',
     "browserRequirements": "Requires a modern browser with microphone access",
     "isAccessibleForFree": true,
-    "inLanguage": code
+    "inLanguage": code,
+    "dateModified": TOOL_LASTMOD
   };
 
   const faqSchema = {
@@ -263,7 +274,7 @@ export function generatePageHtml(locale, pageType = 'home') {
   const airpodsTarget = path ? `/${path}/airpods-mic-test` : `/airpods-mic-test`;
 
   const selectedMicLabel = content.selectedMicLabel || ui.yourMicrophone || 'Your microphone';
-  const backToHome = content.backToHome || ui.back || (code === 'hi' ? 'वापस' : code === 'de' ? 'Zurück' : code === 'fr' ? 'Retour' : code === 'es' ? 'Volver' : code === 'ar' ? 'رجوع' : 'Back');
+  const backToHome = content.backToHome || ui.back || (code === 'hi' ? 'वापस' : code === 'de' ? 'Zurück' : code === 'fr' ? 'Retour' : code === 'es' ? 'Volver' : code === 'ar' ? 'رجوع' : code === 'fa' ? 'بازگشت' : 'Back');
   const testerKicker = content.testerKicker || (code === 'hi' ? 'लाइव इनपुट मॉनिटर' : code === 'de' ? 'Live-Eingangsmonitor' : code === 'fr' ? 'Moniteur d\'entrée en direct' : code === 'es' ? 'Monitor de entrada en vivo' : 'Live input monitor');
   const testerTitle = content.testerTitle || ui.yourMicrophone || 'Your microphone';
   const featuresKicker = content.featuresKicker || content.featuresLabel || 'Features';
@@ -283,9 +294,10 @@ export function generatePageHtml(locale, pageType = 'home') {
     en: 'en_US', de: 'de_DE', fr: 'fr_FR', es: 'es_ES', it: 'it_IT', nl: 'nl_NL',
     ja: 'ja_JP', ko: 'ko_KR', sv: 'sv_SE', no: 'nb_NO', da: 'da_DK', fi: 'fi_FI',
     pl: 'pl_PL', pt: 'pt_BR', ru: 'ru_RU', tr: 'tr_TR', cs: 'cs_CZ', hu: 'hu_HU',
-    ro: 'ro_RO', el: 'el_GR', sk: 'sk_SK', bg: 'bg_BG', hr: 'hr_HR', uk: 'uk_UA',
-    'zh-cn': 'zh_CN', 'zh-tw': 'zh_TW', ar: 'ar_AR', he: 'he_IL', th: 'th_TH',
-    vi: 'vi_VN', id: 'id_ID', hi: 'hi_IN'
+    ro: 'ro_RO', el: 'el_GR', sk: 'sk_SK', bg: 'bg_BG', hr: 'hr_HR', sr: 'sr_RS',
+    sl: 'sl_SI', lt: 'lt_LT', ca: 'ca_ES', uk: 'uk_UA', 'zh-cn': 'zh_CN',
+    'zh-tw': 'zh_TW', ar: 'ar_AR', he: 'he_IL', fa: 'fa_IR', th: 'th_TH',
+    vi: 'vi_VN', id: 'id_ID', ms: 'ms_MY', fil: 'tl_PH', hi: 'hi_IN', bn: 'bn_IN'
   };
   const ogLocale = ogLocaleMap[code] || code.replace('-', '_');
   const homeAnchorLabel = code === 'en'
@@ -629,6 +641,7 @@ ${faqsHtml}
     window.__TYM_I18N__ = ${JSON.stringify(ui)};
   </script>
   <script src="/app.js" defer></script>
+  <script type="module" src="/firebase.js"></script>
 </body>
 
 </html>
@@ -636,13 +649,16 @@ ${faqsHtml}
 }
 
 export async function buildAllLanguages() {
-  console.log(`\n[Building Multilingual Static Distribution for 32 Languages]`);
+  const langCount = languageList.length;
+  const totalPages = langCount * 5;
+  const totalSitemapUrls = totalPages + 2;
+  console.log(`\n[Building Multilingual Static Distribution for ${langCount} Languages]`);
 
   // 1. Build sitemap.xml
   const sitemapXml = buildSitemapXml();
   await writeFile(resolve(distDir, 'sitemap.xml'), sitemapXml, 'utf8');
   await writeFile(resolve(projectRoot, 'sitemap.xml'), sitemapXml, 'utf8');
-  console.log(`✔ Generated sitemap.xml with 162 URLs and reciprocal xhtml:link annotations.`);
+  console.log(`✔ Generated sitemap.xml with ${totalSitemapUrls} URLs and reciprocal xhtml:link annotations.`);
 
   const pageTypes = [
     { type: 'home', file: 'index.html' },
@@ -676,7 +692,35 @@ export async function buildAllLanguages() {
     console.log(`✔ Generated dist/${lang.path ? lang.path + '/' : ''} [5 pages] (${lang.name})`);
   }
 
-  console.log(`\n🎉 All 160 language pages generated successfully!`);
+  // 3. Keep static legal pages synced with the full language switcher and LEGAL_LASTMOD
+  const legalLangOptionsHtml = languageList.map((lang) => {
+    const targetUrl = lang.path ? `/${lang.path}/` : `/`;
+    const isActive = lang.code === 'en' ? ' is-active' : '';
+    const ariaCurrent = lang.code === 'en' ? ' aria-current="page"' : '';
+    const enLabel = lang.englishName && lang.englishName !== lang.name
+      ? `<span class="lang-name-en">${lang.englishName}</span>`
+      : '';
+    return `              <a href="${targetUrl}" class="lang-option${isActive}" hreflang="${lang.code}" lang="${lang.code}"${ariaCurrent} role="menuitem"><span class="lang-name-native">${lang.name}</span>${enLabel}</a>`;
+  }).join('\n');
+  const formattedLegalDate = formatEnglishDate(LEGAL_LASTMOD);
+
+  for (const legalFile of ['privacy.html', 'terms.html']) {
+    const srcPath = resolve(projectRoot, legalFile);
+    let legalHtml = await readFile(srcPath, 'utf8');
+    legalHtml = legalHtml.replace(
+      /<div class="lang-dropdown-grid">[\s\S]*?<\/div>/,
+      `<div class="lang-dropdown-grid">\n${legalLangOptionsHtml}\n            </div>`
+    );
+    legalHtml = legalHtml.replace(
+      /<p class="legal-updated">Last updated: <time datetime="[^"]+">[^<]+<\/time><\/p>/,
+      `<p class="legal-updated">Last updated: <time datetime="${LEGAL_LASTMOD}">${formattedLegalDate}</time></p>`
+    );
+    await writeFile(srcPath, legalHtml, 'utf8');
+    await writeFile(resolve(distDir, legalFile), legalHtml, 'utf8');
+  }
+  console.log(`✔ Synced legal pages (privacy.html, terms.html) with ${langCount} languages and Last updated ${LEGAL_LASTMOD}.`);
+
+  console.log(`\n🎉 All ${totalPages} language pages generated successfully!`);
 }
 
 // Run when executed directly

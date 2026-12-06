@@ -1,0 +1,11 @@
+{
+  "parameters": {
+    "ads_enabled": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "description": "Master feature switch to enable or disable ads on testyourmicrophone.com (defaults to false).",
+      "valueType": "BOOLEAN"
+    }
+  }
+}

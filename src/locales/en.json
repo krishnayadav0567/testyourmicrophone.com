@@ -5,10 +5,10 @@
   "englishName": "English",
   "dir": "ltr",
   "meta": {
-    "title": "How to Test your microphone | Free Mic Test",
-    "description": "Learn how to Test your microphone on Windows 10, Windows 11, PC, Mac, Teams, or a laptop with a free live mic test and local playback.",
-    "ogTitle": "How to Test your microphone | Free Mic Test",
-    "ogDescription": "Test a microphone online on Windows, PC, Mac, Teams, laptop, or AirPods with live levels and local playback."
+    "title": "Online Microphone Test — Free Instant Mic Check & Playback",
+    "description": "Test your microphone online in seconds on Windows, Mac, Teams, Zoom, or AirPods. Live dBFS meter, waveform, and 100% private local playback—no uploads.",
+    "ogTitle": "Online Microphone Test — Free Instant Mic Check & Playback",
+    "ogDescription": "Test your microphone online on Windows, Mac, Teams, Zoom, or AirPods with live dBFS levels and 100% local playback."
   },
   "ui": {
     "startTest": "Start microphone test",
@@ -186,14 +186,6 @@
     {
       "q": "How do I test my PC microphone locally without opening Windows sound settings?",
       "a": "Open TestYourMicrophone.com in your browser. It uses the Web Audio API to test your microphone locally on your device with a live decibel (dBFS) meter, pitch detector, and instant playback with zero configuration required."
-    },
-    {
-      "q": "How to test Realtek microphone on Windows?",
-      "a": "Select your Realtek microphone or headset in the device list and click Start microphone test. If your volume is quiet, open the Realtek Audio Console to raise the microphone boost slider (+10dB to +20dB) and verify your physical mute switch is off."
-    },
-    {
-      "q": "How to test microphone using CMD or PowerShell?",
-      "a": "Press Win + R, type 'mmsys.cpl' and press Enter to launch Windows Sound control panel from the command line, then speak while watching the green volume meter. For an instant test with real-time dBFS and pitch meters, open TestYourMicrophone.com in your browser."
     }
   ],
   "schemas": {
@@ -207,7 +199,7 @@
       "Permission clarity",
       "Private in your browser"
     ],
-    "howToName": "How to Test your microphone | Free Mic Test",
+    "howToName": "How to Test Your Microphone Online in Five Steps",
     "howToDescription": "Learn how to Test your microphone on Windows 10, Windows 11, PC, Mac, Teams, or a laptop with a free live mic test and local playback.",
     "howToSteps": [
       {

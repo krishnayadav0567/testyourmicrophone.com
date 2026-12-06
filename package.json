@@ -16,6 +16,8 @@
     "gsc:mock": "node scripts/fetch-gsc-issues.mjs --mock",
     "gsc:submit": "node scripts/submit-sitemap.mjs",
     "monitor:production": "node scripts/monitor-production.mjs",
+    "monitor:dashboard": "node ../live-monitoring-studio/src/server.mjs",
+    "monitor:sync": "node ../live-monitoring-studio/src/collector.mjs",
     "test": "node --test tests/*.test.mjs",
     "test:seo": "node scripts/monitor-production.mjs --local",
     "gsc:automate": "node scripts/automate-gsc-issues.mjs",

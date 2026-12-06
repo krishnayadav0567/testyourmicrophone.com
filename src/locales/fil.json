@@ -1,0 +1,232 @@
+{
+  "code": "fil",
+  "path": "fil",
+  "name": "Filipino",
+  "englishName": "Filipino",
+  "dir": "ltr",
+  "meta": {
+    "title": "Online Microphone Test – Libreng Mic Check & Playback (PC at Mac)",
+    "description": "Subukan ang iyong mikropono online sa loob ng ilang segundo para sa Windows, Mac, laptop, Teams, Zoom o AirPods. Live dBFS meter at 100% pribadong lokal na playback.",
+    "ogTitle": "Online Microphone Test – Libreng Mic Test at Agarang Playback",
+    "ogDescription": "I-check kung gumagana ang mikropono mo sa Windows, Mac, Teams, Zoom o AirPods gamit ang live dBFS meter at 100% lokal na playback."
+  },
+  "ui": {
+    "startTest": "Simulan ang mic test",
+    "stopTest": "Itigil ang mic test",
+    "requestingAccess": "Humihingi ng pahintulot…",
+    "showMicrophones": "Ipakita ang mga mikropono",
+    "refreshMicrophones": "I-refresh ang mga mikropono",
+    "chooseMicrophone": "Piliin ang iyong mikropono",
+    "allowAccessToList": "Payagan ang access upang makita ang mga mikropono",
+    "namesRevealedHint": "Lumitaw na ang mga pangalan. Pumili ng mikropono, pagkatapos ay simulan ang test.",
+    "noMicDetected": "Walang nadetektang mikropono",
+    "notStarted": "Hindi pa nasisimulan",
+    "lastTested": "Huling sinubukan",
+    "notYet": "Wala pa",
+    "yourMicrophone": "Iyong mikropono",
+    "status": "Status",
+    "ready": "Handa na",
+    "testing": "Sinusubukan",
+    "needsAttention": "Kailangan ng pansin",
+    "waitingForPermission": "Naghihintay ng pahintulot",
+    "listeningForSignal": "Nakikinig sa signal",
+    "signalDetected": "May nadetektang signal",
+    "testStopped": "Itinigil ang test",
+    "currentLevel": "Kasalukuyang antas",
+    "peakLevel": "Pinakamataas na antas",
+    "decibels": "Decibels (dBFS)",
+    "pitchNote": "Tono / Nota",
+    "sampleRate": "Sample rate",
+    "channels": "Mga channel",
+    "hearMyselfOff": "Pakinggan ang sarili (off)",
+    "hearMyselfOn": "Pakinggan ang sarili: ON (Live)",
+    "headphoneHint": "💡 Ikabit muna ang headphones bago i-on upang maiwasan ang echo o feedback",
+    "recordClip": "Mag-record ng clip",
+    "stopRecording": "Itigil ang pag-record",
+    "startTestBeforeRecording": "Simulan muna ang test bago mag-record.",
+    "recordingStatus": "Nagre-record nang lokal… max 30 segundo.",
+    "recordingReady": "Handa na ang clip — i-play upang marinig ang iyong mic.",
+    "latestRecording": "Pinakabagong lokal na recording",
+    "downloadClip": "I-download ang clip",
+    "localPrivacyLock": "Pinoproseso nang lokal ang test na ito. Aktibo lamang ang access sa mic habang nagte-test.",
+    "silentDbfs": "Tahimik (<-60 dBFS)",
+    "errPermissionDenied": "Tinanggihan ang pahintulot sa mikropono. Payagan ang access sa settings ng browser at subukan muli.",
+    "errNotFound": "Walang nahanap na mikropono. Ikabit ang input device at subukan muli.",
+    "errNotReadable": "Hindi magamit ang mikropono, maaaring ginagamit ito ng ibang app. Isara ang ibang audio app at subukan muli.",
+    "errDefault": "Hindi masimulan ang mikropono. Suriin ang koneksyon ng device at pahintulot ng browser.",
+    "errNotSupported": "Hindi suportado ang paglista ng mikropono sa browser na ito. Gumamit ng bagong Chrome, Edge, Firefox o Safari sa HTTPS."
+  },
+  "content": {
+    "privacyBadge": "100% Sa Browser at Lokal • Walang Upload sa Server",
+    "heroHeading": "Subukan ang iyong mikropono",
+    "heroHeadingAccent": "online",
+    "heroDescription": "I-check kung gumagana ang iyong mikropono sa Windows, PC, Mac o laptop—at pakinggan ang linaw ng boses mo bago ang iyong call sa Zoom, Teams, Google Meet o Discord. 100% pribado sa browser.",
+    "deviceHint": "Nananatiling nakatago ang mga pangalan ng device hanggang payagan mo ang access. Ginagamit lamang ito upang ilista ang mga device at agad na hihinto.",
+    "featuresLabel": "Mga Tampok",
+    "featuresTitle": "Lahat ng kailangan mo para i-check ang iyong mikropono.",
+    "featuresDescription": "Simpleng gamit para sa mahahalagang tsek: tama ba ang napiling mic, nasasagap ba ang boses mo, at malinaw ba ang recording?",
+    "features": [
+      {
+        "title": "Real-time na waveform",
+        "desc": "Makita agad ang galaw ng audio input habang nagsasalita ka. Kinukumpirma ng gumagalaw na waveform na natatanggap ng browser ang signal ng mic."
+      },
+      {
+        "title": "Piliin ang iyong device",
+        "desc": "Madaling lumipat sa pagitan ng built-in mic, USB microphone, webcam o headset mula sa mga available na device sa browser."
+      },
+      {
+        "title": "Marinig ang naririnig ng iba",
+        "desc": "Mag-record ng maikling clip o gamitin ang zero-latency loopback monitor upang marinig ang eksaktong lakas at linaw ng boses mo bago ang call."
+      },
+      {
+        "title": "Impormasyon ng mikropono",
+        "desc": "Suriin ang aktibong sample rate, bilang ng channel at pangalan ng device upang mabilis na malutas ang mga isyu sa setup."
+      },
+      {
+        "title": "Malinaw na status ng pahintulot",
+        "desc": "Ipinapakita ng malinaw na mensahe kung kailan kailangan ng pahintulot, kung kailan aktibo ang test, at kung kailan nakapatay ang mic."
+      },
+      {
+        "title": "Pribado sa iyong browser",
+        "desc": "Lokal na sinusuri ang live audio sa device mo. Walang audio na ipinapadala sa aming server."
+      }
+    ],
+    "promo1Title": "Gusto mong mas luminaw ang tunog ng mic mo?",
+    "promo1Desc": "Suriin ang posisyon ng mic, ingay ng paligid, input settings at pahintulot ng browser bago ang susunod mong meeting.",
+    "promo1Link": "Basahin ang gabay sa pag-troubleshoot",
+    "promo2Title": "Hindi gumagana ang mikropono?",
+    "promo2Desc": "Sundan ang step-by-step na gabay para sa mga karaniwang problema sa permission, koneksyon at pagpili ng device.",
+    "promo2Link": "Alamin kung paano ayusin",
+    "howLabel": "Paano subukan ang mikropono",
+    "howTitle": "Limang segundo para sa malinaw na sagot.",
+    "howDesc": "Hindi kailangan ng account o download. Ikabit ang mikropono, payagan ang access, at gamitin ang meter at maikling recording bago ang iyong call sa Zoom, Teams, Meet o Discord.",
+    "steps": [
+      {
+        "title": "I-click ang test button",
+        "desc": "Simulan ang test kapag handa ka nang bigyan ng microphone access ang pahinang ito."
+      },
+      {
+        "title": "Payagan ang microphone access",
+        "desc": "Piliin ang Allow sa prompt ng browser. Kontrolado ng browser kung kailan magagamit ang iyong mic."
+      },
+      {
+        "title": "Magsalita at tingnan ang meter",
+        "desc": "Magsabi ng ilang salita sa normal na lakas. Dapat gumalaw ang level bars habang nagsasalita ka."
+      },
+      {
+        "title": "Palitan ang input device kung kailangan",
+        "desc": "Gamitin ang listahan ng device upang piliin ang iyong headset, USB mic o ibang input."
+      },
+      {
+        "title": "Mag-record ng maikling clip",
+        "desc": "I-play pabalik ang lokal na recording upang marinig kung paano talaga tumutunog ang boses mo."
+      }
+    ],
+    "faqLabel": "Mga Madalas Itanong",
+    "faqTitle": "Paano ko susubukan ang aking mikropono?",
+    "faqIntro": "Hanapin ang mabilis na sagot para sa online mic test sa Windows 10 at 11, PC, Mac, laptop, Microsoft Teams, Zoom o AirPods.",
+    "privacyLabel": "Tiyak na pangako sa privacy",
+    "privacyTitle": "Nananatili sa pahinang ito ang iyong microphone stream.",
+    "privacyDesc": "Nagsisimula lamang ang access sa mikropono matapos mong i-click ang test button at aprubahan ang prompt. Lokal na ginagawa ang pagsusuri at pag-record sa browser mo at hindi kailanman ina-upload.",
+    "privacyButton": "Subukan nang pribado",
+    "footerTagline": "Mabilis at eksaktong microphone checker para sa mga work call, online class, recording at troubleshooting.",
+    "footerToolsTitle": "Mga tool sa mikropono",
+    "footerHelpTitle": "Tulong at gabay",
+    "footerAboutTitle": "Tungkol",
+    "footerLanguagesTitle": "Mga Wika",
+    "footerRights": "© 2026 TestYourMicrophone.com. Nakalaan ang lahat ng karapatan.",
+    "footerSlogan": "Ginawa para sa mas malinaw na tawag.",
+    "footerNote": "Gumagamit ng browser APIs, walang kailangang upload."
+  },
+  "faqs": [
+    {
+      "q": "Paano mag-test ng mikropono online?",
+      "a": "I-click ang Simulan ang mic test, payagan ang access kapag nagtanong ang browser, at magsalita nang normal. Gagalaw ang live meter kapag nakakasagap ng tunog ang mic. Maaari ka ring mag-record ng maikling clip at pakinggan ito nang lokal."
+    },
+    {
+      "q": "Paano malalaman kung gumagana ang mikropono?",
+      "a": "Simulan ang mic test at magsalita. Kung gumagalaw ang level meter at malinaw ang playback ng recording, gumagana nang maayos ang mic. Kung walang signal, suriin ang napiling input, mute switch at koneksyon ng cable."
+    },
+    {
+      "q": "Paano mag-test ng mikropono sa Windows 10?",
+      "a": "Sa Windows 10, buksan ang Settings > System > Sound at piliin ang iyong mikropono sa ilalim ng Input. Mas mabilis kung gagamitin mo ang online mic test na ito upang makita agad ang live dBFS meter."
+    },
+    {
+      "q": "Paano mag-test ng mikropono sa Windows 11?",
+      "a": "Buksan ang Settings > System > Sound at piliin ang iyong mikropono sa Input upang subukan ang signal, o i-click ang Simulan ang mic test dito para sa instant playback at decibel check."
+    },
+    {
+      "q": "Paano mag-test ng mikropono sa Mac?",
+      "a": "Sa Mac, buksan ang System Settings > Sound > Input upang tingnan ang input level. Maaari ka ring mag-test dito sa Safari o Chrome upang pakinggan ang aktwal mong boses sa lokal na recording."
+    },
+    {
+      "q": "Paano subukan ang mikropono ng laptop?",
+      "a": "Siguraduhing hindi naka-mute ang laptop mic, i-click ang Simulan ang mic test at payagan ang browser. Magsalita sa normal na boses at tingnan kung gumagalaw ang waveform."
+    },
+    {
+      "q": "Paano mag-test ng mic para sa Microsoft Teams at Zoom?",
+      "a": "Sa Teams o Zoom Settings > Audio/Devices, maaari kang magpatakbo ng test call. Mas mainam na i-test muna rito ang parehong headset upang matiyak na walang echo o static bago pumasok sa meeting."
+    },
+    {
+      "q": "Paano mag-test ng AirPods o Bluetooth headset mic?",
+      "a": "Ikonekta ang iyong AirPods o Bluetooth headset, piliin ito sa listahan ng input device, simulan ang test at mag-record ng 5 segundong clip upang suriin ang linaw ng boses."
+    },
+    {
+      "q": "Paano ko maririnig ang boses ko tulad ng naririnig ng iba sa call?",
+      "a": "Magsuot ng headphones, simulan ang test, at i-on ang 'Pakinggan ang sarili' loopback monitor. Maririnig mo nang live at walang delay ang iyong boses pati na ang background noise."
+    },
+    {
+      "q": "Bakit hindi gumagana ang aking mikropono?",
+      "a": "Suriin ang browser permission, ang napiling input device, ang physical mute switch sa headset, at isara ang ibang app tulad ng Discord o Zoom na maaaring gumagamit ng mic."
+    },
+    {
+      "q": "Ina-upload ba ang aking boses sa server?",
+      "a": "Hindi. Gumagamit ang tool na ito ng Web Audio API nang 100% lokal sa iyong browser. Walang audio na ipinapadala sa server at mananatiling pribado ang iyong recording."
+    },
+    {
+      "q": "Paano mag-test ng PC mic nang hindi nagbubukas ng Windows Sound Settings?",
+      "a": "Buksan lang ang TestYourMicrophone.com sa iyong browser. Agad nitong ipinapakita ang live decibel (dBFS) meter, pitch detector at lokal na recording nang walang kailangang i-install."
+    }
+  ],
+  "schemas": {
+    "webAppName": "TestYourMicrophone.com - Filipino",
+    "webAppDescription": "Subukan ang iyong mikropono online para sa Windows 10, Windows 11, PC, Mac, Teams o laptop gamit ang live dBFS meter at 100% lokal na playback.",
+    "featuresList": [
+      "Real-time na waveform",
+      "Piliin ang iyong device",
+      "Marinig ang naririnig ng iba",
+      "Impormasyon ng mikropono",
+      "Malinaw na status ng pahintulot",
+      "Pribado sa iyong browser"
+    ],
+    "howToName": "Paano Subukan ang Iyong Mikropono Online sa Limang Hakbang",
+    "howToDescription": "Subukan ang iyong mikropono sa Windows, PC, Mac, Teams o laptop nang mabilis at pribado sa browser.",
+    "howToSteps": [
+      {
+        "name": "I-click ang test button",
+        "text": "Simulan ang test kapag handa ka nang bigyan ng microphone access ang pahinang ito.",
+        "url": "https://testyourmicrophone.com/fil/#tester"
+      },
+      {
+        "name": "Payagan ang microphone access",
+        "text": "Piliin ang Allow sa prompt ng browser. Kontrolado ng browser kung kailan magagamit ang iyong mic.",
+        "url": "https://testyourmicrophone.com/fil/#tester"
+      },
+      {
+        "name": "Magsalita at tingnan ang meter",
+        "text": "Magsabi ng ilang salita sa normal na lakas. Dapat gumalaw ang level bars habang nagsasalita ka.",
+        "url": "https://testyourmicrophone.com/fil/#tester"
+      },
+      {
+        "name": "Palitan ang input device kung kailangan",
+        "text": "Gamitin ang listahan ng device upang piliin ang iyong headset, USB mic o ibang input.",
+        "url": "https://testyourmicrophone.com/fil/#tester"
+      },
+      {
+        "name": "Mag-record ng maikling clip",
+        "text": "I-play pabalik ang lokal na recording upang marinig kung paano talaga tumutunog ang boses mo.",
+        "url": "https://testyourmicrophone.com/fil/#tester"
+      }
+    ]
+  }
+}

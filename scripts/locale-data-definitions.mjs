@@ -1,5 +1,10 @@
-// Comprehensive translation dictionary for 32 major high-eCPM and high-volume languages
-// Covers metadata, UI strings, feature cards, how-to steps, FAQs, and Schema.org structured data
+// Modular translation loader for 40 high-demand and high-eCPM languages.
+// Single source of truth: each locale lives in src/locales/<code>.json.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const localesDir = resolve(fileURLToPath(import.meta.url), '../../src/locales');
 
 export const languageList = [
   { code: 'en', path: '', name: 'English', englishName: 'English', dir: 'ltr' },
@@ -25,15 +30,29 @@ export const languageList = [
   { code: 'sk', path: 'sk', name: 'Slovenčina', englishName: 'Slovak', dir: 'ltr' },
   { code: 'bg', path: 'bg', name: 'Български', englishName: 'Bulgarian', dir: 'ltr' },
   { code: 'hr', path: 'hr', name: 'Hrvatski', englishName: 'Croatian', dir: 'ltr' },
+  { code: 'sr', path: 'sr', name: 'Srpski', englishName: 'Serbian', dir: 'ltr' },
+  { code: 'sl', path: 'sl', name: 'Slovenščina', englishName: 'Slovenian', dir: 'ltr' },
+  { code: 'lt', path: 'lt', name: 'Lietuvių', englishName: 'Lithuanian', dir: 'ltr' },
+  { code: 'ca', path: 'ca', name: 'Català', englishName: 'Catalan', dir: 'ltr' },
   { code: 'uk', path: 'uk', name: 'Українська', englishName: 'Ukrainian', dir: 'ltr' },
   { code: 'zh-cn', path: 'zh-cn', name: '简体中文', englishName: 'Chinese (Simplified)', dir: 'ltr' },
   { code: 'zh-tw', path: 'zh-tw', name: '繁體中文', englishName: 'Chinese (Traditional)', dir: 'ltr' },
   { code: 'ar', path: 'ar', name: 'العربية', englishName: 'Arabic', dir: 'rtl' },
   { code: 'he', path: 'he', name: 'עברית', englishName: 'Hebrew', dir: 'rtl' },
+  { code: 'fa', path: 'fa', name: 'فارسی', englishName: 'Persian', dir: 'rtl' },
   { code: 'th', path: 'th', name: 'ไทย', englishName: 'Thai', dir: 'ltr' },
   { code: 'vi', path: 'vi', name: 'Tiếng Việt', englishName: 'Vietnamese', dir: 'ltr' },
   { code: 'id', path: 'id', name: 'Bahasa Indonesia', englishName: 'Indonesian', dir: 'ltr' },
-  { code: 'hi', path: 'hi', name: 'हिन्दी', englishName: 'Hindi', dir: 'ltr' }
+  { code: 'ms', path: 'ms', name: 'Bahasa Melayu', englishName: 'Malay', dir: 'ltr' },
+  { code: 'fil', path: 'fil', name: 'Filipino', englishName: 'Filipino', dir: 'ltr' },
+  { code: 'hi', path: 'hi', name: 'हिन्दी', englishName: 'Hindi', dir: 'ltr' },
+  { code: 'bn', path: 'bn', name: 'বাংলা', englishName: 'Bengali', dir: 'ltr' }
 ];
 
-export { allLocales } from './locales-registry.mjs';
+export const allLocales = Object.fromEntries(
+  languageList.map(({ code }) => {
+    const filePath = resolve(localesDir, `${code}.json`);
+    const data = JSON.parse(readFileSync(filePath, 'utf8'));
+    return [code, data];
+  })
+);

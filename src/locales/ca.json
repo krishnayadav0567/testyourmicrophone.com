@@ -1,0 +1,232 @@
+{
+  "code": "ca",
+  "path": "ca",
+  "name": "Català",
+  "englishName": "Catalan",
+  "dir": "ltr",
+  "meta": {
+    "title": "Provar micròfon en línia – Test de micròfon gratuït (PC i Mac)",
+    "description": "Comprova el teu micròfon en línia en segons a Windows, Mac, portàtil, Teams, Zoom o AirPods. Mesurador dBFS en directe i reproducció local 100% privada.",
+    "ogTitle": "Provar micròfon en línia – Test gratuït i reproducció a l'instant",
+    "ogDescription": "Comprova si el teu micròfon funciona a Windows, Mac, Teams, Zoom o AirPods amb nivells dBFS en directe i reproducció 100% local."
+  },
+  "ui": {
+    "startTest": "Iniciar prova de micròfon",
+    "stopTest": "Aturar prova de micròfon",
+    "requestingAccess": "Sol·licitant permís…",
+    "showMicrophones": "Mostrar micròfons",
+    "refreshMicrophones": "Actualitzar micròfons",
+    "chooseMicrophone": "Tria el teu micròfon",
+    "allowAccessToList": "Permet l'accés per llistar els micròfons",
+    "namesRevealedHint": "Noms visibles. Selecciona un micròfon i inicia la prova.",
+    "noMicDetected": "No s'ha detectat cap micròfon",
+    "notStarted": "No iniciat",
+    "lastTested": "Última prova",
+    "notYet": "Encara no",
+    "yourMicrophone": "El teu micròfon",
+    "status": "Estat",
+    "ready": "A punt",
+    "testing": "Provant",
+    "needsAttention": "Cal atenció",
+    "waitingForPermission": "Esperant permís",
+    "listeningForSignal": "Escoltant senyal",
+    "signalDetected": "Senyal detectat",
+    "testStopped": "Prova aturada",
+    "currentLevel": "Nivell actual",
+    "peakLevel": "Nivell pic",
+    "decibels": "Decibels (dBFS)",
+    "pitchNote": "To / Nota",
+    "sampleRate": "Freqüència de mostreig",
+    "channels": "Canals",
+    "hearMyselfOff": "Escoltar-me (desactivat)",
+    "hearMyselfOn": "Escoltar-me: ACTIVAT (En directe)",
+    "headphoneHint": "💡 Connecta auriculars abans d'activar-ho per evitar ressò o acoblament",
+    "recordClip": "Gravar un clip",
+    "stopRecording": "Aturar gravació",
+    "startTestBeforeRecording": "Inicia la prova abans de gravar.",
+    "recordingStatus": "Gravant localment… màx. 30 segons.",
+    "recordingReady": "Clip a punt — reprodueix-lo per escoltar el teu micròfon.",
+    "latestRecording": "Última gravació local",
+    "downloadClip": "Descarregar clip",
+    "localPrivacyLock": "Aquesta prova es processa localment. L'accés al micròfon només és actiu durant la prova.",
+    "silentDbfs": "Silenci (<-60 dBFS)",
+    "errPermissionDenied": "S'ha denegat el permís del micròfon. Permet l'accés a la configuració del navegador i torna-ho a provar.",
+    "errNotFound": "No s'ha trobat cap micròfon. Connecta un dispositiu d'entrada i torna-ho a provar.",
+    "errNotReadable": "El micròfon no està disponible, probablement l'està utilitzant una altra aplicació. Tanca altres apps d'àudio i reintenta-ho.",
+    "errDefault": "No s'ha pogut iniciar el micròfon. Revisa la connexió i els permisos del navegador.",
+    "errNotSupported": "El llistat de micròfons no és compatible amb aquest navegador. Utilitza Chrome, Edge, Firefox o Safari actualitzats amb HTTPS."
+  },
+  "content": {
+    "privacyBadge": "100% Al navegador i local • Sense pujades al servidor",
+    "heroHeading": "Prova el teu micròfon",
+    "heroHeadingAccent": "en línia",
+    "heroDescription": "Comprova si el teu micròfon funciona a Windows, PC, Mac o portàtil—i escolta com sones abans de les teves trucades a WhatsApp, Teams o Zoom. 100% privat al navegador.",
+    "deviceHint": "Els noms dels dispositius romanen ocults fins que autoritzis l'accés. L'accés s'usa només per llistar i s'atura immediatament.",
+    "featuresLabel": "Funcions",
+    "featuresTitle": "Tot el que necessites per comprovar el teu micròfon.",
+    "featuresDescription": "Eines senzilles per a les verificacions essencials: has seleccionat el micròfon correcte, capta la teva veu i la gravació sona nítida?",
+    "features": [
+      {
+        "title": "Forma d'ona en temps real",
+        "desc": "Observa la resposta de l'àudio mentre parles. Una forma d'ona en moviment confirma que el navegador rep el senyal."
+      },
+      {
+        "title": "Tria el teu dispositiu",
+        "desc": "Canvia fàcilment entre el micròfon integrat, un micròfon USB, la càmera web o els auriculars des del navegador."
+      },
+      {
+        "title": "Escolta el que senten els altres",
+        "desc": "Grava un clip breu o activa el monitoratge en directe sense latència per comprovar el volum i la claredat abans de la reunió."
+      },
+      {
+        "title": "Informació del micròfon",
+        "desc": "Consulta la freqüència de mostreig activa, el nombre de canals i el nom exacte del dispositiu detectat."
+      },
+      {
+        "title": "Claredat en els permisos",
+        "desc": "Missatges d'estat clars t'indiquen quan cal permís, quan la prova està activa i quan el micròfon s'ha aturat."
+      },
+      {
+        "title": "Privat al teu navegador",
+        "desc": "Tota l'anàlisi es fa localment al teu dispositiu. No s'envia mai cap àudio als nostres servidors."
+      }
+    ],
+    "promo1Title": "Vols millorar el so del teu micròfon?",
+    "promo1Desc": "Revisa la posició del micròfon, l'acústica de l'habitació, la selecció d'entrada i els permisos abans de la propera videotrucada.",
+    "promo1Link": "Llegir la guia de resolució de problemes",
+    "promo2Title": "El micròfon no funciona?",
+    "promo2Desc": "Revisa pas a pas els problemes més habituals de permisos, connexions i botons de silenci.",
+    "promo2Link": "Descobreix com solucionar-ho",
+    "howLabel": "Com provar el micròfon",
+    "howTitle": "Cinc segons per a una resposta clara.",
+    "howDesc": "No cal compte ni descàrregues. Connecta el micròfon, permet l'accés i verifica el nivell i la gravació abans de la trucada a Zoom, Teams, Meet o Discord.",
+    "steps": [
+      {
+        "title": "Fes clic al botó de prova",
+        "desc": "Inicia la prova quan estiguis a punt per concedir accés al micròfon a aquesta pàgina."
+      },
+      {
+        "title": "Permet l'accés al micròfon",
+        "desc": "Prem Permet a l'avís del navegador. El navegador controla en tot moment l'accés al teu micròfon."
+      },
+      {
+        "title": "Parla i observa el mesurador",
+        "desc": "Digues algunes paraules a un volum normal. Les barres de nivell s'han de moure mentre parles."
+      },
+      {
+        "title": "Canvia d'entrada si cal",
+        "desc": "Selecciona els teus auriculars, micròfon USB o un altre dispositiu disponible de la llista."
+      },
+      {
+        "title": "Grava un clip breu",
+        "desc": "Reprodueix la gravació local per comprovar com sona realment la teva veu."
+      }
+    ],
+    "faqLabel": "Preguntes freqüents",
+    "faqTitle": "Com puc provar el meu micròfon?",
+    "faqIntro": "Respostes ràpides per provar un micròfon en línia a Windows 10 i 11, PC, Mac, portàtil, Microsoft Teams o amb AirPods.",
+    "privacyLabel": "Compromís precís de privadesa",
+    "privacyTitle": "El flux del teu micròfon es queda en aquesta pàgina.",
+    "privacyDesc": "L'accés només s'activa després que facis clic i aprovïs l'avís del navegador. L'anàlisi i les gravacions es processen localment sense pujar res a cap servidor.",
+    "privacyButton": "Provar en privat",
+    "footerTagline": "Un comprovador de micròfon ràpid i precís per a reunions, gravacions i diagnòstic diari.",
+    "footerToolsTitle": "Eines de micròfon",
+    "footerHelpTitle": "Ajuda i guies",
+    "footerAboutTitle": "Sobre nosaltres",
+    "footerLanguagesTitle": "Idiomes",
+    "footerRights": "© 2026 TestYourMicrophone.com. Tots els drets reservats.",
+    "footerSlogan": "Creat per a trucades més clares.",
+    "footerNote": "Fet amb les API Web Audio, sense pujar fitxers."
+  },
+  "faqs": [
+    {
+      "q": "Com provar un micròfon en línia?",
+      "a": "Fes clic a Iniciar prova de micròfon, permet l'accés quan ho demani el navegador i parla normalment. El mesurador en directe es mourà en detectar veu i podràs gravar un clip breu."
+    },
+    {
+      "q": "Com saber si el micròfon funciona correctament?",
+      "a": "Inicia la prova i parla pel micròfon. Si el mesurador respon i la gravació s'escolta amb claredat, funciona bé. Si no hi ha senyal, comprova el dispositiu triat, el botó de silenci i el cable."
+    },
+    {
+      "q": "Com provar el micròfon a Windows 10?",
+      "a": "A Windows 10, ves a Configuració > Sistema > So i selecciona el micròfon a Entrada. També pots usar directament aquesta pàgina per veure els decibels dBFS en temps real."
+    },
+    {
+      "q": "Com provar el micròfon a Windows 11?",
+      "a": "Obre Configuració > Sistema > So > Entrada per provar el senyal, o inicia el test gratuït en aquesta pàgina per escoltar la teva veu al moment."
+    },
+    {
+      "q": "Com provar el micròfon al Mac?",
+      "a": "Obre Configuració del Sistema > So > Entrada al Mac o fes clic aquí des de Safari o Chrome per comprovar la forma d'ona i una gravació local."
+    },
+    {
+      "q": "Com provar el micròfon d'un portàtil?",
+      "a": "Assegura't que el micròfon no estigui silenciat al teclat, inicia la prova en aquesta pàgina, dona permís al navegador i parla a volum normal."
+    },
+    {
+      "q": "Com provar el micròfon per a Microsoft Teams i Zoom?",
+      "a": "A Configuració > Àudio/Dispositius de Teams o Zoom pots fer una trucada de prova, però provant-lo primer aquí pots comprovar el volum i el soroll de fons en 5 segons."
+    },
+    {
+      "q": "Com provar el micròfon d'uns AirPods o auriculars Bluetooth?",
+      "a": "Connecta els AirPods o auriculars Bluetooth, tria'ls a la llista d'entrada, inicia la prova i grava 5 segons per avaluar-ne la nitidesa."
+    },
+    {
+      "q": "Com puc escoltar la meva veu com la senten els altres?",
+      "a": "Connecta auriculars, inicia la prova i activa el monitoratge 'Escoltar-me'. Sentiràs la teva veu en directe sense retard per revisar eco i soroll ambiental."
+    },
+    {
+      "q": "Per què no funciona el meu micròfon?",
+      "a": "Comprova el permís del navegador, el dispositiu d'entrada seleccionat, l'interruptor físic de silenci i tanca altres aplicacions com Discord o Zoom que puguin bloquejar-lo."
+    },
+    {
+      "q": "S'envia el meu àudio a algun servidor?",
+      "a": "No. Tota la prova funciona 100% en local dins del teu navegador amb la Web Audio API. Cap gravació es puja a internet."
+    },
+    {
+      "q": "Com provar el micròfon del PC sense obrir la configuració de Windows?",
+      "a": "Obre TestYourMicrophone.com al navegador. Tindràs un mesurador dBFS en directe, detector de to i reproducció local immediata sense instal·lar res."
+    }
+  ],
+  "schemas": {
+    "webAppName": "TestYourMicrophone.com - Català",
+    "webAppDescription": "Prova el teu micròfon en línia a Windows 10, Windows 11, PC, Mac, Teams o portàtil amb mesurador dBFS en directe i reproducció local.",
+    "featuresList": [
+      "Forma d'ona en temps real",
+      "Tria el teu dispositiu",
+      "Escolta el que senten els altres",
+      "Informació del micròfon",
+      "Claredat en els permisos",
+      "Privat al teu navegador"
+    ],
+    "howToName": "Com provar el teu micròfon en línia en cinc passos",
+    "howToDescription": "Comprovació ràpida i 100% privada del micròfon al navegador per a Windows, Mac, Teams, Zoom i AirPods.",
+    "howToSteps": [
+      {
+        "name": "Fes clic al botó de prova",
+        "text": "Inicia la prova quan estiguis a punt per concedir accés al micròfon a aquesta pàgina.",
+        "url": "https://testyourmicrophone.com/ca/#tester"
+      },
+      {
+        "name": "Permet l'accés al micròfon",
+        "text": "Prem Permet a l'avís del navegador. El navegador controla en tot moment l'accés al teu micròfon.",
+        "url": "https://testyourmicrophone.com/ca/#tester"
+      },
+      {
+        "name": "Parla i observa el mesurador",
+        "text": "Digues algunes paraules a un volum normal. Les barres de nivell s'han de moure mentre parles.",
+        "url": "https://testyourmicrophone.com/ca/#tester"
+      },
+      {
+        "name": "Canvia d'entrada si cal",
+        "text": "Selecciona els teus auriculars, micròfon USB o un altre dispositiu disponible de la llista.",
+        "url": "https://testyourmicrophone.com/ca/#tester"
+      },
+      {
+        "name": "Grava un clip breu",
+        "text": "Reprodueix la gravació local per comprovar com sona realment la teva veu.",
+        "url": "https://testyourmicrophone.com/ca/#tester"
+      }
+    ]
+  }
+}

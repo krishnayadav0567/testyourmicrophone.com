@@ -1,0 +1,232 @@
+{
+  "code": "ms",
+  "path": "ms",
+  "name": "Bahasa Melayu",
+  "englishName": "Malay",
+  "dir": "ltr",
+  "meta": {
+    "title": "Uji Mikrofon Online – Semak Mic Percuma (Windows, Mac & PC)",
+    "description": "Uji mikrofon anda secara online dalam beberapa saat untuk Windows, Mac, komputer riba, Teams, Zoom atau AirPods. Meter dBFS langsung dan main balik tempatan 100% peribadi.",
+    "ogTitle": "Uji Mikrofon Online – Ujian Mic Percuma & Main Balik Segera",
+    "ogDescription": "Semak sama ada mikrofon anda berfungsi pada Windows, Mac, Teams, Zoom atau AirPods dengan meter dBFS langsung dan main balik 100% tempatan."
+  },
+  "ui": {
+    "startTest": "Mulakan ujian mikrofon",
+    "stopTest": "Hentikan ujian mikrofon",
+    "requestingAccess": "Meminta kebenaran…",
+    "showMicrophones": "Tunjukkan mikrofon",
+    "refreshMicrophones": "Muat semula mikrofon",
+    "chooseMicrophone": "Pilih mikrofon anda",
+    "allowAccessToList": "Benarkan akses untuk senaraikan mikrofon",
+    "namesRevealedHint": "Nama peranti dipaparkan. Pilih mikrofon, kemudian mulakan ujian.",
+    "noMicDetected": "Tiada mikrofon dikesan",
+    "notStarted": "Belum dimulakan",
+    "lastTested": "Terakhir diuji",
+    "notYet": "Belum lagi",
+    "yourMicrophone": "Mikrofon anda",
+    "status": "Status",
+    "ready": "Sedia",
+    "testing": "Sedang menguji",
+    "needsAttention": "Perlu perhatian",
+    "waitingForPermission": "Menunggu kebenaran",
+    "listeningForSignal": "Mendengar isyarat",
+    "signalDetected": "Isyarat dikesan",
+    "testStopped": "Ujian dihentikan",
+    "currentLevel": "Tahap semasa",
+    "peakLevel": "Tahap puncak",
+    "decibels": "Desibel (dBFS)",
+    "pitchNote": "Nada / Not",
+    "sampleRate": "Kadar sampel",
+    "channels": "Saluran",
+    "hearMyselfOff": "Dengar suara sendiri (mati)",
+    "hearMyselfOn": "Dengar suara sendiri: HIDUP (Langsung)",
+    "headphoneHint": "💡 Sambungkan fon kepala sebelum mengaktifkan untuk mengelakkan gema maklum balas",
+    "recordClip": "Rakam klip",
+    "stopRecording": "Hentikan rakaman",
+    "startTestBeforeRecording": "Mulakan ujian sebelum merakam.",
+    "recordingStatus": "Merakam secara tempatan… maks 30 saat.",
+    "recordingReady": "Klip sedia — mainkan semula untuk mendengar mikrofon anda.",
+    "latestRecording": "Rakaman tempatan terkini",
+    "downloadClip": "Muat turun klip",
+    "localPrivacyLock": "Ujian ini diproses secara tempatan. Akses mikrofon hanya aktif semasa ujian berlangsung.",
+    "silentDbfs": "Senyap (<-60 dBFS)",
+    "errPermissionDenied": "Kebenaran mikrofon ditolak. Benarkan akses mikrofon dalam tetapan pelayar anda, kemudian cuba lagi.",
+    "errNotFound": "Tiada mikrofon ditemui. Sambungkan peranti input dan cuba lagi.",
+    "errNotReadable": "Mikrofon tidak tersedia, mungkin sedang digunakan oleh aplikasi lain. Tutup aplikasi audio lain dan cuba lagi.",
+    "errDefault": "Mikrofon tidak dapat dimulakan. Semak sambungan peranti dan kebenaran pelayar, kemudian cuba lagi.",
+    "errNotSupported": "Penyenaraian mikrofon tidak disokong dalam pelayar ini. Cuba versi terkini Chrome, Edge, Firefox atau Safari melalui HTTPS."
+  },
+  "content": {
+    "privacyBadge": "100% Dalam Pelayar & Tempatan • Tiada Muat Naik Pelayan",
+    "heroHeading": "Uji mikrofon anda",
+    "heroHeadingAccent": "secara online",
+    "heroDescription": "Semak sama ada mikrofon anda berfungsi pada Windows, PC, Mac atau komputer riba—dan dengar kualiti suara anda sebelum panggilan WhatsApp, Teams atau Zoom. 100% peribadi dalam pelayar.",
+    "deviceHint": "Nama peranti kekal tersembunyi sehingga anda membenarkan akses. Akses digunakan hanya untuk menyenaraikan peranti dan dihentikan serta-merta.",
+    "featuresLabel": "Ciri-ciri",
+    "featuresTitle": "Semua yang anda perlukan untuk menyemak mikrofon anda.",
+    "featuresDescription": "Alat ringkas untuk semakan paling penting: adakah mikrofon yang betul dipilih, adakah ia menangkap suara anda, dan adakah rakaman kedengaran jelas?",
+    "features": [
+      {
+        "title": "Bentuk gelombang masa nyata",
+        "desc": "Lihat input audio anda bertindak balas semasa anda bercakap. Bentuk gelombang yang bergerak mengesahkan pelayar menerima isyarat mikrofon anda."
+      },
+      {
+        "title": "Pilih peranti anda",
+        "desc": "Tukar antara mikrofon terbina dalam, mikrofon USB, kamera web atau set kepala daripada senarai peranti yang tersedia dalam pelayar anda."
+      },
+      {
+        "title": "Dengar apa yang orang lain dengar",
+        "desc": "Buat rakaman pelayar ringkas atau gunakan pemantau gelung balik tanpa sela masa untuk mendengar kelantangan dan kejelasan suara anda sebelum panggilan."
+      },
+      {
+        "title": "Maklumat mikrofon",
+        "desc": "Semak kadar sampel aktif, bilangan saluran dan nama peranti yang dikesan untuk membantu menyelesaikan masalah tetapan."
+      },
+      {
+        "title": "Kejelasan kebenaran",
+        "desc": "Mesej status yang jelas menerangkan bila kebenaran diperlukan, bila ujian sedang berjalan dan bila mikrofon dihentikan."
+      },
+      {
+        "title": "Peribadi dalam pelayar anda",
+        "desc": "Halaman ini menganalisis strim langsung secara tempatan. Tiada audio mikrofon dihantar ke pelayan kami untuk ujian ini."
+      }
+    ],
+    "promo1Title": "Ingin menambah baik bunyi mikrofon anda?",
+    "promo1Desc": "Semak kedudukan mikrofon, persekitaran bilik, pilihan input dan kebenaran pelayar sebelum panggilan seterusnya.",
+    "promo1Link": "Baca panduan penyelesaian masalah",
+    "promo2Title": "Mikrofon tidak berfungsi?",
+    "promo2Desc": "Ikuti langkah demi langkah untuk menyelesaikan masalah kebenaran, sambungan dan pilihan peranti yang paling biasa.",
+    "promo2Link": "Ketahui cara membaikinya",
+    "howLabel": "Cara menguji mikrofon anda",
+    "howTitle": "Lima saat untuk jawapan yang pasti.",
+    "howDesc": "Anda tidak memerlukan akaun atau muat turun. Sambungkan mikrofon anda, benarkan akses, dan gunakan meter serta rakaman pendek sebelum panggilan Zoom, Teams, Meet atau Discord.",
+    "steps": [
+      {
+        "title": "Klik butang ujian",
+        "desc": "Mulakan ujian apabila anda bersedia memberikan kebenaran mikrofon kepada halaman ini."
+      },
+      {
+        "title": "Benarkan akses mikrofon",
+        "desc": "Pilih Benarkan pada gesaan pelayar anda. Pelayar mengawal bila laman web boleh menggunakan mikrofon anda."
+      },
+      {
+        "title": "Bercakap dan perhatikan meter",
+        "desc": "Sebut beberapa perkataan pada kelantangan biasa. Bar tahap bunyi sepatutnya bergerak semasa anda bercakap."
+      },
+      {
+        "title": "Tukar peranti input jika perlu",
+        "desc": "Gunakan senarai peranti untuk memilih set kepala, mikrofon USB atau input lain yang tersedia."
+      },
+      {
+        "title": "Rakam klip pendek",
+        "desc": "Mainkan semula rakaman tempatan untuk menyemak bagaimana suara anda sebenarnya kedengaran."
+      }
+    ],
+    "faqLabel": "Soalan Lazim Mikrofon",
+    "faqTitle": "Bagaimana cara menguji mikrofon saya?",
+    "faqIntro": "Dapatkan jawapan pantas untuk cara menguji mikrofon online, pada Windows 10 dan 11, PC, Mac, komputer riba, Microsoft Teams atau AirPods.",
+    "privacyLabel": "Janji privasi yang tepat",
+    "privacyTitle": "Strim mikrofon anda kekal pada halaman ini.",
+    "privacyDesc": "Akses mikrofon hanya bermula selepas anda mengklik butang ujian dan meluluskan gesaan pelayar. Analisis tahap dan rakaman berlaku secara tempatan dalam pelayar anda tanpa muat naik.",
+    "privacyButton": "Uji secara peribadi",
+    "footerTagline": "Alat semakan mikrofon yang pantas dan fokus untuk panggilan, rakaman dan penyelesaian masalah harian.",
+    "footerToolsTitle": "Alat mikrofon",
+    "footerHelpTitle": "Bantuan & panduan",
+    "footerAboutTitle": "Tentang",
+    "footerLanguagesTitle": "Bahasa",
+    "footerRights": "© 2026 TestYourMicrophone.com. Hak cipta terpelihara.",
+    "footerSlogan": "Dibina untuk panggilan yang lebih jelas.",
+    "footerNote": "Dibina dengan API pelayar, tiada muat naik diperlukan."
+  },
+  "faqs": [
+    {
+      "q": "Bagaimana cara menguji mikrofon secara online?",
+      "a": "Klik Mulakan ujian mikrofon, benarkan akses mikrofon apabila pelayar meminta, dan bercakap seperti biasa. Meter langsung akan bergerak apabila mikrofon mengesan bunyi. Anda juga boleh merakam klip pendek dan memainkannya semula secara tempatan."
+    },
+    {
+      "q": "Bagaimana cara mengetahui sama ada mikrofon berfungsi?",
+      "a": "Mulakan ujian mikrofon, benarkan akses pelayar dan bercakap ke dalam mikrofon. Jika meter bergerak dan rakaman kedengaran jelas, mikrofon berfungsi. Jika tiada isyarat, semak input yang dipilih, suis bisu dan sambungan kabel."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon pada Windows 10?",
+      "a": "Pada Windows 10, buka Settings > System > Sound dan pilih mikrofon anda di bawah Input untuk melihat tahap bunyi. Anda juga boleh menggunakan ujian online ini untuk menyemak meter dBFS secara serta-merta."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon pada Windows 11?",
+      "a": "Buka Settings > System > Sound dan pilih mikrofon anda di bawah Input untuk menguji isyarat. Atau klik Mulakan ujian mikrofon di halaman ini untuk melihat tahap dBFS dan merakam klip ujian."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon pada Mac?",
+      "a": "Buka System Settings > Sound > Input pada Mac untuk menyemak meter input. Anda juga boleh membenarkan akses pelayar di halaman ini untuk memantau bentuk gelombang dan mendengar rakaman tempatan."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon komputer riba?",
+      "a": "Pastikan mikrofon komputer riba tidak dibisukan melalui kekunci papan kekunci, klik Mulakan ujian mikrofon, benarkan akses pelayar dan bercakap pada kelantangan biasa untuk melihat pergerakan meter."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon untuk Teams dan Zoom?",
+      "a": "Buka tetapan Audio/Devices dalam Microsoft Teams atau Zoom untuk memilih mikrofon anda. Anda boleh menguji peranti yang sama di sini terlebih dahulu untuk menyemak kelantangan dan gema sebelum menyertai mesyuarat."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon AirPods atau set kepala Bluetooth?",
+      "a": "Sambungkan AirPods atau set kepala Bluetooth anda, pilihnya sebagai peranti input daripada senarai mikrofon, mulakan ujian dan rakam klip 5 saat untuk mendengar kejelasan suara."
+    },
+    {
+      "q": "Bagaimana cara mendengar suara mikrofon saya seperti yang didengar orang lain?",
+      "a": "Sambungkan fon kepala, mulakan ujian mikrofon dan aktifkan pemantau 'Dengar suara sendiri'. Anda akan mendengar suara anda dalam masa nyata tanpa sela masa untuk menyemak bunyi latar dan keseimbangan kelantangan."
+    },
+    {
+      "q": "Mengapa mikrofon saya tidak berfungsi?",
+      "a": "Semak kebenaran pelayar, peranti input yang dipilih, suis bisu fizikal pada kabel atau set kepala, dan tutup aplikasi lain seperti Discord atau Zoom yang mungkin mengunci mikrofon."
+    },
+    {
+      "q": "Bolehkah saya menguji mikrofon tanpa memuat naik audio?",
+      "a": "Ya. Ujian mikrofon ini memproses strim langsung secara tempatan dalam pelayar anda menggunakan Web Audio API. Audio tidak pernah dihantar ke mana-mana pelayan dan rakaman kekal peribadi pada peranti anda."
+    },
+    {
+      "q": "Bagaimana cara menguji mikrofon PC tanpa membuka tetapan bunyi Windows?",
+      "a": "Buka TestYourMicrophone.com dalam pelayar anda. Ia menggunakan Web Audio API untuk menguji mikrofon secara tempatan dengan meter desibel (dBFS), pengesan nada dan main balik segera tanpa sebarang pemasangan."
+    }
+  ],
+  "schemas": {
+    "webAppName": "TestYourMicrophone.com - Bahasa Melayu",
+    "webAppDescription": "Uji mikrofon anda secara online dalam beberapa saat untuk Windows, Mac, komputer riba, Teams, Zoom atau AirPods dengan meter dBFS langsung dan main balik tempatan.",
+    "featuresList": [
+      "Bentuk gelombang masa nyata",
+      "Pilih peranti anda",
+      "Dengar apa yang orang lain dengar",
+      "Maklumat mikrofon",
+      "Kejelasan kebenaran",
+      "Peribadi dalam pelayar anda"
+    ],
+    "howToName": "Cara Menguji Mikrofon Anda Secara Online dalam Lima Langkah",
+    "howToDescription": "Uji mikrofon anda secara online untuk Windows 10, Windows 11, PC, Mac, Teams atau komputer riba dengan meter langsung dan main balik tempatan.",
+    "howToSteps": [
+      {
+        "name": "Klik butang ujian",
+        "text": "Mulakan ujian apabila anda bersedia memberikan kebenaran mikrofon kepada halaman ini.",
+        "url": "https://testyourmicrophone.com/ms/#tester"
+      },
+      {
+        "name": "Benarkan akses mikrofon",
+        "text": "Pilih Benarkan pada gesaan pelayar anda. Pelayar mengawal bila laman web boleh menggunakan mikrofon anda.",
+        "url": "https://testyourmicrophone.com/ms/#tester"
+      },
+      {
+        "name": "Bercakap dan perhatikan meter",
+        "text": "Sebut beberapa perkataan pada kelantangan biasa. Bar tahap bunyi sepatutnya bergerak semasa anda bercakap.",
+        "url": "https://testyourmicrophone.com/ms/#tester"
+      },
+      {
+        "name": "Tukar peranti input jika perlu",
+        "text": "Gunakan senarai peranti untuk memilih set kepala, mikrofon USB atau input lain yang tersedia.",
+        "url": "https://testyourmicrophone.com/ms/#tester"
+      },
+      {
+        "name": "Rakam klip pendek",
+        "text": "Mainkan semula rakaman tempatan untuk menyemak bagaimana suara anda sebenarnya kedengaran.",
+        "url": "https://testyourmicrophone.com/ms/#tester"
+      }
+    ]
+  }
+}

@@ -16,6 +16,7 @@ const siteFiles = [
   'privacy.html',
   'terms.html',
   'app.js',
+  'firebase.js',
   'styles.css',
   'robots.txt',
   'sitemap.xml',
@@ -41,7 +42,7 @@ if (existsSync(assetsDir)) {
   await cp(assetsDir, path.join(outputDirectory, 'assets'), { recursive: true });
 }
 
-// Generate static multilingual versions for 32 languages + sitemap.xml
+// Generate static multilingual versions for all configured languages + sitemap.xml
 await buildAllLanguages();
 
 console.log(`✔ Built static distribution in ${path.relative(projectRoot, outputDirectory)}/`);

@@ -9,13 +9,17 @@ import { extractSitemapUrls, extractCanonicalUrl } from '../scripts/monitor-prod
 const projectRoot = resolve(fileURLToPath(import.meta.url), '../../');
 const distDir = resolve(projectRoot, 'dist');
 
-describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
-  test('all 32 languages are registered in definitions', () => {
-    assert.equal(languageList.length, 32);
-    assert.equal(Object.keys(allLocales).length, 32);
+const EXPECTED_LANGUAGES = 40;
+const EXPECTED_HREFLANGS = EXPECTED_LANGUAGES + 1;
+const EXPECTED_SITEMAP_URLS = EXPECTED_LANGUAGES * 5 + 2;
+
+describe(`Multilingual SEO Architecture Suite (${EXPECTED_LANGUAGES} Languages)`, () => {
+  test(`all ${EXPECTED_LANGUAGES} languages are registered in definitions`, () => {
+    assert.equal(languageList.length, EXPECTED_LANGUAGES);
+    assert.equal(Object.keys(allLocales).length, EXPECTED_LANGUAGES);
   });
 
-  test('all 32 languages have rich metadata and valid direction', () => {
+  test(`all ${EXPECTED_LANGUAGES} languages have rich metadata and valid direction`, () => {
     for (const lang of languageList) {
       const locale = allLocales[lang.code];
       assert.ok(locale, `Missing locale object for ${lang.code}`);
@@ -27,29 +31,33 @@ describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
     }
   });
 
-  test('Arabic and Hebrew are correctly marked as RTL', () => {
+  test('Arabic, Hebrew, and Persian are correctly marked as RTL', () => {
     assert.equal(allLocales['ar'].dir, 'rtl');
     assert.equal(allLocales['he'].dir, 'rtl');
+    assert.equal(allLocales['fa'].dir, 'rtl');
   });
 
-  test('sitemap.xml registers all 162 URLs (32 homepages + 128 specialized + 2 legal)', () => {
+  test(`sitemap.xml registers all ${EXPECTED_SITEMAP_URLS} URLs (${EXPECTED_LANGUAGES} homepages + ${EXPECTED_LANGUAGES * 4} specialized + 2 legal)`, () => {
     const sitemapPath = resolve(distDir, 'sitemap.xml');
     assert.ok(existsSync(sitemapPath), 'dist/sitemap.xml should exist');
     const xml = readFileSync(sitemapPath, 'utf8');
     const urls = extractSitemapUrls(xml);
-    assert.equal(urls.length, 162, `Expected 162 URLs in sitemap, got ${urls.length}`);
+    assert.equal(urls.length, EXPECTED_SITEMAP_URLS, `Expected ${EXPECTED_SITEMAP_URLS} URLs in sitemap, got ${urls.length}`);
     assert.ok(urls.includes('https://testyourmicrophone.com/'));
     assert.ok(urls.includes('https://testyourmicrophone.com/de/'));
     assert.ok(urls.includes('https://testyourmicrophone.com/de/windows-mic-test'));
     assert.ok(urls.includes('https://testyourmicrophone.com/ja/mac-mic-test'));
     assert.ok(urls.includes('https://testyourmicrophone.com/ar/'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/ms/'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/fil/teams-mic-test'));
+    assert.ok(urls.includes('https://testyourmicrophone.com/fa/'));
     assert.ok(urls.includes('https://testyourmicrophone.com/privacy'));
     assert.ok(urls.includes('https://testyourmicrophone.com/terms'));
     const lastmodMatches = [...xml.matchAll(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/g)];
-    assert.equal(lastmodMatches.length, 162, `Expected 162 <lastmod> tags in sitemap, got ${lastmodMatches.length}`);
+    assert.equal(lastmodMatches.length, EXPECTED_SITEMAP_URLS, `Expected ${EXPECTED_SITEMAP_URLS} <lastmod> tags in sitemap, got ${lastmodMatches.length}`);
   });
 
-  test('every specialized subpage across all 32 locales has native non-fallback metadata, features, steps, FAQs, and HowTo schema', () => {
+  test(`every specialized subpage across all ${EXPECTED_LANGUAGES} locales has native non-fallback metadata, features, steps, FAQs, and HowTo schema`, () => {
     const subpages = ['windows-mic-test.html', 'mac-mic-test.html', 'teams-mic-test.html', 'airpods-mic-test.html'];
     const fallbackPhrases = [
       ' for Windows 10 & 11.',
@@ -112,12 +120,19 @@ describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
     }
   });
 
-  test('legal pages load root-relative assets and app.js for working theme/language controls', () => {
+  test('legal pages load root-relative assets, Last updated date, all languages, and app.js', () => {
     for (const legalFile of ['privacy.html', 'terms.html']) {
       const html = readFileSync(resolve(distDir, legalFile), 'utf8');
       assert.ok(html.includes('href="/styles.css"'), `${legalFile} should use root-relative /styles.css`);
       assert.ok(html.includes('href="/assets/favicon.svg"'), `${legalFile} should use root-relative /assets/favicon.svg`);
       assert.ok(html.includes('<script src="/app.js" defer></script>'), `${legalFile} should load /app.js`);
+      assert.match(
+        html,
+        /<p class="legal-updated">Last updated: <time datetime="\d{4}-\d{2}-\d{2}">[^<]+<\/time><\/p>/,
+        `${legalFile} should include a valid Last updated date`
+      );
+      const langOptions = [...html.matchAll(/class="lang-option(?:\s+is-active)?"/g)];
+      assert.equal(langOptions.length, EXPECTED_LANGUAGES, `${legalFile} should list all ${EXPECTED_LANGUAGES} languages`);
     }
   });
 
@@ -130,7 +145,7 @@ describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
     assert.equal(extractCanonicalUrl(privacyHtml), 'https://testyourmicrophone.com/privacy');
   });
 
-  test('every language page on disk has self-canonical, 33 hreflang tags, and 4 valid JSON-LD schemas', () => {
+  test(`every language page on disk has self-canonical, ${EXPECTED_HREFLANGS} hreflang tags, and 4 valid JSON-LD schemas`, () => {
     for (const lang of languageList) {
       const pageRelPath = lang.path ? `${lang.path}/index.html` : 'index.html';
       const pageDiskPath = resolve(distDir, pageRelPath);
@@ -143,16 +158,19 @@ describe('Multilingual SEO Architecture Suite (32 Languages)', () => {
       const canonical = extractCanonicalUrl(html);
       assert.equal(canonical, expectedUrl, `Canonical mismatch for ${lang.code}`);
 
-      // 2. Reciprocal hreflangs (x-default + 32 languages = 33 tags)
+      // 2. Reciprocal hreflangs (x-default + all configured languages)
       const hreflangMatches = [...html.matchAll(/<link\b[^>]*hreflang=["']([^"']+)["'][^>]*>/gi)];
-      assert.equal(hreflangMatches.length, 33, `Expected 33 hreflang tags in ${pageRelPath}, found ${hreflangMatches.length}`);
+      assert.equal(hreflangMatches.length, EXPECTED_HREFLANGS, `Expected ${EXPECTED_HREFLANGS} hreflang tags in ${pageRelPath}, found ${hreflangMatches.length}`);
 
       // 3. JSON-LD Schemas (WebApplication, FAQPage, BreadcrumbList, HowTo)
       const jsonLdMatches = [...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
       assert.equal(jsonLdMatches.length, 4, `Expected 4 JSON-LD schemas in ${pageRelPath}, found ${jsonLdMatches.length}`);
+      let webApp = null;
       for (const match of jsonLdMatches) {
-        assert.doesNotThrow(() => JSON.parse(match[1]), `Invalid JSON-LD syntax in ${pageRelPath}`);
+        const parsed = JSON.parse(match[1]);
+        if (parsed['@type'] === 'WebApplication') webApp = parsed;
       }
+      assert.ok(webApp && /^\d{4}-\d{2}-\d{2}$/.test(webApp.dateModified), `WebApplication JSON-LD in ${pageRelPath} should include ISO dateModified`);
     }
   });
 

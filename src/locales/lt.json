@@ -1,0 +1,232 @@
+{
+  "code": "lt",
+  "path": "lt",
+  "name": "Lietuvių",
+  "englishName": "Lithuanian",
+  "dir": "ltr",
+  "meta": {
+    "title": "Mikrofono testas internetu – Nemokamas patikrinimas (PC ir Mac)",
+    "description": "Patikrinkite mikrofoną internetu per kelias sekundes Windows, Mac, nešiojamajame kompiuteryje, Teams, Zoom ar su AirPods. Tiesioginis dBFS matuoklis ir 100 % privatus atkūrimas.",
+    "ogTitle": "Mikrofono testas internetu – Greitas mikrofono patikrinimas",
+    "ogDescription": "Patikrinkite, ar veikia jūsų mikrofonas Windows, Mac, Teams, Zoom ar AirPods įrenginiuose su dBFS matuokliu ir vietiniu įrašo atkūrimu."
+  },
+  "ui": {
+    "startTest": "Pradėti mikrofono testą",
+    "stopTest": "Sustabdyti mikrofono testą",
+    "requestingAccess": "Prašoma leidimo…",
+    "showMicrophones": "Rodyti mikrofonus",
+    "refreshMicrophones": "Atnaujinti mikrofonus",
+    "chooseMicrophone": "Pasirinkite mikrofoną",
+    "allowAccessToList": "Suteikite prieigą, kad matytumėte mikrofonus",
+    "namesRevealedHint": "Pavadinimai parodyti. Pasirinkite mikrofoną ir pradėkite testą.",
+    "noMicDetected": "Mikrofonas neaptiktas",
+    "notStarted": "Nepradėta",
+    "lastTested": "Paskutinį kartą tikrinta",
+    "notYet": "Dar ne",
+    "yourMicrophone": "Jūsų mikrofonas",
+    "status": "Būsena",
+    "ready": "Paruošta",
+    "testing": "Tikrinama",
+    "needsAttention": "Reikia dėmesio",
+    "waitingForPermission": "Laukiama leidimo",
+    "listeningForSignal": "Laukiama garso signalo",
+    "signalDetected": "Signalas aptiktas",
+    "testStopped": "Testas sustabdytas",
+    "currentLevel": "Dabartinis lygis",
+    "peakLevel": "Didžiausias lygis",
+    "decibels": "Decibelai (dBFS)",
+    "pitchNote": "Aukštis / Nata",
+    "sampleRate": "Atrankos dažnis",
+    "channels": "Kanalai",
+    "hearMyselfOff": "Girdėti save (išjungta)",
+    "hearMyselfOn": "Girdėti save: ĮJUNGTA (Tiesiogiai)",
+    "headphoneHint": "💡 Prieš įjungdami prijunkite ausines, kad išvengtumėte aido ir švilpimo",
+    "recordClip": "Įrašyti garso ištrauką",
+    "stopRecording": "Sustabdyti įrašymą",
+    "startTestBeforeRecording": "Prieš įrašydami pirmiausia pradėkite testą.",
+    "recordingStatus": "Įrašoma lokaliai… maks. 30 sekundžių.",
+    "recordingReady": "Įrašas paruoštas — perklausykite savo mikrofono garsą.",
+    "latestRecording": "Naujausias vietinis įrašas",
+    "downloadClip": "Atsisiųsti įrašą",
+    "localPrivacyLock": "Šis testas vykdomas lokaliai. Prieiga prie mikrofono aktyvi tik testo metu.",
+    "silentDbfs": "Tyla (<-60 dBFS)",
+    "errPermissionDenied": "Mikrofono leidimas atmestas. Suteikite prieigą naršyklės nustatymuose ir bandykite dar kartą.",
+    "errNotFound": "Mikrofonas nerastas. Prijunkite garso įvesties įrenginį ir bandykite dar kartą.",
+    "errNotReadable": "Mikrofonas nepasiekiamas, nes jį gali naudoti kita programa. Uždarykite kitas garso programas ir bandykite dar kartą.",
+    "errDefault": "Nepavyko paleisti mikrofono. Patikrinkite įrenginio jungtį ir naršyklės leidimus.",
+    "errNotSupported": "Mikrofonų sąrašas šioje naršyklėje nepalaikomas. Naudokite naują Chrome, Edge, Firefox arba Safari per HTTPS."
+  },
+  "content": {
+    "privacyBadge": "100 % Naršyklėje ir lokaliai • Jokio įkėlimo į serverį",
+    "heroHeading": "Patikrinkite savo mikrofoną",
+    "heroHeadingAccent": "internetu",
+    "heroDescription": "Patikrinkite, ar mikrofonas veikia Windows, PC, Mac ar nešiojamajame kompiuteryje—ir išgirskite savo balsą prieš WhatsApp, Teams ar Zoom skambučius. 100 % privatu naršyklėje.",
+    "deviceHint": "Įrenginių pavadinimai lieka paslėpti, kol nesuteikiate leidimo. Prieiga naudojama tik sąrašui gauti ir iškart nutraukiama.",
+    "featuresLabel": "Funkcijos",
+    "featuresTitle": "Viskas, ko reikia mikrofonui patikrinti.",
+    "featuresDescription": "Paprasti įrankiai svarbiausiems dalykams: ar parinktas tinkamas mikrofonas, ar jis pagauna jūsų balsą ir ar įrašas skamba aiškiai?",
+    "features": [
+      {
+        "title": "Garso banga realiuoju laiku",
+        "desc": "Stebėkite garso įvesties reakciją kalbėdami. Judanti banga patvirtina, kad naršyklė gauna mikrofono signalą."
+      },
+      {
+        "title": "Pasirinkite įrenginį",
+        "desc": "Lengvai perjunkite integruotą mikrofoną, USB mikrofoną, internetinę kamerą arba ausines naršyklėje."
+      },
+      {
+        "title": "Išgirskite, ką girdi kiti",
+        "desc": "Įrašykite trumpą ištrauką arba naudokite tiesioginį stebėjimą be vėlavimo, kad įvertintumėte garsumą ir aiškumą."
+      },
+      {
+        "title": "Mikrofono techninė informacija",
+        "desc": "Peržiūrėkite aktyvų atrankos dažnį, kanalų skaičių ir aptikto įrenginio pavadinimą."
+      },
+      {
+        "title": "Aiškios leidimų būsenos",
+        "desc": "Aiškūs pranešimai parodo, kada reikia leidimo, kada testas veikia ir kada mikrofonas išjungtas."
+      },
+      {
+        "title": "Privatu jūsų naršyklėje",
+        "desc": "Garso srautas analizuojamas tik jūsų įrenginyje. Joks garso įrašas nesiunčiamas į mūsų serverius."
+      }
+    ],
+    "promo1Title": "Norite pagerinti mikrofono garsą?",
+    "promo1Desc": "Prieš kitą skambutį patikrinkite mikrofono padėtį, kambario aidą, įvesties nustatymus ir naršyklės leidimus.",
+    "promo1Link": "Skaityti trikčių šalinimo vadovą",
+    "promo2Title": "Mikrofonas neveikia?",
+    "promo2Desc": "Žingsnis po žingsnio patikrinkite dažniausias leidimų, jungčių ir įrenginio pasirinkimo problemas.",
+    "promo2Link": "Sužinokite, kaip pataisyti",
+    "howLabel": "Kaip patikrinti mikrofoną",
+    "howTitle": "Penkios sekundės iki aiškaus atsakymo.",
+    "howDesc": "Nereikia paskyros nei programų diegimo. Prijunkite mikrofoną, suteikite prieigą ir patikrinkite garsą prieš Zoom, Teams, Meet ar Discord skambutį.",
+    "steps": [
+      {
+        "title": "Spustelėkite testo mygtuką",
+        "desc": "Pradėkite testą, kai būsite pasiruošę suteikti šiam puslapiui prieigą prie mikrofono."
+      },
+      {
+        "title": "Suteikite prieigą mikrofonui",
+        "desc": "Naršyklės lange pasirinkite Leisti. Naršyklė visada kontroliuoja, kada svetainė gali naudoti mikrofoną."
+      },
+      {
+        "title": "Kalbėkite ir stebėkite matuoklį",
+        "desc": "Pasakykite kelis žodžius įprastu balsu. Garso lygio juostos turi judėti kalbant."
+      },
+      {
+        "title": "Jei reikia, pakeiskite įrenginį",
+        "desc": "Iš įrenginių sąrašo pasirinkite ausines, USB mikrofoną ar kitą galimą įvestį."
+      },
+      {
+        "title": "Įrašykite trumpą ištrauką",
+        "desc": "Perklausykite vietinį įrašą ir įvertinkite, kaip tiksliai skamba jūsų balsas."
+      }
+    ],
+    "faqLabel": "Dažniausi klausimai",
+    "faqTitle": "Kaip patikrinti savo mikrofoną?",
+    "faqIntro": "Greiti atsakymai, kaip atlikti mikrofono testą internetu, Windows 10 ir 11, PC, Mac, nešiojamajame kompiuteryje, Teams ar su AirPods.",
+    "privacyLabel": "Tikslus privatumo pažadas",
+    "privacyTitle": "Jūsų garso srautas lieka tik šiame puslapyje.",
+    "privacyDesc": "Prieiga prie mikrofono įjungiama tik jums spustelėjus mygtuką ir patvirtinus naršyklės užklausą. Analizė ir įrašymas vyksta lokaliai be jokio įkėlimo.",
+    "privacyButton": "Tikrinti privačiai",
+    "footerTagline": "Greitas ir patikimas mikrofono tikrintuvas skambučiams, įrašams ir kasdieniam trikčių šalinimui.",
+    "footerToolsTitle": "Mikrofono įrankiai",
+    "footerHelpTitle": "Pagalba ir vadovai",
+    "footerAboutTitle": "Apie",
+    "footerLanguagesTitle": "Kalbos",
+    "footerRights": "© 2026 TestYourMicrophone.com. Visos teisės saugomos.",
+    "footerSlogan": "Sukurta aiškesniems pokalbiams.",
+    "footerNote": "Veikia per naršyklės API, be jokio failų įkėlimo."
+  },
+  "faqs": [
+    {
+      "q": "Kaip patikrinti mikrofoną internetu?",
+      "a": "Spustelėkite Pradėti mikrofono testą, suteikite naršyklei leidimą ir kalbėkite įprastai. Tiesioginis matuoklis judės reaguodamas į garsą, taip pat galėsite įrašyti ir perklausyti trumpą ištrauką."
+    },
+    {
+      "q": "Kaip sužinoti, ar mikrofonas veikia?",
+      "a": "Pradėkite testą ir kalbėkite į mikrofoną. Jei lygio matuoklis juda, o įrašas skamba aiškiai, mikrofonas veikia. Jei signalo nėra, patikrinkite parinktą įvestį, nutildymo mygtuką ir laidą."
+    },
+    {
+      "q": "Kaip patikrinti mikrofoną Windows 10?",
+      "a": "Windows 10 atidarykite Nustatymai > Sistema > Garsas ir pasirinkite mikrofoną skiltyje Įvestis. Dar greičiau patikrinsite čia su tiesioginiu dBFS matuokliu."
+    },
+    {
+      "q": "Kaip patikrinti mikrofoną Windows 11?",
+      "a": "Atidarykite Nustatymai > Sistema > Garsas > Įvestis arba spustelėkite Pradėti mikrofono testą šiame puslapyje, kad iškart matytumėte garso bangą ir lygį."
+    },
+    {
+      "q": "Kaip patikrinti mikrofoną Mac kompiuteryje?",
+      "a": "Mac kompiuteryje atidarykite Sistemos nustatymai > Garsas > Įvestis arba atlikite momentinį testą čia Safari ar Chrome naršyklėje."
+    },
+    {
+      "q": "Kaip patikrinti nešiojamojo kompiuterio mikrofoną?",
+      "a": "Įsitikinkite, kad mikrofonas nėra nutildytas klaviatūros klavišu, pradėkite testą šiame puslapyje, suteikite leidimą ir kalbėkite įprastu garsumu."
+    },
+    {
+      "q": "Kaip patikrinti mikrofoną Microsoft Teams ir Zoom?",
+      "a": "Teams ar Zoom garso nustatymuose galite atlikti bandomąjį skambutį, o prieš jungiantis į susitikimą tą patį mikrofoną galite greitai patikrinti čia."
+    },
+    {
+      "q": "Kaip patikrinti AirPods arba Bluetooth ausinių mikrofoną?",
+      "a": "Prijunkite AirPods ar Bluetooth ausines, pasirinkite jas iš įvesties įrenginių sąrašo, pradėkite testą ir įrašykite 5 sekundžių ištrauką balso aiškumui įvertinti."
+    },
+    {
+      "q": "Kaip išgirsti savo balsą taip, kaip jį girdi kiti?",
+      "a": "Užsidėkite ausines, pradėkite testą ir įjunkite 'Girdėti save' tiesioginį stebėjimą. Be jokio vėlavimo išgirsite tikslų garsumą, aidą ir foninį triukšmą."
+    },
+    {
+      "q": "Kodėl mano mikrofonas neveikia?",
+      "a": "Patikrinkite naršyklės leidimus, parinktą įvesties įrenginį, fizinį nutildymo jungiklį ir uždarykite kitas programas (pvz., Discord ar Zoom), kurios gali užimti mikrofoną."
+    },
+    {
+      "q": "Ar mano garso įrašai įkeliami į serverį?",
+      "a": "Ne. Šis testas apdoroja visus garso duomenis 100 % lokaliai jūsų naršyklėje per Web Audio API. Įrašai niekada nepalieka jūsų įrenginio."
+    },
+    {
+      "q": "Kaip patikrinti kompiuterio mikrofoną neatidarant Windows garso nustatymų?",
+      "a": "Atidarykite TestYourMicrophone.com savo naršyklėje. Iškart gausite dBFS matuoklį, garso aukščio detektorių ir vietinį atkūrimą be jokio diegimo."
+    }
+  ],
+  "schemas": {
+    "webAppName": "TestYourMicrophone.com - Lietuvių",
+    "webAppDescription": "Nemokamas mikrofono testas internetu Windows 10, Windows 11, PC, Mac, Teams ar nešiojamajam kompiuteriui su dBFS matuokliu ir vietiniu atkūrimu.",
+    "featuresList": [
+      "Garso banga realiuoju laiku",
+      "Pasirinkite įrenginį",
+      "Išgirskite, ką girdi kiti",
+      "Mikrofono techninė informacija",
+      "Aiškios leidimų būsenos",
+      "Privatu jūsų naršyklėje"
+    ],
+    "howToName": "Kaip patikrinti mikrofoną internetu per penkis žingsnius",
+    "howToDescription": "Greitas ir 100 % privatus mikrofono patikrinimas naršyklėje Windows, Mac, Teams, Zoom ir AirPods įrenginiams.",
+    "howToSteps": [
+      {
+        "name": "Spustelėkite testo mygtuką",
+        "text": "Pradėkite testą, kai būsite pasiruošę suteikti šiam puslapiui prieigą prie mikrofono.",
+        "url": "https://testyourmicrophone.com/lt/#tester"
+      },
+      {
+        "name": "Suteikite prieigą mikrofonui",
+        "text": "Naršyklės lange pasirinkite Leisti. Naršyklė visada kontroliuoja, kada svetainė gali naudoti mikrofoną.",
+        "url": "https://testyourmicrophone.com/lt/#tester"
+      },
+      {
+        "name": "Kalbėkite ir stebėkite matuoklį",
+        "text": "Pasakykite kelis žodžius įprastu balsu. Garso lygio juostos turi judėti kalbant.",
+        "url": "https://testyourmicrophone.com/lt/#tester"
+      },
+      {
+        "name": "Jei reikia, pakeiskite įrenginį",
+        "text": "Iš įrenginių sąrašo pasirinkite ausines, USB mikrofoną ar kitą galimą įvestį.",
+        "url": "https://testyourmicrophone.com/lt/#tester"
+      },
+      {
+        "name": "Įrašykite trumpą ištrauką",
+        "text": "Perklausykite vietinį įrašą ir įvertinkite, kaip tiksliai skamba jūsų balsas.",
+        "url": "https://testyourmicrophone.com/lt/#tester"
+      }
+    ]
+  }
+}

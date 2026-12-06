@@ -18,6 +18,7 @@ service-account*.json
 # Local development output
 *.log
 .cache/
+.firebase/
 tmp/
 __pycache__/
 *.pyc
