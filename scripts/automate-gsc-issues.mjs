@@ -262,16 +262,16 @@ export async function run() {
     console.warn(`Property list warning: ${err.message}`);
   }
 
-  // 2. Submit sitemap
+  // 2. Submit sitemap (when enabled) and always list registered sitemaps
   const sitemapUrl = `${options.siteUrl.replace(/\/$/, '')}/sitemap.xml`;
   let sitemaps = [];
   if (options.submitSitemap) {
     await submitSitemapToSearchConsole(auth, matchedProperty, sitemapUrl);
-    try {
-      const sitemapsRes = await searchconsole.sitemaps.list({ siteUrl: matchedProperty });
-      sitemaps = sitemapsRes.data.sitemap || [];
-    } catch {}
   }
+  try {
+    const sitemapsRes = await searchconsole.sitemaps.list({ siteUrl: matchedProperty });
+    sitemaps = sitemapsRes.data.sitemap || [];
+  } catch {}
 
   // 3. URLs to inspect (stratified across homepages, English subpages, legal, and non-English subpages)
   const sitemapUrls = extractUrlsFromLocalSitemap();

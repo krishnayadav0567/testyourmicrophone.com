@@ -4,11 +4,11 @@
   "sitemaps": [
     {
       "path": "https://testyourmicrophone.com/sitemap.xml",
-      "lastSubmitted": "2026-11-16T05:15:25.569Z",
+      "lastSubmitted": "2026-12-03T15:35:49.080Z",
       "isPending": false,
       "isSitemapsIndex": false,
       "type": "sitemap",
-      "lastDownloaded": "2026-11-16T05:15:26.522Z",
+      "lastDownloaded": "2026-12-03T15:35:49.983Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
@@ -28,9 +28,87 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-18T04:09:07Z",
+      "lastCrawlTime": "2026-11-23T02:23:47Z",
       "googleCanonical": "https://testyourmicrophone.com/",
       "userCanonical": "https://testyourmicrophone.com/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/windows-mic-test",
+      "coverageState": "Alternate page with proper canonical tag",
+      "verdict": "NEUTRAL",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-17T05:00:40Z",
+      "googleCanonical": "https://testyourmicrophone.com/windows-mic-test.html",
+      "userCanonical": "https://testyourmicrophone.com/windows-mic-test.html",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/mac-mic-test",
+      "coverageState": "Alternate page with proper canonical tag",
+      "verdict": "NEUTRAL",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-17T01:15:17Z",
+      "googleCanonical": "https://testyourmicrophone.com/mac-mic-test.html",
+      "userCanonical": "https://testyourmicrophone.com/mac-mic-test.html",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/teams-mic-test",
+      "coverageState": "Alternate page with proper canonical tag",
+      "verdict": "NEUTRAL",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-16T18:06:16Z",
+      "googleCanonical": "https://testyourmicrophone.com/teams-mic-test.html",
+      "userCanonical": "https://testyourmicrophone.com/teams-mic-test.html",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/airpods-mic-test",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-30T21:11:37Z",
+      "googleCanonical": "https://testyourmicrophone.com/airpods-mic-test",
+      "userCanonical": "https://testyourmicrophone.com/airpods-mic-test",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/privacy",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-12-02T07:17:17Z",
+      "googleCanonical": "https://testyourmicrophone.com/privacy",
+      "userCanonical": "https://testyourmicrophone.com/privacy",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/terms",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-28T23:02:26Z",
+      "googleCanonical": "https://testyourmicrophone.com/terms",
+      "userCanonical": "https://testyourmicrophone.com/terms",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     },
@@ -41,9 +119,22 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T14:20:46Z",
+      "lastCrawlTime": "2026-12-02T06:02:42Z",
       "googleCanonical": "https://testyourmicrophone.com/de/",
       "userCanonical": "https://testyourmicrophone.com/de/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/de/windows-mic-test",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-25T22:45:03Z",
+      "googleCanonical": "https://testyourmicrophone.com/de/windows-mic-test",
+      "userCanonical": "https://testyourmicrophone.com/de/windows-mic-test",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     },
@@ -54,9 +145,22 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:12:47Z",
+      "lastCrawlTime": "2026-12-01T15:49:16Z",
       "googleCanonical": "https://testyourmicrophone.com/fr/",
       "userCanonical": "https://testyourmicrophone.com/fr/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/fr/teams-mic-test",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-12-04T11:40:23Z",
+      "googleCanonical": "https://testyourmicrophone.com/fr/teams-mic-test",
+      "userCanonical": "https://testyourmicrophone.com/fr/teams-mic-test",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     },
@@ -67,9 +171,126 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:11:44Z",
+      "lastCrawlTime": "2026-12-04T00:54:32Z",
       "googleCanonical": "https://testyourmicrophone.com/es/",
       "userCanonical": "https://testyourmicrophone.com/es/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/es/mac-mic-test",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-12-02T12:57:48Z",
+      "googleCanonical": "https://testyourmicrophone.com/es/mac-mic-test",
+      "userCanonical": "https://testyourmicrophone.com/es/mac-mic-test",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ja/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-12-03T21:21:05Z",
+      "googleCanonical": "https://testyourmicrophone.com/ja/",
+      "userCanonical": "https://testyourmicrophone.com/ja/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/ja/airpods-mic-test",
+      "coverageState": "Alternate page with proper canonical tag",
+      "verdict": "NEUTRAL",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-16T19:05:13Z",
+      "googleCanonical": "https://testyourmicrophone.com/ja/airpods-mic-test.html",
+      "userCanonical": "https://testyourmicrophone.com/ja/airpods-mic-test.html",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hi/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-17T13:06:25Z",
+      "googleCanonical": "https://testyourmicrophone.com/hi/",
+      "userCanonical": "https://testyourmicrophone.com/hi/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/hi/windows-mic-test",
+      "coverageState": "Crawled - currently not indexed",
+      "verdict": "NEUTRAL",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-12-04T13:21:42Z",
+      "googleCanonical": "https://testyourmicrophone.com/hi/windows-mic-test",
+      "userCanonical": "https://testyourmicrophone.com/hi/windows-mic-test",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/vi/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-16T16:22:57Z",
+      "googleCanonical": "https://testyourmicrophone.com/vi/",
+      "userCanonical": "https://testyourmicrophone.com/vi/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/vi/teams-mic-test",
+      "coverageState": "Alternate page with proper canonical tag",
+      "verdict": "NEUTRAL",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-16T19:07:40Z",
+      "googleCanonical": "https://testyourmicrophone.com/vi/teams-mic-test.html",
+      "userCanonical": "https://testyourmicrophone.com/vi/teams-mic-test.html",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pt/",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-11-17T05:13:46Z",
+      "googleCanonical": "https://testyourmicrophone.com/pt/",
+      "userCanonical": "https://testyourmicrophone.com/pt/",
+      "mobileVerdict": "VERDICT_UNSPECIFIED",
+      "richResultsVerdict": "PASS"
+    },
+    {
+      "url": "https://testyourmicrophone.com/pt/windows-mic-test",
+      "coverageState": "Submitted and indexed",
+      "verdict": "PASS",
+      "pageFetchState": "SUCCESSFUL",
+      "indexingState": "INDEXING_ALLOWED",
+      "crawledAs": "MOBILE",
+      "lastCrawlTime": "2026-12-03T16:42:57Z",
+      "googleCanonical": "https://testyourmicrophone.com/pt/windows-mic-test",
+      "userCanonical": "https://testyourmicrophone.com/pt/windows-mic-test",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     },
@@ -80,7 +301,7 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:19:51Z",
+      "lastCrawlTime": "2026-12-04T01:01:06Z",
       "googleCanonical": "https://testyourmicrophone.com/it/",
       "userCanonical": "https://testyourmicrophone.com/it/",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
@@ -93,22 +314,9 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:16:50Z",
+      "lastCrawlTime": "2026-11-30T16:52:30Z",
       "googleCanonical": "https://testyourmicrophone.com/nl/",
       "userCanonical": "https://testyourmicrophone.com/nl/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/ja/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:14:59Z",
-      "googleCanonical": "https://testyourmicrophone.com/ja/",
-      "userCanonical": "https://testyourmicrophone.com/ja/",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     },
@@ -119,112 +327,43 @@
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T19:12:52Z",
+      "lastCrawlTime": "2026-12-04T04:01:59Z",
       "googleCanonical": "https://testyourmicrophone.com/ko/",
       "userCanonical": "https://testyourmicrophone.com/ko/",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     },
     {
-      "url": "https://testyourmicrophone.com/sv/",
+      "url": "https://testyourmicrophone.com/zh-cn/",
       "coverageState": "Submitted and indexed",
       "verdict": "PASS",
       "pageFetchState": "SUCCESSFUL",
       "indexingState": "INDEXING_ALLOWED",
       "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:18:52Z",
-      "googleCanonical": "https://testyourmicrophone.com/sv/",
-      "userCanonical": "https://testyourmicrophone.com/sv/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/no/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T18:04:14Z",
-      "googleCanonical": "https://testyourmicrophone.com/no/",
-      "userCanonical": "https://testyourmicrophone.com/no/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/da/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T16:15:49Z",
-      "googleCanonical": "https://testyourmicrophone.com/da/",
-      "userCanonical": "https://testyourmicrophone.com/da/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/fi/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T19:17:42Z",
-      "googleCanonical": "https://testyourmicrophone.com/fi/",
-      "userCanonical": "https://testyourmicrophone.com/fi/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/pl/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T19:15:01Z",
-      "googleCanonical": "https://testyourmicrophone.com/pl/",
-      "userCanonical": "https://testyourmicrophone.com/pl/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/pt/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T19:12:04Z",
-      "googleCanonical": "https://testyourmicrophone.com/pt/",
-      "userCanonical": "https://testyourmicrophone.com/pt/",
-      "mobileVerdict": "VERDICT_UNSPECIFIED",
-      "richResultsVerdict": "PASS"
-    },
-    {
-      "url": "https://testyourmicrophone.com/ru/",
-      "coverageState": "Submitted and indexed",
-      "verdict": "PASS",
-      "pageFetchState": "SUCCESSFUL",
-      "indexingState": "INDEXING_ALLOWED",
-      "crawledAs": "MOBILE",
-      "lastCrawlTime": "2026-11-16T18:02:13Z",
-      "googleCanonical": "https://testyourmicrophone.com/ru/",
-      "userCanonical": "https://testyourmicrophone.com/ru/",
+      "lastCrawlTime": "2026-12-03T02:24:47Z",
+      "googleCanonical": "https://testyourmicrophone.com/zh-cn/",
+      "userCanonical": "https://testyourmicrophone.com/zh-cn/",
       "mobileVerdict": "VERDICT_UNSPECIFIED",
       "richResultsVerdict": "PASS"
     }
   ],
   "searchAnalytics": {
     "summary": {
-      "clicks": 2,
-      "impressions": 456,
-      "ctr": 0.0043859649122807015,
-      "position": 73.20175438596492
+      "clicks": 10,
+      "impressions": 743,
+      "ctr": 0.013458950201884253,
+      "position": 56.423956931359356
     },
     "topQueries": [
+      {
+        "keys": [
+          "airpods マイクテスト"
+        ],
+        "clicks": 1,
+        "impressions": 12,
+        "ctr": 0.08333333333333333,
+        "position": 9
+      },
       {
         "keys": [
           "kiểm tra mic laptop"
@@ -245,75 +384,21 @@
       },
       {
         "keys": [
-          "can i test my microphone"
+          "check mic"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 88
+        "position": 87
       },
       {
         "keys": [
-          "check if mic is working"
+          "check mic online"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 80
-      },
-      {
-        "keys": [
-          "check if mic works"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 83
-      },
-      {
-        "keys": [
-          "check if my mic is working"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 82
-      },
-      {
-        "keys": [
-          "check laptop mic"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 66
-      },
-      {
-        "keys": [
-          "check laptop microphone"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 60
-      },
-      {
-        "keys": [
-          "check mic pc"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 68
-      },
-      {
-        "keys": [
-          "check mic working"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 76
+        "position": 4
       },
       {
         "keys": [
@@ -329,9 +414,36 @@
           "check microphone"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 8,
         "ctr": 0,
-        "position": 84.75
+        "position": 65.875
+      },
+      {
+        "keys": [
+          "check microphone online"
+        ],
+        "clicks": 0,
+        "impressions": 3,
+        "ctr": 0,
+        "position": 38
+      },
+      {
+        "keys": [
+          "check microphone windows 10"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 64
+      },
+      {
+        "keys": [
+          "check my mic"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 71
       },
       {
         "keys": [
@@ -340,7 +452,7 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 100
+        "position": 69
       },
       {
         "keys": [
@@ -353,12 +465,30 @@
       },
       {
         "keys": [
+          "check your mic"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 48
+      },
+      {
+        "keys": [
           "check your microphone"
         ],
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0,
-        "position": 66.25
+        "position": 50.5
+      },
+      {
+        "keys": [
+          "computer mic check"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 95
       },
       {
         "keys": [
@@ -367,34 +497,16 @@
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 83
+        "position": 91
       },
       {
         "keys": [
           "computer microphone test"
         ],
         "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 84
-      },
-      {
-        "keys": [
-          "how can i test if my microphone is working"
-        ],
-        "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 77
-      },
-      {
-        "keys": [
-          "how can i test my laptop microphone"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 62
+        "position": 73.5
       },
       {
         "keys": [
@@ -403,10 +515,37 @@
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 82
+        "position": 83.5
+      },
+      {
+        "keys": [
+          "how can i test my microphone"
+        ],
+        "clicks": 0,
+        "impressions": 4,
+        "ctr": 0,
+        "position": 74
+      },
+      {
+        "keys": [
+          "how do i test my mic"
+        ],
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 65
       }
     ],
     "topPages": [
+      {
+        "keys": [
+          "https://testyourmicrophone.com/el/"
+        ],
+        "clicks": 4,
+        "impressions": 15,
+        "ctr": 0.26666666666666666,
+        "position": 3.1333333333333333
+      },
       {
         "keys": [
           "https://testyourmicrophone.com/vi/teams-mic-test.html"
@@ -418,84 +557,75 @@
       },
       {
         "keys": [
+          "https://testyourmicrophone.com/el/airpods-mic-test.html"
+        ],
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 0.5,
+        "position": 1.5
+      },
+      {
+        "keys": [
+          "https://testyourmicrophone.com/ja/airpods-mic-test.html"
+        ],
+        "clicks": 1,
+        "impressions": 17,
+        "ctr": 0.058823529411764705,
+        "position": 8.764705882352942
+      },
+      {
+        "keys": [
+          "https://testyourmicrophone.com/ro/"
+        ],
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 25
+      },
+      {
+        "keys": [
+          "https://testyourmicrophone.com/uk/"
+        ],
+        "clicks": 1,
+        "impressions": 35,
+        "ctr": 0.02857142857142857,
+        "position": 32.37142857142857
+      },
+      {
+        "keys": [
           "https://testyourmicrophone.com/"
         ],
         "clicks": 0,
-        "impressions": 376,
+        "impressions": 289,
         "ctr": 0,
-        "position": 80.28457446808511
+        "position": 73.52595155709342
       },
       {
         "keys": [
-          "https://testyourmicrophone.com/cs/teams-mic-test.html"
+          "https://testyourmicrophone.com/ar/"
         ],
         "clicks": 0,
-        "impressions": 1,
+        "impressions": 6,
         "ctr": 0,
-        "position": 10
+        "position": 12.5
       },
       {
         "keys": [
-          "https://testyourmicrophone.com/da/teams-mic-test.html"
-        ],
-        "clicks": 0,
-        "impressions": 1,
-        "ctr": 0,
-        "position": 37
-      },
-      {
-        "keys": [
-          "https://testyourmicrophone.com/da/windows-mic-test.html"
+          "https://testyourmicrophone.com/bg/"
         ],
         "clicks": 0,
         "impressions": 2,
         "ctr": 0,
-        "position": 41.5
+        "position": 18
       },
       {
         "keys": [
-          "https://testyourmicrophone.com/de/"
+          "https://testyourmicrophone.com/cs/"
         ],
         "clicks": 0,
         "impressions": 1,
         "ctr": 0,
-        "position": 78
-      },
-      {
-        "keys": [
-          "https://testyourmicrophone.com/es/"
-        ],
-        "clicks": 0,
-        "impressions": 8,
-        "ctr": 0,
-        "position": 70.75
-      },
-      {
-        "keys": [
-          "https://testyourmicrophone.com/fi/"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 13.333333333333334
-      },
-      {
-        "keys": [
-          "https://testyourmicrophone.com/fi/teams-mic-test.html"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 31
-      },
-      {
-        "keys": [
-          "https://testyourmicrophone.com/fi/windows-mic-test.html"
-        ],
-        "clicks": 0,
-        "impressions": 3,
-        "ctr": 0,
-        "position": 32
+        "position": 4
       }
     ]
   }

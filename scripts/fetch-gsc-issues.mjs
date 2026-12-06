@@ -358,7 +358,12 @@ export function formatMarkdownReport(data, historyComparison = null) {
     md += `| URL | Coverage State | Verdict | Fetch State | Mobile Usability | Canonical Match |\n`;
     md += `| :--- | :--- | :--- | :--- | :--- | :--- |\n`;
     for (const item of issues) {
-      const canonicalMatch = item.googleCanonical && item.userCanonical && item.googleCanonical === item.userCanonical ? '✅ Yes' : '⚠️ Mismatch';
+      const canonicalMatch =
+        !item.googleCanonical && !item.userCanonical
+          ? '⏳ Pending Crawl'
+          : item.googleCanonical && item.userCanonical && item.googleCanonical === item.userCanonical
+            ? '✅ Yes'
+            : '⚠️ Mismatch';
       md += `| \`${item.url}\` | **${item.coverageState}** | \`${item.verdict}\` | \`${item.pageFetchState}\` | \`${item.mobileVerdict}\` | ${canonicalMatch} |\n`;
     }
     md += `\n`;
